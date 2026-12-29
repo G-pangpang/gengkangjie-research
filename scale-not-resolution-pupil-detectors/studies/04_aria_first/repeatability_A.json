@@ -1,0 +1,55 @@
+{
+ "dataset": "aria",
+ "annotator": "A",
+ "n": 50,
+ "gap_hours_after_pass1_end": 69.31,
+ "states_pass1": {
+  "visible": 44,
+  "none": 4,
+  "unusable": 2
+ },
+ "state_agreement": 0.98,
+ "state_changes": [
+  {
+   "item": 116,
+   "pass1": "none",
+   "pass2": "unusable"
+  }
+ ],
+ "centre_diff_px": {
+  "median": 0.314,
+  "p90": 0.642
+ },
+ "rel_diam_diff_median": 0.0138,
+ "exploratory": {
+  "centre_diff_over_tol": {
+   "median": 0.079,
+   "max": 0.711
+  },
+  "verdict_flips": {
+   "original:H0": 1,
+   "original:H1": 1,
+   "original:v10": 1,
+   "original:v11": 1,
+   "original:v11_any": 1,
+   "replay_s0:H0": 1,
+   "replay_s0:H1": 1,
+   "replay_s0:v10": 1,
+   "replay_s0:v11": 1,
+   "replay_s0:v11_any": 1,
+   "replay_s1:H0": 1,
+   "replay_s1:H1": 1,
+   "replay_s1:v10": 1,
+   "replay_s1:v11": 1,
+   "replay_s1:v11_any": 1,
+   "replay_s2:H0": 2,
+   "replay_s2:H1": 2,
+   "replay_s2:v10": 2,
+   "replay_s2:v11": 2,
+   "replay_s2:v11_any": 2,
+   "track:v11": 1
+  },
+  "verdict_flips_total": 26,
+  "n_visible_both": 44
+ }
+}

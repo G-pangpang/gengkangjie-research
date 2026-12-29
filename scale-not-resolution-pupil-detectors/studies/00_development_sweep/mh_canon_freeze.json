@@ -1,0 +1,67 @@
+{
+ "method": {
+  "version": "MH-Canon v1.0",
+  "date": "2026-11-04",
+  "d_src_rule": "median predicted major axis (view px) of the original 3DeepVOG weights on every 8th source-domain image, letterboxed, label-free",
+  "max_up": 6.0,
+  "zoom_epsilon": 1.0001,
+  "pre_shrink_below": 0.75,
+  "border": "replicate",
+  "interp": "linear (INTER_AREA pre-shrink when scale<0.75)",
+  "candidates": [
+   "H0 legacy unrefined",
+   "A = letterbox -> canonical crop",
+   "B = legacy -> canonical crop"
+  ],
+  "arbitration": "argmax confidence over pupil-reporting candidates with finite in-image centre; ties -> order 0,1,2",
+  "acceptance": {
+   "found": "found(H0) | found(H1)",
+   "found_pupil": "pupil reported in-image by refined A or refined B"
+  }
+ },
+ "d_src": {
+  "rule": "median predicted pupil major axis (view px, 320x240) of ORIGINAL model on every 8th source image, letterboxed; no labels",
+  "n": 663,
+  "median": 43.925716400146484,
+  "q25": 34.60765838623047,
+  "q75": 59.356971740722656
+ },
+ "code_sha256": {
+  "mh_canon.py": "0f42c3b2912ffc104350fb0cdb41a98245fa07dac6ec8f5bfd6a9e83fe98cd72",
+  "backbones.py": "31b2512c63284a9cce7645b3225fa9472b259363769323acda02e336f303c025",
+  "mh_run.py": "14754a8c306b5d977d485c37bbf7dd9fa6a92edc5cee8112c4f587b0b6d828f6",
+  "phase0_predict.py": "04d7d1195d2888e2d3857c1e60b9490bd3a279f7a93ecbf37be77f0e6fcf7d05",
+  "common.py": "e15e8de12c6d6b43d992060a4d3a8963ea1e903a86f9edc1b8df3ef49c4cb9d2"
+ },
+ "source_scale_sha256": "d034e4eeb0b752ed715b31794c22d42edbad89306a1392d3854ec160b4e3e742",
+ "reproduction": "check/repro_vs_phase0.json: identical to Phase-0 offline three-way on OpenEDS/ExCuSe first 300 (both models); on neepu 5/300 (original) and 2/300 (replay_s0) frames differ only where the offline rule returned an empty centre although a candidate had one (fixed by the finite-centre rule); found_pupil differs on 1/300 because A now also requires an in-image centre.",
+ "status": "Frozen before any Phase-1 evaluation. All datasets listed in mh_run.DATASETS are DEVELOPMENT data (seen in Phase 0 or earlier). Nothing here is a blind test.",
+ "preregistered": {
+  "models": [
+   "original",
+   "half_s0",
+   "replay_s0",
+   "replay_s1",
+   "replay_s2"
+  ],
+  "datasets": [
+   "openeds",
+   "neepu_halves",
+   "popeye",
+   "closed",
+   "excuse",
+   "else",
+   "meye",
+   "itmo",
+   "meyelens",
+   "pupilnet",
+   "mrl"
+  ],
+  "mrl": "full open set (no stride) and full closed set",
+  "primary": [
+   "H0 (legacy) vs MH-Canon(found) vs MH-Canon(found_pupil); same metrics and macro-averaging as Phase 0",
+   "replay reported as 3-seed mean and range; half_s0 and original single checkpoints"
+  ],
+  "no_changes": "No parameter of MH-Canon may be changed after this record. Any variant is reported as an ablation with its own label."
+ }
+}

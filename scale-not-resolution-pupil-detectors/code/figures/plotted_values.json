@@ -1,0 +1,1390 @@
+{
+ "fig1/openeds/3DeepVOG": {
+  "px": [
+   19.2,
+   27.5,
+   38.5,
+   54.9,
+   76.9,
+   109.9,
+   13.7,
+   19.2,
+   27.5
+  ],
+  "c5": [
+   1.14,
+   8.92,
+   63.19,
+   94.5,
+   99.05,
+   93.55,
+   95.07,
+   95.26,
+   95.26
+  ],
+  "conds": [
+   "fov0.35",
+   "fov0.5",
+   "fov0.7",
+   "fov1.0",
+   "fov1.4",
+   "fov2.0",
+   "res0.25",
+   "res0.35",
+   "res0.5"
+  ]
+ },
+ "fig1/openeds/RITnet": {
+  "px": [
+   19.2,
+   27.5,
+   38.5,
+   54.9,
+   76.9,
+   109.9,
+   13.7,
+   19.2,
+   27.5
+  ],
+  "c5": [
+   2.09,
+   13.09,
+   52.75,
+   99.81,
+   100.0,
+   93.55,
+   100.0,
+   100.0,
+   99.81
+  ],
+  "conds": [
+   "fov0.35",
+   "fov0.5",
+   "fov0.7",
+   "fov1.0",
+   "fov1.4",
+   "fov2.0",
+   "res0.25",
+   "res0.35",
+   "res0.5"
+  ]
+ },
+ "fig1/openeds/PuRe": {
+  "px": [
+   19.2,
+   27.5,
+   38.5,
+   54.9,
+   76.9,
+   109.9,
+   13.7,
+   19.2,
+   27.5
+  ],
+  "c5": [
+   0.95,
+   15.37,
+   70.78,
+   87.29,
+   92.41,
+   94.5,
+   81.78,
+   87.29,
+   86.34
+  ],
+  "conds": [
+   "fov0.35",
+   "fov0.5",
+   "fov0.7",
+   "fov1.0",
+   "fov1.4",
+   "fov2.0",
+   "res0.25",
+   "res0.35",
+   "res0.5"
+  ]
+ },
+ "fig1/excuse/3DeepVOG": {
+  "px": [
+   13.1,
+   18.7,
+   26.2,
+   37.5,
+   52.5,
+   75.0,
+   9.4,
+   13.1,
+   18.7
+  ],
+  "c5": [
+   24.45,
+   88.11,
+   93.39,
+   95.15,
+   94.49,
+   90.97,
+   92.73,
+   94.27,
+   95.15
+  ],
+  "conds": [
+   "fov0.35",
+   "fov0.5",
+   "fov0.7",
+   "fov1.0",
+   "fov1.4",
+   "fov2.0",
+   "res0.25",
+   "res0.35",
+   "res0.5"
+  ]
+ },
+ "fig1/excuse/RITnet": {
+  "px": [
+   13.1,
+   18.7,
+   26.2,
+   37.5,
+   52.5,
+   75.0,
+   9.4,
+   13.1,
+   18.7
+  ],
+  "c5": [
+   33.48,
+   68.94,
+   78.63,
+   63.44,
+   43.39,
+   13.66,
+   70.48,
+   69.6,
+   66.96
+  ],
+  "conds": [
+   "fov0.35",
+   "fov0.5",
+   "fov0.7",
+   "fov1.0",
+   "fov1.4",
+   "fov2.0",
+   "res0.25",
+   "res0.35",
+   "res0.5"
+  ]
+ },
+ "fig1/excuse/PuRe": {
+  "px": [
+   13.1,
+   18.7,
+   26.2,
+   37.5,
+   52.5,
+   75.0,
+   9.4,
+   13.1,
+   18.7
+  ],
+  "c5": [
+   4.85,
+   23.13,
+   56.39,
+   77.53,
+   78.85,
+   70.7,
+   32.6,
+   61.23,
+   75.77
+  ],
+  "conds": [
+   "fov0.35",
+   "fov0.5",
+   "fov0.7",
+   "fov1.0",
+   "fov1.4",
+   "fov2.0",
+   "res0.25",
+   "res0.35",
+   "res0.5"
+  ]
+ },
+ "fig3a/3DeepVOG": [
+  {
+   "px": "0-6",
+   "n": 347,
+   "clusters": 23,
+   "devices": {
+    "imvia": 122,
+    "mrnirp": 225
+   },
+   "observed": 0.0,
+   "ci95": [
+    0.0,
+    0.0
+   ],
+   "sweep_predicted": 1.9
+  },
+  {
+   "px": "6-8",
+   "n": 39,
+   "clusters": 8,
+   "devices": {
+    "mrnirp": 39
+   },
+   "observed": 0.0,
+   "ci95": [
+    0.0,
+    0.0
+   ],
+   "sweep_predicted": 2.0
+  },
+  {
+   "px": "8-10",
+   "n": 176,
+   "clusters": 12,
+   "devices": {
+    "pupilext": 176
+   },
+   "observed": 0.0,
+   "ci95": [
+    0.0,
+    0.0
+   ],
+   "sweep_predicted": 9.6
+  },
+  {
+   "px": "10-13",
+   "n": 54,
+   "clusters": 9,
+   "devices": {
+    "pupilext": 54
+   },
+   "observed": 0.0,
+   "ci95": [
+    0.0,
+    0.0
+   ],
+   "sweep_predicted": 12.0
+  },
+  {
+   "px": "16-20",
+   "n": 33,
+   "clusters": 19,
+   "devices": {
+    "aria": 5,
+    "aria2": 8,
+    "pupilext": 9,
+    "spectrosense": 11
+   },
+   "observed": 57.6,
+   "ci95": [
+    34.1,
+    84.6
+   ],
+   "sweep_predicted": 85.6
+  },
+  {
+   "px": "20-26",
+   "n": 140,
+   "clusters": 59,
+   "devices": {
+    "apure": 4,
+    "aria": 49,
+    "aria2": 39,
+    "pupilext": 17,
+    "spectrosense": 31
+   },
+   "observed": 80.7,
+   "ci95": [
+    64.5,
+    93.1
+   ],
+   "sweep_predicted": 96.2
+  },
+  {
+   "px": "26-34",
+   "n": 254,
+   "clusters": 88,
+   "devices": {
+    "apure": 54,
+    "aria": 65,
+    "aria2": 78,
+    "spectrosense": 57
+   },
+   "observed": 94.9,
+   "ci95": [
+    91.3,
+    98.0
+   ],
+   "sweep_predicted": 97.6
+  },
+  {
+   "px": "34-44",
+   "n": 303,
+   "clusters": 94,
+   "devices": {
+    "apure": 131,
+    "aria": 69,
+    "aria2": 43,
+    "spectrosense": 60
+   },
+   "observed": 96.4,
+   "ci95": [
+    93.5,
+    98.6
+   ],
+   "sweep_predicted": 94.3
+  },
+  {
+   "px": "44-60",
+   "n": 264,
+   "clusters": 90,
+   "devices": {
+    "apure": 97,
+    "aria": 47,
+    "aria2": 54,
+    "spectrosense": 66
+   },
+   "observed": 97.0,
+   "ci95": [
+    94.5,
+    98.8
+   ],
+   "sweep_predicted": 93.4
+  },
+  {
+   "px": "60-200",
+   "n": 183,
+   "clusters": 59,
+   "devices": {
+    "apure": 74,
+    "aria": 29,
+    "aria2": 21,
+    "spectrosense": 59
+   },
+   "observed": 97.8,
+   "ci95": [
+    94.9,
+    99.5
+   ],
+   "sweep_predicted": 93.4
+  }
+ ],
+ "fig3a/RITnet": [
+  {
+   "px": "0-6",
+   "n": 347,
+   "clusters": 23,
+   "devices": {
+    "imvia": 122,
+    "mrnirp": 225
+   },
+   "observed": 0.0,
+   "ci95": [
+    0.0,
+    0.0
+   ],
+   "sweep_predicted": 4.5
+  },
+  {
+   "px": "6-8",
+   "n": 39,
+   "clusters": 8,
+   "devices": {
+    "mrnirp": 39
+   },
+   "observed": 0.0,
+   "ci95": [
+    0.0,
+    0.0
+   ],
+   "sweep_predicted": 4.6
+  },
+  {
+   "px": "8-10",
+   "n": 176,
+   "clusters": 12,
+   "devices": {
+    "pupilext": 176
+   },
+   "observed": 0.0,
+   "ci95": [
+    0.0,
+    0.0
+   ],
+   "sweep_predicted": 12.8
+  },
+  {
+   "px": "10-13",
+   "n": 54,
+   "clusters": 9,
+   "devices": {
+    "pupilext": 54
+   },
+   "observed": 0.0,
+   "ci95": [
+    0.0,
+    0.0
+   ],
+   "sweep_predicted": 15.1
+  },
+  {
+   "px": "16-20",
+   "n": 33,
+   "clusters": 19,
+   "devices": {
+    "aria": 5,
+    "aria2": 8,
+    "pupilext": 9,
+    "spectrosense": 11
+   },
+   "observed": 69.7,
+   "ci95": [
+    53.1,
+    88.9
+   ],
+   "sweep_predicted": 85.6
+  },
+  {
+   "px": "20-26",
+   "n": 136,
+   "clusters": 58,
+   "devices": {
+    "aria": 49,
+    "aria2": 39,
+    "pupilext": 17,
+    "spectrosense": 31
+   },
+   "observed": 89.0,
+   "ci95": [
+    82.8,
+    94.8
+   ],
+   "sweep_predicted": 99.4
+  },
+  {
+   "px": "26-34",
+   "n": 200,
+   "clusters": 80,
+   "devices": {
+    "aria": 65,
+    "aria2": 78,
+    "spectrosense": 57
+   },
+   "observed": 93.0,
+   "ci95": [
+    89.0,
+    96.2
+   ],
+   "sweep_predicted": 98.9
+  },
+  {
+   "px": "34-44",
+   "n": 172,
+   "clusters": 80,
+   "devices": {
+    "aria": 69,
+    "aria2": 43,
+    "spectrosense": 60
+   },
+   "observed": 93.6,
+   "ci95": [
+    89.8,
+    96.9
+   ],
+   "sweep_predicted": 95.2
+  },
+  {
+   "px": "44-60",
+   "n": 167,
+   "clusters": 75,
+   "devices": {
+    "aria": 47,
+    "aria2": 54,
+    "spectrosense": 66
+   },
+   "observed": 88.6,
+   "ci95": [
+    83.1,
+    93.5
+   ],
+   "sweep_predicted": 94.3
+  },
+  {
+   "px": "60-200",
+   "n": 109,
+   "clusters": 49,
+   "devices": {
+    "aria": 29,
+    "aria2": 21,
+    "spectrosense": 59
+   },
+   "observed": 72.5,
+   "ci95": [
+    57.0,
+    84.2
+   ],
+   "sweep_predicted": 94.3
+  }
+ ],
+ "fig3a/PuRe": [
+  {
+   "px": "0-6",
+   "n": 347,
+   "clusters": 23,
+   "devices": {
+    "imvia": 122,
+    "mrnirp": 225
+   },
+   "observed": 0.3,
+   "ci95": [
+    0.0,
+    1.0
+   ],
+   "sweep_predicted": 1.7
+  },
+  {
+   "px": "6-8",
+   "n": 39,
+   "clusters": 8,
+   "devices": {
+    "mrnirp": 39
+   },
+   "observed": 0.0,
+   "ci95": [
+    0.0,
+    0.0
+   ],
+   "sweep_predicted": 1.8
+  },
+  {
+   "px": "8-10",
+   "n": 176,
+   "clusters": 12,
+   "devices": {
+    "pupilext": 176
+   },
+   "observed": 22.2,
+   "ci95": [
+    14.1,
+    30.6
+   ],
+   "sweep_predicted": 13.6
+  },
+  {
+   "px": "10-13",
+   "n": 54,
+   "clusters": 9,
+   "devices": {
+    "pupilext": 54
+   },
+   "observed": 35.2,
+   "ci95": [
+    20.7,
+    56.5
+   ],
+   "sweep_predicted": 16.9
+  },
+  {
+   "px": "16-20",
+   "n": 33,
+   "clusters": 19,
+   "devices": {
+    "aria": 5,
+    "aria2": 8,
+    "pupilext": 9,
+    "spectrosense": 11
+   },
+   "observed": 48.5,
+   "ci95": [
+    19.5,
+    73.5
+   ],
+   "sweep_predicted": 83.7
+  },
+  {
+   "px": "20-26",
+   "n": 136,
+   "clusters": 58,
+   "devices": {
+    "aria": 49,
+    "aria2": 39,
+    "pupilext": 17,
+    "spectrosense": 31
+   },
+   "observed": 77.9,
+   "ci95": [
+    69.0,
+    85.3
+   ],
+   "sweep_predicted": 90.3
+  },
+  {
+   "px": "26-34",
+   "n": 200,
+   "clusters": 80,
+   "devices": {
+    "aria": 65,
+    "aria2": 78,
+    "spectrosense": 57
+   },
+   "observed": 83.5,
+   "ci95": [
+    77.8,
+    89.1
+   ],
+   "sweep_predicted": 93.2
+  },
+  {
+   "px": "34-44",
+   "n": 172,
+   "clusters": 80,
+   "devices": {
+    "aria": 69,
+    "aria2": 43,
+    "spectrosense": 60
+   },
+   "observed": 82.6,
+   "ci95": [
+    75.1,
+    89.3
+   ],
+   "sweep_predicted": 94.6
+  },
+  {
+   "px": "44-60",
+   "n": 167,
+   "clusters": 75,
+   "devices": {
+    "aria": 47,
+    "aria2": 54,
+    "spectrosense": 66
+   },
+   "observed": 82.6,
+   "ci95": [
+    75.0,
+    88.9
+   ],
+   "sweep_predicted": 94.9
+  },
+  {
+   "px": "60-200",
+   "n": 109,
+   "clusters": 49,
+   "devices": {
+    "aria": 29,
+    "aria2": 21,
+    "spectrosense": 59
+   },
+   "observed": 89.0,
+   "ci95": [
+    83.8,
+    94.2
+   ],
+   "sweep_predicted": 94.9
+  }
+ ],
+ "fig3c/pupilext": {
+  "T": [
+   10,
+   13,
+   16,
+   20,
+   26,
+   34,
+   44
+  ],
+  "err": [
+   208.9,
+   19.4,
+   8.6,
+   6.5,
+   5.1,
+   3.2,
+   2.5
+  ]
+ },
+ "fig3c/mrnirp": {
+  "T": [
+   10,
+   13,
+   16,
+   20,
+   26,
+   34,
+   44
+  ],
+  "err": [
+   42.2,
+   69.6,
+   83.9,
+   58.0,
+   28.0,
+   15.3,
+   10.4
+  ]
+ },
+ "fig3c/imvia": {
+  "T": [
+   10,
+   13,
+   16,
+   20,
+   26,
+   34,
+   44
+  ],
+  "err": [
+   140.4,
+   105.2,
+   67.3,
+   32.5,
+   3.8,
+   -0.2,
+   -2.4
+  ]
+ },
+ "fig3b/pupilext/3DeepVOG": {
+  "T": [
+   10,
+   13,
+   16,
+   20,
+   26,
+   34,
+   44
+  ],
+  "M1": [
+   0.0,
+   90.0,
+   100.0,
+   97.1,
+   98.8,
+   100.0,
+   100.0
+  ]
+ },
+ "fig3b/pupilext/RITnet": {
+  "T": [
+   10,
+   13,
+   16,
+   20,
+   26,
+   34,
+   44
+  ],
+  "M1": [
+   2.8,
+   90.9,
+   100.0,
+   99.2,
+   98.8,
+   100.0,
+   100.0
+  ]
+ },
+ "fig3b/pupilext/PuRe": {
+  "T": [
+   10,
+   13,
+   16,
+   20,
+   26,
+   34,
+   44
+  ],
+  "M1": [
+   5.1,
+   0.0,
+   0.0,
+   98.7,
+   100.0,
+   99.6,
+   100.0
+  ]
+ },
+ "fig3b/mrnirp/3DeepVOG": {
+  "T": [
+   6,
+   8,
+   10,
+   13,
+   16,
+   20,
+   26,
+   34,
+   44
+  ],
+  "M1": [
+   0.0,
+   0.0,
+   0.6,
+   7.2,
+   12.8,
+   16.8,
+   45.3,
+   67.3,
+   76.2
+  ]
+ },
+ "fig3b/mrnirp/RITnet": {
+  "T": [
+   6,
+   8,
+   10,
+   13,
+   16,
+   20,
+   26,
+   34,
+   44
+  ],
+  "M1": [
+   0.0,
+   5.8,
+   7.5,
+   26.1,
+   36.6,
+   49.9,
+   44.5,
+   19.0,
+   5.0
+  ]
+ },
+ "fig3b/mrnirp/PuRe": {
+  "T": [
+   6,
+   8,
+   10,
+   13,
+   16,
+   20,
+   26,
+   34,
+   44
+  ],
+  "M1": [
+   0.0,
+   0.7,
+   0.6,
+   0.2,
+   1.7,
+   6.4,
+   5.8,
+   8.7,
+   8.9
+  ]
+ },
+ "fig3b/imvia/3DeepVOG": {
+  "T": [
+   6,
+   8,
+   10,
+   13,
+   16,
+   20,
+   26,
+   34,
+   44
+  ],
+  "M1": [
+   0.0,
+   0.0,
+   1.3,
+   2.1,
+   11.3,
+   38.7,
+   72.7,
+   91.6,
+   97.1
+  ]
+ },
+ "fig3b/imvia/RITnet": {
+  "T": [
+   6,
+   8,
+   10,
+   13,
+   16,
+   20,
+   26,
+   34,
+   44
+  ],
+  "M1": [
+   2.5,
+   4.2,
+   8.0,
+   25.2,
+   48.3,
+   58.0,
+   50.4,
+   27.3,
+   15.1
+  ]
+ },
+ "fig3b/imvia/PuRe": {
+  "T": [
+   6,
+   8,
+   10,
+   13,
+   16,
+   20,
+   26,
+   34,
+   44
+  ],
+  "M1": [
+   0.4,
+   2.5,
+   7.1,
+   14.3,
+   22.3,
+   52.5,
+   55.0,
+   55.5,
+   52.5
+  ]
+ },
+ "fig4a": [
+  {
+   "label": "IMVIA-NIR, face camera\n(8 people)",
+   "s": 0.082,
+   "legacy": 0.0,
+   "corrected": 88.525,
+   "open": 0.0
+  },
+  {
+   "label": "MR-NIRP Car, in-car camera\n(15 people)",
+   "s": 0.12,
+   "legacy": 0.0,
+   "corrected": 70.833,
+   "open": 0.758
+  },
+  {
+   "label": "PupilEXT remote camera\n(1 person)",
+   "s": 0.224,
+   "legacy": 0.781,
+   "corrected": 98.828,
+   "open": null
+  },
+  {
+   "label": "EV-Eye, near-eye camera\n(46 people)",
+   "s": 0.671,
+   "legacy": 63.86,
+   "corrected": 72.42,
+   "open": null
+  },
+  {
+   "label": "Aria glasses, second test\n(25 new recordings)",
+   "s": 0.75,
+   "legacy": 92.51,
+   "corrected": 92.89,
+   "open": null
+  },
+  {
+   "label": "Aria glasses, first test\n(25 recordings)",
+   "s": 0.826,
+   "legacy": 90.909,
+   "corrected": 93.561,
+   "open": null
+  },
+  {
+   "label": "SpectroSense\n(83 people)",
+   "s": 0.942,
+   "legacy": 97.544,
+   "corrected": 98.246,
+   "open": null
+  },
+  {
+   "label": "APURE\n(16 people)",
+   "s": 0.985,
+   "legacy": 100.0,
+   "corrected": 100.0,
+   "open": null
+  }
+ ],
+ "fig4b": [
+  {
+   "lo": 0,
+   "hi": 0.3,
+   "n": 230,
+   "x": 0.22233248152642412,
+   "legacy": 0.0,
+   "legacy_ci": [
+    0.0,
+    0.0
+   ],
+   "corrected": 99.56521739130434,
+   "corrected_ci": [
+    98.68421052631578,
+    100.0
+   ]
+  },
+  {
+   "lo": 0.3,
+   "hi": 0.45,
+   "n": 21,
+   "x": 0.42659112262130733,
+   "legacy": 57.14285714285714,
+   "legacy_ci": [
+    29.629629629629626,
+    86.66666666666667
+   ],
+   "corrected": 90.47619047619048,
+   "corrected_ci": [
+    83.33333333333334,
+    100.0
+   ]
+  },
+  {
+   "lo": 0.45,
+   "hi": 0.6,
+   "n": 114,
+   "x": 0.5457183117291249,
+   "legacy": 76.31578947368422,
+   "legacy_ci": [
+    58.333333333333336,
+    92.85714285714286
+   ],
+   "corrected": 96.49122807017544,
+   "corrected_ci": [
+    93.27710892049127,
+    99.15254237288136
+   ]
+  },
+  {
+   "lo": 0.6,
+   "hi": 0.8,
+   "n": 195,
+   "x": 0.7143854053049293,
+   "legacy": 94.87179487179486,
+   "legacy_ci": [
+    90.1639344262295,
+    98.63968560397132
+   ],
+   "corrected": 95.38461538461539,
+   "corrected_ci": [
+    91.061231990591,
+    98.82403944236654
+   ]
+  },
+  {
+   "lo": 0.8,
+   "hi": 1.25,
+   "n": 382,
+   "x": 0.9648917792823708,
+   "legacy": 98.1675392670157,
+   "legacy_ci": [
+    96.65650954041332,
+    99.32130527154429
+   ],
+   "corrected": 98.1675392670157,
+   "corrected_ci": [
+    96.65650954041332,
+    99.32130527154429
+   ]
+  },
+  {
+   "lo": 1.25,
+   "hi": 1.6,
+   "n": 160,
+   "x": 1.4000381002399942,
+   "legacy": 99.375,
+   "legacy_ci": [
+    97.72727272727273,
+    100.0
+   ],
+   "corrected": 99.375,
+   "corrected_ci": [
+    97.72727272727273,
+    100.0
+   ]
+  },
+  {
+   "lo": 1.6,
+   "hi": 9,
+   "n": 63,
+   "x": 1.7481070782572012,
+   "legacy": 98.4126984126984,
+   "legacy_ci": [
+    93.87755102040816,
+    100.0
+   ],
+   "corrected": 98.4126984126984,
+   "corrected_ci": [
+    93.87755102040816,
+    100.0
+   ]
+  }
+ ],
+ "fig4c": {
+  "mrnirp": {
+   "Subject3": {
+    "n_frames": 19,
+    "legacy": 0.0,
+    "corrected": 94.74
+   },
+   "Subject4": {
+    "n_frames": 20,
+    "legacy": 0.0,
+    "corrected": 100.0
+   },
+   "Subject5": {
+    "n_frames": 13,
+    "legacy": 0.0,
+    "corrected": 38.46
+   },
+   "Subject6": {
+    "n_frames": 20,
+    "legacy": 0.0,
+    "corrected": 80.0
+   },
+   "Subject7": {
+    "n_frames": 20,
+    "legacy": 0.0,
+    "corrected": 35.0
+   },
+   "Subject8": {
+    "n_frames": 20,
+    "legacy": 0.0,
+    "corrected": 95.0
+   },
+   "Subject9": {
+    "n_frames": 18,
+    "legacy": 0.0,
+    "corrected": 16.67
+   },
+   "Subject11": {
+    "n_frames": 19,
+    "legacy": 0.0,
+    "corrected": 52.63
+   },
+   "Subject12": {
+    "n_frames": 19,
+    "legacy": 0.0,
+    "corrected": 57.89
+   },
+   "Subject13": {
+    "n_frames": 20,
+    "legacy": 0.0,
+    "corrected": 100.0
+   },
+   "Subject14": {
+    "n_frames": 19,
+    "legacy": 0.0,
+    "corrected": 100.0
+   },
+   "Subject15": {
+    "n_frames": 17,
+    "legacy": 0.0,
+    "corrected": 82.35
+   },
+   "Subject17": {
+    "n_frames": 1,
+    "legacy": 0.0,
+    "corrected": 0.0
+   },
+   "Subject18": {
+    "n_frames": 20,
+    "legacy": 0.0,
+    "corrected": 90.0
+   },
+   "Subject19": {
+    "n_frames": 19,
+    "legacy": 0.0,
+    "corrected": 36.84
+   }
+  },
+  "imvia": {
+   "03": {
+    "n_frames": 19,
+    "legacy": 0.0,
+    "corrected": 100.0
+   },
+   "04": {
+    "n_frames": 20,
+    "legacy": 0.0,
+    "corrected": 100.0
+   },
+   "05": {
+    "n_frames": 2,
+    "legacy": 0.0,
+    "corrected": 0.0
+   },
+   "06": {
+    "n_frames": 20,
+    "legacy": 0.0,
+    "corrected": 65.0
+   },
+   "07": {
+    "n_frames": 19,
+    "legacy": 0.0,
+    "corrected": 94.74
+   },
+   "08": {
+    "n_frames": 20,
+    "legacy": 0.0,
+    "corrected": 85.0
+   },
+   "09": {
+    "n_frames": 20,
+    "legacy": 0.0,
+    "corrected": 100.0
+   },
+   "10": {
+    "n_frames": 2,
+    "legacy": 0.0,
+    "corrected": 50.0
+   }
+  }
+ },
+ "fig5/original/openeds": {
+  "f": [
+   0.35,
+   0.5,
+   0.7,
+   1.0,
+   1.4,
+   2.0
+  ],
+  "H1": [
+   1.14,
+   8.92,
+   63.19,
+   94.5,
+   99.05,
+   93.55
+  ],
+  "v10": [
+   53.89,
+   95.07,
+   97.53,
+   98.86,
+   98.67,
+   97.91
+  ],
+  "v11": [
+   69.45,
+   96.58,
+   98.1,
+   98.67,
+   98.67,
+   97.53
+  ]
+ },
+ "fig5/original/excuse": {
+  "f": [
+   0.35,
+   0.5,
+   0.7,
+   1.0,
+   1.4,
+   2.0
+  ],
+  "H1": [
+   24.45,
+   88.11,
+   93.39,
+   95.15,
+   94.49,
+   90.97
+  ],
+  "v10": [
+   70.48,
+   92.95,
+   93.83,
+   94.93,
+   94.49,
+   91.19
+  ],
+  "v11": [
+   77.75,
+   93.17,
+   94.27,
+   94.71,
+   94.49,
+   93.17
+  ]
+ },
+ "fig5/ritnet/openeds": {
+  "f": [
+   0.35,
+   0.5,
+   0.7,
+   1.0,
+   1.4,
+   2.0
+  ],
+  "H1": [
+   2.09,
+   13.09,
+   52.75,
+   99.81,
+   100.0,
+   93.55
+  ],
+  "v10": [
+   29.03,
+   40.04,
+   85.58,
+   99.81,
+   100.0,
+   94.31
+  ],
+  "v11": [
+   75.9,
+   97.91,
+   99.43,
+   99.81,
+   100.0,
+   97.15
+  ]
+ },
+ "fig5/ritnet/excuse": {
+  "f": [
+   0.35,
+   0.5,
+   0.7,
+   1.0,
+   1.4,
+   2.0
+  ],
+  "H1": [
+   33.48,
+   68.94,
+   78.63,
+   63.44,
+   43.39,
+   13.66
+  ],
+  "v10": [
+   57.71,
+   76.43,
+   79.07,
+   63.66,
+   44.49,
+   12.33
+  ],
+  "v11": [
+   65.64,
+   77.97,
+   79.52,
+   62.78,
+   48.02,
+   24.89
+  ]
+ },
+ "fig6/3DeepVOG": {
+  "F_max_4mm": 58.27452765763715
+ },
+ "fig6/RITnet": {
+  "F_max_4mm": 91.10320284697508
+ },
+ "fig6/PuRe": {
+  "F_max_4mm": 54.12262156448203
+ }
+}

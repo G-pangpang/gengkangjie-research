@@ -1,0 +1,36 @@
+{
+ "code": {
+  "pure_canon.py": "42450ef636f9ab187080d394e3942915239fda86b00adfaa53349ac28f2ea15b",
+  "pure_canon_eval.py": "8606f4c703fd791c4ef90c82bdfdd876dbaf1ab2c065738c52b3c279b0e90f30",
+  "pure_env.py": "95dba9ef11b818cac155962bbc9f031b06738b673bbc9b6539f1056fdc098c3e",
+  "pure_baseline.py": "ca78fdcf2651b5c2ba4b56b56f9bad09496519bba3ee191bc8eac8270aaa854f",
+  "phase0_predict.py": "04d7d1195d2888e2d3857c1e60b9490bd3a279f7a93ecbf37be77f0e6fcf7d05",
+  "scale_sweep.py": "7c34e15d8e873309892a426cbc0d50ceed2f9b42b9cd7568b90f5e12eb5bfdd5"
+ },
+ "provenance": {
+  "package": "PyPupilEXT 0.0.1 (openPupil, release v0.0.1-beta, Windows cp39 wheel)",
+  "wheel": "envs\\_downloads\\pypupilext_v0.0.1-beta\\PyPupilEXT-0.0.1-cp39-cp39-win_amd64.whl",
+  "wheel_sha256": "0a04a9c6511ac65f0c3bc26d152f6fefaf430bb1125bbf23860186c6865a8d50",
+  "wheel_sha256_now": "0a04a9c6511ac65f0c3bc26d152f6fefaf430bb1125bbf23860186c6865a8d50",
+  "pyd_sha256": "8e4c5d9975daca52a42a6a778ca22bc8676d6c2bbfb8df6129e28941ea9fd008",
+  "module": "<workstation>\\双目近红外\\envs\\pypupilext_py39\\Lib\\site-packages\\pypupilext\\__init__.py",
+  "python": "3.9.23 | packaged by conda-forge | (main, Jun  4 2025, 17:49:16) [MSC v.1929 64 bit (AMD64)]",
+  "licence": "PuRe/PuReST/ElSe/ExCuSe code (EyeRecToo, Santini/Fuhl et al.): non-commercial academic use; cite the original papers"
+ },
+ "d_min": 19.32367149758454,
+ "d_max": 115.94202898550725,
+ "d_src": 47.33313512624499,
+ "ladder": [
+  0.6,
+  1.7,
+  2.9,
+  4.9
+ ],
+ "rungs": [
+  1,
+  3
+ ],
+ "fixed": 3.0,
+ "s_max": 6.0,
+ "floor": 0.5
+}

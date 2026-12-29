@@ -1,0 +1,53 @@
+{
+ "note": "Local absolute paths replaced by \"<local path removed>\"; in the revision-4 plan a parenthetical naming an external advisory tool was removed; in five plan files, wording that referred to internal comments on earlier drafts was removed (no analysis, decision rule, threshold or date was changed). Originals unchanged in the full package; hashes in MANIFEST.json and the timeline refer to the originals.",
+ "files": [
+  {
+   "path": "code/rev_release.py",
+   "replacements": 2,
+   "sha256_original": "98303688beb613a492e020f52b6732a9925b3f3acaf44e1cfe4dc76181ad7843",
+   "sha256_redacted": "f0442961a8341e055387e706aa3029da42a339cbc42406a17ec12a1746ef160b"
+  },
+  {
+   "path": "preregistration/revision2_20261108__revision2_plan.md",
+   "replacements": 1,
+   "sha256_original": "2bad8508cc945a75793792b31aaee4d61e477fbf18ca78dec2076d114a83abee",
+   "sha256_redacted": "91defbe9c3e6ac57e9677aeb4c346b00c1268f9121e9fcefbee106f30ff1bcc5"
+  },
+  {
+   "path": "preregistration/revision3_20261108__revision3_plan.md",
+   "replacements": 3,
+   "sha256_original": "ba6ea76e4f449a601b07268416033c68aa7a7472a398af0883b8716b0aca23c8",
+   "sha256_redacted": "a16d567c53db3ecb30e74cc04d4598ed29ab51c4c53881bc444431710696bcae"
+  },
+  {
+   "path": "preregistration/revision4_20261111__revision4_plan.md",
+   "replacements": 2,
+   "sha256_original": "7dc3a0bcb8f9181640748264f546396e3b136456add34975fcf7b2eb6763a0eb",
+   "sha256_redacted": "16ff3ef286f05e72f581a4c0866c5cab185181be1ae5078db2c66151963b27da"
+  },
+  {
+   "path": "preregistration/revision_20261107__revision_plan.md",
+   "replacements": 7,
+   "sha256_original": "4cc59e03d226fc5908cea6ac0931e57508e4cc3216624bc243b489331646a020",
+   "sha256_redacted": "33333d75de9b17bb7ae8fdd04722ba555323421aa5dee26bf989fa272442a298"
+  },
+  {
+   "path": "preregistration/revision_20261107__revision_prereg.json",
+   "replacements": 1,
+   "sha256_original": "3cc8ef4dcba0192142ac9e3445840d5dc57b8955fce32e380e6dc2bccb359888",
+   "sha256_redacted": "05eb0d7d9f9f2367d93f443fc55be3ce8f55e6e5abee8771d522369e88e109b8"
+  },
+  {
+   "path": "results/revision2_20261108__revision2_plan.md",
+   "replacements": 1,
+   "sha256_original": "2bad8508cc945a75793792b31aaee4d61e477fbf18ca78dec2076d114a83abee",
+   "sha256_redacted": "91defbe9c3e6ac57e9677aeb4c346b00c1268f9121e9fcefbee106f30ff1bcc5"
+  },
+  {
+   "path": "results/revision_20261107__revision_prereg.json",
+   "replacements": 1,
+   "sha256_original": "3cc8ef4dcba0192142ac9e3445840d5dc57b8955fce32e380e6dc2bccb359888",
+   "sha256_redacted": "05eb0d7d9f9f2367d93f443fc55be3ce8f55e6e5abee8771d522369e88e109b8"
+  }
+ ]
+}

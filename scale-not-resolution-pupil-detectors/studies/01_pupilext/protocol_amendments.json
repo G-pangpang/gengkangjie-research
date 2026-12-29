@@ -1,0 +1,63 @@
+[
+ {
+  "amendment": 1,
+  "utc": "2026-11-05T02:54:24",
+  "reason": "User asked how to tell dark frames, what degree of eye closure is N, and what counts as unsure, before confirming any annotation.",
+  "annotation_records_at_amendment": {
+   "A_pass1.jsonl": 0
+  },
+  "changes": [
+   "ANNOTATION_GUIDE.md: appended operational rules for N / U / visible (dark frames, closed and half-closed eyes, unsure cases). Category definitions unchanged in substance: N only when no pupil is visible; partial pupil with < ~half boundary visible -> U.",
+   "Analysis addition (reporting only): none-image false accepts are additionally split into dark (mean grey < 20 in that camera frame, label-free) and lit (closed eye etc.). The pre-registered pooled false-accept metric is unchanged."
+  ],
+  "unchanged": "protocol.json, annotation_set.json, F_self, arms, metrics, hypotheses X1-X5, statistics",
+  "guide_sha256": "fac9f997fbe99a77074abd5def21247502feba148909461d9f4e9cb51de79982"
+ },
+ {
+  "amendment": 2,
+  "utc": "2026-11-05T03:13:07",
+  "reason": "User found the fixed 3.2x zoom not precise enough and asked for mouse-wheel zoom, before confirming any annotation.",
+  "annotation_records_at_amendment": {
+   "A_pass1.jsonl": 0
+  },
+  "changes": [
+   "pupilext_annotate.py v2: mouse-wheel zoom about the cursor (0.5x-16x), right/middle-drag pan, P pixel-block display, cross markers, records max_zoom and tool_version. Coordinate mapping exact at any zoom (verified by a simulated session: 0.0 px deviation).",
+   "ANNOTATION_GUIDE.md: key list updated."
+  ],
+  "unchanged": "annotation rules, protocol.json, annotation_set.json, F_self, arms, metrics, hypotheses, statistics",
+  "tool_sha256": "6b53492c46d30bd6869da750b8f9e0f3f8f515c06dff67955137674279b225f5",
+  "guide_sha256": "cfe37bebe598affd886f127a175c716f6129641ce3b874238fd733bd918eaaa9"
+ },
+ {
+  "amendment": 3,
+  "utc": "2026-11-05T03:25:00",
+  "reason": "User reported that N had no effect; the most likely cause is pressing N in the zoom view (a click on the overview opens the zoom), where v2 ignored N/U.",
+  "annotation_records_at_amendment": {
+   "A_pass1.jsonl": 4
+  },
+  "changes": [
+   "pupilext_annotate.py v3: N and U are also accepted in the zoom view (records none/unusable, discarding unconfirmed points). No change to coordinates, rules or saved fields; records keep tool_version."
+  ],
+  "unchanged": "annotation rules, protocol.json, annotation_set.json, F_self, arms, metrics, hypotheses, statistics; records made with v2 stay valid",
+  "tool_sha256": "311dc3ac5539241bf36b995d95d6d56c799340ec8dadf69f93315154b9836d56"
+ },
+ {
+  "amendment": 4,
+  "utc": "2026-11-05T03:26:53",
+  "reason": "User reported that Q did not quit either; letter keys are likely swallowed by a Chinese IME and/or pressed in the zoom view.",
+  "annotation_records_at_amendment": {
+   "A_pass1.jsonl": 4
+  },
+  "tool_versions_of_existing_records": {
+   "A_pass1.jsonl": [
+    2
+   ]
+  },
+  "changes": [
+   "pupilext_annotate.py v4: Q also quits from the zoom view; the window close button quits (only if the backend reports visibility); IME detached from the window via ImmAssociateContextEx (best effort); key code 229 shows an on-screen IME warning. No change to coordinates or saved fields.",
+   "ANNOTATION_GUIDE.md: notes on English input mode and safe quitting."
+  ],
+  "unchanged": "annotation rules, protocol.json, annotation_set.json, F_self, arms, metrics, hypotheses, statistics; earlier records stay valid",
+  "tool_sha256": "2705327b5b489dba5bd417cff1e777f50611f872858c38db4c3fdd1152240bf6"
+ }
+]

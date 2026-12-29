@@ -1,0 +1,128 @@
+{
+ "clean_vs_neighbour": {
+  "uncompensated": {
+   "n": 1191,
+   "iou_median": 0.9621915221214294,
+   "iou_lt_0_7_pct": 2.770780856423174
+  },
+  "oracle_translation_6": {
+   "n": 1191,
+   "iou_median": 0.9738078117370605,
+   "iou_lt_0_7_pct": 1.0075566750629723
+  },
+  "oracle_translation_12": {
+   "n": 1191,
+   "iou_median": 0.9739565849304199,
+   "iou_lt_0_7_pct": 0.2518891687657431
+  },
+  "oracle_translation_20": {
+   "n": 1191,
+   "iou_median": 0.9739565849304199,
+   "iou_lt_0_7_pct": 0.08396305625524769
+  },
+  "oracle_translation_scale_20": {
+   "n": 1191,
+   "iou_median": 0.9741641283035278,
+   "iou_lt_0_7_pct": 0.08396305625524769
+  },
+  "iris_aligned": {
+   "n": 1191,
+   "iou_median": 0.9429054054054054,
+   "iou_lt_0_7_pct": 0.33585222502099077
+  },
+  "best_shift_on_edge_pct": {
+   "6": 5.877413937867338,
+   "12": 2.3509655751469354,
+   "20": 0.8396305625524769
+  },
+  "oracle_shift_20_median_px": 1.0,
+  "iris_shift_median_px": 1.5892844034090352,
+  "iris_shift_p90_px": 4.848113115148178,
+  "oracle_scale_median": 1.0,
+  "oracle_shift_exceeds_iris_shift_by_3px_pct": 1.2594458438287155
+ },
+ "touch": {
+  "uncompensated": {
+   "n": 1200,
+   "iou_median": 0.8754534721374512,
+   "iou_lt_0_7_pct": 14.583333333333334
+  },
+  "oracle_translation_6": {
+   "n": 1200,
+   "iou_median": 0.9271963238716125,
+   "iou_lt_0_7_pct": 7.583333333333334
+  },
+  "oracle_translation_12": {
+   "n": 1200,
+   "iou_median": 0.933556079864502,
+   "iou_lt_0_7_pct": 4.0
+  },
+  "oracle_translation_20": {
+   "n": 1200,
+   "iou_median": 0.9347431659698486,
+   "iou_lt_0_7_pct": 1.8333333333333333
+  },
+  "oracle_translation_scale_20": {
+   "n": 1200,
+   "iou_median": 0.9502536952495575,
+   "iou_lt_0_7_pct": 1.7500000000000002
+  },
+  "iris_aligned": {
+   "n": 1200,
+   "iou_median": 0.8730827060019336,
+   "iou_lt_0_7_pct": 6.083333333333334
+  },
+  "best_shift_on_edge_pct": {
+   "6": 31.416666666666664,
+   "12": 14.75,
+   "20": 6.916666666666667
+  },
+  "oracle_shift_20_median_px": 4.0,
+  "iris_shift_median_px": 5.066368469738608,
+  "iris_shift_p90_px": 16.465076671952048,
+  "oracle_scale_median": 1.0,
+  "oracle_shift_exceeds_iris_shift_by_3px_pct": 12.25
+ },
+ "state5": {
+  "uncompensated": {
+   "n": 556,
+   "iou_median": 0.6878568232059479,
+   "iou_lt_0_7_pct": 51.798561151079134
+  },
+  "oracle_translation_6": {
+   "n": 556,
+   "iou_median": 0.8126233518123627,
+   "iou_lt_0_7_pct": 27.87769784172662
+  },
+  "oracle_translation_12": {
+   "n": 556,
+   "iou_median": 0.8351882696151733,
+   "iou_lt_0_7_pct": 21.402877697841728
+  },
+  "oracle_translation_20": {
+   "n": 556,
+   "iou_median": 0.8430249094963074,
+   "iou_lt_0_7_pct": 15.647482014388489
+  },
+  "oracle_translation_scale_20": {
+   "n": 556,
+   "iou_median": 0.8663265109062195,
+   "iou_lt_0_7_pct": 12.769784172661872
+  },
+  "iris_aligned": {
+   "n": 556,
+   "iou_median": 0.6808318264014466,
+   "iou_lt_0_7_pct": 54.49640287769785
+  },
+  "best_shift_on_edge_pct": {
+   "6": 55.39568345323741,
+   "12": 30.935251798561154,
+   "20": 17.446043165467625
+  },
+  "oracle_shift_20_median_px": 7.0710678118654755,
+  "iris_shift_median_px": 10.076816988243895,
+  "iris_shift_p90_px": 28.87783065594033,
+  "oracle_scale_median": 1.0,
+  "oracle_shift_exceeds_iris_shift_by_3px_pct": 18.884892086330936
+ }
+}

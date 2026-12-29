@@ -1,0 +1,481 @@
+{
+ "note": "POST HOC, not pre-registered: canonicalized PuRe on the external annotation sets (visible images, M1). found = PuRe returned an outline on the whole image. coord fix = half-pixel fix of the whole-image PuRe estimate (primary, as on development data); raw = as returned.",
+ "sets": {
+  "pupilext": {
+   "n_visible": 256,
+   "n_visible_s_below_0p6": 256,
+   "s_median": 0.22,
+   "methods": {
+    "H0@fix": {
+     "M1": 13.3,
+     "n_correct": 34,
+     "M1_s_below_0p6": 13.3,
+     "detected": 100.0
+    },
+    "pure_wide@fix": {
+     "M1": 54.7,
+     "n_correct": 140,
+     "M1_s_below_0p6": 54.7,
+     "detected": 100.0,
+     "vs_H0": {
+      "only_method": 106,
+      "only_ref": 0,
+      "p_exact": 0.0
+     }
+    },
+    "L@fix": {
+     "M1": 79.3,
+     "n_correct": 203,
+     "M1_s_below_0p6": 79.3,
+     "detected": 100.0,
+     "vs_H0": {
+      "only_method": 170,
+      "only_ref": 1,
+      "p_exact": 0.0
+     }
+    },
+    "G@fix": {
+     "M1": 80.5,
+     "n_correct": 206,
+     "M1_s_below_0p6": 80.5,
+     "detected": 100.0,
+     "vs_H0": {
+      "only_method": 172,
+      "only_ref": 0,
+      "p_exact": 0.0
+     }
+    },
+    "F3@fix": {
+     "M1": 86.7,
+     "n_correct": 222,
+     "M1_s_below_0p6": 86.7,
+     "detected": 100.0,
+     "vs_H0": {
+      "only_method": 188,
+      "only_ref": 0,
+      "p_exact": 0.0
+     }
+    },
+    "H0@raw": {
+     "M1": 32.4,
+     "n_correct": 83,
+     "M1_s_below_0p6": 32.4,
+     "detected": 100.0
+    },
+    "pure_wide@raw": {
+     "M1": 65.2,
+     "n_correct": 167,
+     "M1_s_below_0p6": 65.2,
+     "detected": 100.0,
+     "vs_H0": {
+      "only_method": 85,
+      "only_ref": 1,
+      "p_exact": 0.0
+     }
+    },
+    "L@raw": {
+     "M1": 85.2,
+     "n_correct": 218,
+     "M1_s_below_0p6": 85.2,
+     "detected": 100.0,
+     "vs_H0": {
+      "only_method": 140,
+      "only_ref": 5,
+      "p_exact": 0.0
+     }
+    },
+    "G@raw": {
+     "M1": 86.3,
+     "n_correct": 221,
+     "M1_s_below_0p6": 86.3,
+     "detected": 100.0,
+     "vs_H0": {
+      "only_method": 141,
+      "only_ref": 3,
+      "p_exact": 0.0
+     }
+    },
+    "F3@raw": {
+     "M1": 92.6,
+     "n_correct": 237,
+     "M1_s_below_0p6": 92.6,
+     "detected": 100.0,
+     "vs_H0": {
+      "only_method": 154,
+      "only_ref": 0,
+      "p_exact": 0.0
+     }
+    }
+   },
+   "L_pick_share_visible": {
+    "H0": 21.1,
+    "L0.6": 13.7,
+    "L1.7": 4.7,
+    "L2.9": 59.4,
+    "L4.9": 1.2
+   },
+   "oracle_H0_or_ladder": 100.0,
+   "no_pupil_or_unusable": {
+    "n": 44,
+    "detected_H0": 29
+   }
+  },
+  "spectrosense": {
+   "n_visible": 285,
+   "n_visible_s_below_0p6": 46,
+   "s_median": 0.94,
+   "methods": {
+    "H0@fix": {
+     "M1": 90.2,
+     "n_correct": 257,
+     "M1_s_below_0p6": 82.6,
+     "detected": 99.6
+    },
+    "pure_wide@fix": {
+     "M1": 92.3,
+     "n_correct": 263,
+     "M1_s_below_0p6": 95.7,
+     "detected": 100.0,
+     "vs_H0": {
+      "only_method": 6,
+      "only_ref": 0,
+      "p_exact": 0.0312
+     }
+    },
+    "L@fix": {
+     "M1": 92.3,
+     "n_correct": 263,
+     "M1_s_below_0p6": 87.0,
+     "detected": 99.6,
+     "vs_H0": {
+      "only_method": 12,
+      "only_ref": 6,
+      "p_exact": 0.2379
+     }
+    },
+    "G@fix": {
+     "M1": 94.4,
+     "n_correct": 269,
+     "M1_s_below_0p6": 93.5,
+     "detected": 99.6,
+     "vs_H0": {
+      "only_method": 13,
+      "only_ref": 1,
+      "p_exact": 0.0018
+     }
+    },
+    "F3@fix": {
+     "M1": 90.5,
+     "n_correct": 258,
+     "M1_s_below_0p6": 87.0,
+     "detected": 99.6,
+     "vs_H0": {
+      "only_method": 2,
+      "only_ref": 1,
+      "p_exact": 1.0
+     }
+    },
+    "H0@raw": {
+     "M1": 90.2,
+     "n_correct": 257,
+     "M1_s_below_0p6": 82.6,
+     "detected": 99.6
+    },
+    "pure_wide@raw": {
+     "M1": 92.3,
+     "n_correct": 263,
+     "M1_s_below_0p6": 95.7,
+     "detected": 100.0,
+     "vs_H0": {
+      "only_method": 6,
+      "only_ref": 0,
+      "p_exact": 0.0312
+     }
+    },
+    "L@raw": {
+     "M1": 92.3,
+     "n_correct": 263,
+     "M1_s_below_0p6": 87.0,
+     "detected": 99.6,
+     "vs_H0": {
+      "only_method": 12,
+      "only_ref": 6,
+      "p_exact": 0.2379
+     }
+    },
+    "G@raw": {
+     "M1": 94.4,
+     "n_correct": 269,
+     "M1_s_below_0p6": 93.5,
+     "detected": 99.6,
+     "vs_H0": {
+      "only_method": 13,
+      "only_ref": 1,
+      "p_exact": 0.0018
+     }
+    },
+    "F3@raw": {
+     "M1": 90.5,
+     "n_correct": 258,
+     "M1_s_below_0p6": 87.0,
+     "detected": 99.6,
+     "vs_H0": {
+      "only_method": 2,
+      "only_ref": 1,
+      "p_exact": 1.0
+     }
+    }
+   },
+   "L_pick_share_visible": {
+    "H0": 79.6,
+    "L0.6": 13.7,
+    "L1.7": 4.6,
+    "L2.9": 1.8,
+    "L4.9": 0.4
+   },
+   "oracle_H0_or_ladder": 96.1,
+   "no_pupil_or_unusable": {
+    "n": 47,
+    "detected_H0": 47
+   }
+  },
+  "aria": {
+   "n_visible": 264,
+   "n_visible_s_below_0p6": 59,
+   "s_median": 0.83,
+   "methods": {
+    "H0@fix": {
+     "M1": 75.8,
+     "n_correct": 200,
+     "M1_s_below_0p6": 66.1,
+     "detected": 98.9
+    },
+    "pure_wide@fix": {
+     "M1": 76.9,
+     "n_correct": 203,
+     "M1_s_below_0p6": 74.6,
+     "detected": 100.0,
+     "vs_H0": {
+      "only_method": 6,
+      "only_ref": 3,
+      "p_exact": 0.5078
+     }
+    },
+    "L@fix": {
+     "M1": 83.0,
+     "n_correct": 219,
+     "M1_s_below_0p6": 81.4,
+     "detected": 98.9,
+     "vs_H0": {
+      "only_method": 20,
+      "only_ref": 1,
+      "p_exact": 0.0
+     }
+    },
+    "G@fix": {
+     "M1": 80.3,
+     "n_correct": 212,
+     "M1_s_below_0p6": 74.6,
+     "detected": 98.9,
+     "vs_H0": {
+      "only_method": 14,
+      "only_ref": 2,
+      "p_exact": 0.0042
+     }
+    },
+    "F3@fix": {
+     "M1": 76.5,
+     "n_correct": 202,
+     "M1_s_below_0p6": 67.8,
+     "detected": 98.9,
+     "vs_H0": {
+      "only_method": 2,
+      "only_ref": 0,
+      "p_exact": 0.5
+     }
+    },
+    "H0@raw": {
+     "M1": 75.8,
+     "n_correct": 200,
+     "M1_s_below_0p6": 66.1,
+     "detected": 98.9
+    },
+    "pure_wide@raw": {
+     "M1": 76.9,
+     "n_correct": 203,
+     "M1_s_below_0p6": 74.6,
+     "detected": 100.0,
+     "vs_H0": {
+      "only_method": 6,
+      "only_ref": 3,
+      "p_exact": 0.5078
+     }
+    },
+    "L@raw": {
+     "M1": 83.0,
+     "n_correct": 219,
+     "M1_s_below_0p6": 81.4,
+     "detected": 98.9,
+     "vs_H0": {
+      "only_method": 20,
+      "only_ref": 1,
+      "p_exact": 0.0
+     }
+    },
+    "G@raw": {
+     "M1": 80.3,
+     "n_correct": 212,
+     "M1_s_below_0p6": 74.6,
+     "detected": 98.9,
+     "vs_H0": {
+      "only_method": 14,
+      "only_ref": 2,
+      "p_exact": 0.0042
+     }
+    },
+    "F3@raw": {
+     "M1": 76.5,
+     "n_correct": 202,
+     "M1_s_below_0p6": 67.8,
+     "detected": 98.9,
+     "vs_H0": {
+      "only_method": 2,
+      "only_ref": 0,
+      "p_exact": 0.5
+     }
+    }
+   },
+   "L_pick_share_visible": {
+    "H0": 64.0,
+    "L0.6": 8.3,
+    "L1.7": 16.7,
+    "L2.9": 6.8,
+    "L4.9": 4.2
+   },
+   "oracle_H0_or_ladder": 83.7,
+   "no_pupil_or_unusable": {
+    "n": 36,
+    "detected_H0": 36
+   }
+  },
+  "apure": {
+   "n_visible": 360,
+   "n_visible_s_below_0p6": 4,
+   "s_median": 0.99,
+   "methods": {
+    "H0@fix": {
+     "M1": 99.4,
+     "n_correct": 358,
+     "M1_s_below_0p6": 100.0,
+     "detected": 100.0
+    },
+    "pure_wide@fix": {
+     "M1": 99.4,
+     "n_correct": 358,
+     "M1_s_below_0p6": 100.0,
+     "detected": 100.0,
+     "vs_H0": {
+      "only_method": 0,
+      "only_ref": 0,
+      "p_exact": 1.0
+     }
+    },
+    "L@fix": {
+     "M1": 99.4,
+     "n_correct": 358,
+     "M1_s_below_0p6": 100.0,
+     "detected": 100.0,
+     "vs_H0": {
+      "only_method": 0,
+      "only_ref": 0,
+      "p_exact": 1.0
+     }
+    },
+    "G@fix": {
+     "M1": 99.4,
+     "n_correct": 358,
+     "M1_s_below_0p6": 100.0,
+     "detected": 100.0,
+     "vs_H0": {
+      "only_method": 0,
+      "only_ref": 0,
+      "p_exact": 1.0
+     }
+    },
+    "F3@fix": {
+     "M1": 99.4,
+     "n_correct": 358,
+     "M1_s_below_0p6": 100.0,
+     "detected": 100.0,
+     "vs_H0": {
+      "only_method": 0,
+      "only_ref": 0,
+      "p_exact": 1.0
+     }
+    },
+    "H0@raw": {
+     "M1": 99.4,
+     "n_correct": 358,
+     "M1_s_below_0p6": 100.0,
+     "detected": 100.0
+    },
+    "pure_wide@raw": {
+     "M1": 99.4,
+     "n_correct": 358,
+     "M1_s_below_0p6": 100.0,
+     "detected": 100.0,
+     "vs_H0": {
+      "only_method": 0,
+      "only_ref": 0,
+      "p_exact": 1.0
+     }
+    },
+    "L@raw": {
+     "M1": 99.4,
+     "n_correct": 358,
+     "M1_s_below_0p6": 100.0,
+     "detected": 100.0,
+     "vs_H0": {
+      "only_method": 0,
+      "only_ref": 0,
+      "p_exact": 1.0
+     }
+    },
+    "G@raw": {
+     "M1": 99.4,
+     "n_correct": 358,
+     "M1_s_below_0p6": 100.0,
+     "detected": 100.0,
+     "vs_H0": {
+      "only_method": 0,
+      "only_ref": 0,
+      "p_exact": 1.0
+     }
+    },
+    "F3@raw": {
+     "M1": 99.4,
+     "n_correct": 358,
+     "M1_s_below_0p6": 100.0,
+     "detected": 100.0,
+     "vs_H0": {
+      "only_method": 0,
+      "only_ref": 0,
+      "p_exact": 1.0
+     }
+    }
+   },
+   "L_pick_share_visible": {
+    "H0": 85.0,
+    "L0.6": 9.7,
+    "L1.7": 4.4,
+    "L2.9": 0.8,
+    "L4.9": 0.0
+   },
+   "oracle_H0_or_ladder": 100.0,
+   "no_pupil_or_unusable": {
+    "n": 0,
+    "detected_H0": 0
+   }
+  }
+ }
+}

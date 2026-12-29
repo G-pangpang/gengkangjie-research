@@ -1,0 +1,9 @@
+{
+ "best_classical": "pure",
+ "B3_occ_absdiam": {
+  "pass_": true,
+  "tts": 14.839758027023926,
+  "classical": 32.31538560920847,
+  "subjects_better": "82/95"
+ }
+}

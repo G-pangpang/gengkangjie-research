@@ -1,0 +1,19 @@
+{
+ "registered_at": "2026-11-06 ~20:45, before any downstream (blink-trace) analysis on any split",
+ "question": "Downstream pupillometry: around blinks, how much data must be discarded (blink padding) before pupil-diameter samples are accurate, and how much does TTS recover? Standard practice pads blinks by ~50-150 ms and interpolates.",
+ "models": "frozen runs from final_freeze.json (best.pt), unchanged; EllSeg-all zero-shot; PuRe (x1, as chosen on VAL in classical_val.json); official labels. No training or tuning.",
+ "episodes": "per subject, maximal runs of non-clean label rows (clean = state 0 and lid margin >= 8 px with a valid pupil fit) that contain >= 1 closed row (states 1-4), are bracketed by clean rows, and are <= 60 rows (1 s) long",
+ "frames": "every row of each episode plus 10 rows before and after, decoded from the original videos exactly as amodal_prepare.py (orientation, 320x240 INTER_AREA). Cache: data/cache/amodal_blink/{split}_*",
+ "reference": "rows inside an episode: radius linearly interpolated between the label radii (sqrt(ab) of the official pupil-landmark ellipse) of the two bracketing clean rows; same reference as the deep-occlusion evaluation. Closed rows (states 1-4) are not scored.",
+ "distance": "d = rows from the nearest closed row of the same episode (1 = adjacent)",
+ "metric": "per subject and distance d = 1..10: median |r_pred / r_ref - 1| over scored rows (>= 10 rows), subject macro, seed mean for trained arms",
+ "required_padding": "p_req(method) = smallest p in 0..10 such that the subject-macro error is <= 5% at every d in p+1..10 that has >= 3 qualifying subjects; reported in rows and ms (60 Hz). 11 means 'not reached within 10 rows'",
+ "recovered_data": "rows of the recording that lie within p_req(PuRe) of a closed row but beyond p_req(TTS) (non-closed rows inside episodes), as % of all non-closed rows and as ms per blink; the same versus a fixed 100 ms (6-row) rule, descriptive",
+ "silent_bias": "state-5 and touch rows NOT inside any blink episode (occlusion without closure, e.g. downward gaze or lid droop) are not removed by blink-based cleaning: % of the recording and median signed diameter bias of PuRe / official label / TTS vs the TTS-style reference (nearest clean row within +-2), descriptive",
+ "hypotheses_TEST": {
+  "D1": "p_req(TTS) < p_req(PuRe) and p_req(TTS) < p_req(official label)",
+  "D2": "at d = 1-3 (pooled rows), TTS seed-mean subject median error < PuRe and < official label, macro over subjects, and lower in >= ceil(2/3 x qualifying subjects) for each comparison"
+ },
+ "descriptive": ["error-vs-distance curves for label, PuRe, modal, cond, synth, EllSeg-all, ellseg_clean, ellseg_tts, tts, tts_only", "blink-locked mean normalized diameter traces (closing phase aligned to first closed row, opening phase to last closed row)", "noise floor: same interpolation applied to clean rows (amodal_eval_deep.py convention)"],
+ "procedure": "develop and debug on VAL (5, 10, 18); thresholds above are fixed now and not changed after seeing VAL; TEST run once, refuse to overwrite"
+}

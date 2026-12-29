@@ -1,0 +1,19 @@
+[
+ {
+  "file": "code/apure_extract_frames.py",
+  "old_sha256": "35c6b4d58ad0a9a73811b191015a469a235aafe2ec5941a13cd6a37ed580e0a8",
+  "new_sha256": "755448aaed23dd7fbfcf5c270cb939f955448685ab9f562470d94f5aa074a8d4",
+  "utc": "2026-11-11T03:46:25",
+  "reason": "Bug fix only: cv2.imwrite silently fails on the non-ASCII project path, so the first launch wrote no frame and logged no video; PNG is now encoded with cv2.imencode and written with Path.write_bytes. Sampling, frame indices and decoding are unchanged."
+ },
+ {
+  "file": "code/apure_extract_frames.py",
+  "old_sha256": "755448aaed23dd7fbfcf5c270cb939f955448685ab9f562470d94f5aa074a8d4",
+  "new_sha256": "6f9c784b900957e9e71e9af37fc3a10c6142f3a4f0faf050a38b393157c7e8ec",
+  "utc": "2026-11-11T03:51:49",
+  "reason": "Decoder change (v3): 4 of 80 videos (1F audio left, 1M/2M/4F baseline left) contain corrupted h264 packets; read-count decoding stopped there and 13 frozen items could not be extracted. v3 indexes frames by decoder timestamp (round(pts*60)) and keeps reading so FFmpeg resynchronises. Frozen sampling and frame indices unchanged. Check (extraction_comparison.json): the 347 items written by both decoders have identical PNG sha256; pts index equals read count before the first failure in all 80 videos; no duplicate indices. All detectors must use the v3 decoder on APURE.",
+  "evidence_sha256": {
+   "research/apure_protocol/extraction_comparison.json": "e07a1f3479515a7ab08c1f00b86a4357f623c5c3af06b6311cf5d7e2a9fb4ec4"
+  }
+ }
+]

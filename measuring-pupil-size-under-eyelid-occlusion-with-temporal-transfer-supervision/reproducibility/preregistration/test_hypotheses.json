@@ -1,0 +1,34 @@
+{
+ "registered_at": "2026-11-05T21:40",
+ "registered_by": "Claude (Direction One amodal study)",
+ "status": "Pre-registered before any TEST inference and before ellseg_tts VAL results exist. VAL information seen so far: wave-1 (modal/cond/cond_clean/tts/tts_couple), tts_only, synth, tts_synth complete VAL analyses; ellseg_clean_s0 log lines at steps 1500/3000 only.",
+ "test_subjects": [3, 6, 9, 12, 16, 19],
+ "checkpoint_primary": "best (VAL-selected, score = mean subject-macro C5 over clean/touch/state5)",
+ "checkpoint_secondary": "last (reported, not used for decisions)",
+ "frames": "all TEST cache frames with a temporal-transfer reference (amodal_test_eval.py); deep-occlusion bins from amodal_eval_deep.py test (best.pt)",
+ "unit_of_replication": "seed (3 per arm) for paired run comparisons; subject (6) for consistency; subject-macro averages",
+ "primary": {
+  "H1_tts_vs_cond": "Replicates G1 on TEST: mean over seeds of (tts - cond) state5 C5 >= +5 pp AND state5 |diam| delta < 0 AND >= 2/3 seeds with positive state5 C5 delta AND >= 4/6 subjects with positive seed-mean state5 C5 delta AND clean C5 delta >= -1 pp."
+ },
+ "secondary_confirmatory": {
+  "H2_tts_vs_synth": "(tts - synth): mean state5 C5 delta > 0 AND mean state5 |diam| delta < 0 AND >= 2/3 seeds positive (C5) AND >= 4/6 subjects positive (seed-mean C5).",
+  "H3_tts_vs_ellseg_zeroshot": "seed-mean tts state5 C5 > EllSeg-all zero-shot AND seed-mean tts state5 |diam| < zero-shot AND >= 4/6 subjects with tts (seed-mean) C5 > zero-shot.",
+  "H4_ellseg_tts_vs_ellseg_clean": "Architecture-agnostic TTS: (ellseg_tts - ellseg_clean) mean state5 C5 delta > 0 AND mean state5 |diam| delta < 0 AND >= 2/3 seeds positive (C5). Registered before any ellseg_tts VAL result.",
+  "H5_deep_coupling": "From the exploratory VAL deep-occlusion observation: tts_couple has lower state5 deep-frame median |diam| error than tts in BOTH bins d3-6 and d7-15 (seed means), with >= 2/3 seeds lower in each bin. If it fails, coupling remains unclaimed (G2 already failed on VAL).",
+  "H6_deep_completion": "tts seed-mean state5 deep-frame |diam| error is lower than EllSeg-all zero-shot AND lower than synth in both bins d3-6 and d7-15 (frames beyond the +-2-row TTS supervision range)."
+ },
+ "descriptive_only": [
+  "tts_only vs tts (ablation of the visibility-conditioned term)",
+  "tts_synth vs tts (adding synthetic occlusion)",
+  "modal, cond_clean, official modal label",
+  "last-checkpoint results",
+  "LPW cross-dataset center error (non-regression; EllSeg-all weights were trained with LPW, so EllSeg on LPW is not zero-shot)"
+ ],
+ "subject_rule_clarification_2026-11-05T21:55": "'>= 4/6 subjects' means >= ceil(2/3 x number of TEST subjects with >= 5 frames in the category) (= 4 when all 6 qualify), matching the 2/3 rule used for G1 on VAL. Clarified during the VAL dry run of amodal_test_report.py, before any TEST inference.",
+ "addendum_2026-11-06T00:19": {
+  "context": "Added AFTER the wave-2 VAL deep-occlusion evaluation (which now includes tts_only, synth, tts_synth, ellseg_*) and BEFORE any TEST inference. H1-H6 and the main method (tts) are unchanged.",
+  "H7_deep_vis_tradeoff": "tts_only (TTS without the visibility-conditioned loss) has lower state5 deep-frame median |diam| error than tts in BOTH bins d3-6 and d7-15 (seed means), with >= 2/3 seeds lower in each bin. VAL: d3-6 7.3 vs 9.9, d7-15 10.1 vs 12.9. Interpretation if confirmed: the visibility-conditioned term trades deep-occlusion diameter for near-occlusion center accuracy (VAL state5 C5 41.0 vs 37.9)."
+ },
+ "multiplicity": "One primary hypothesis. H2-H6 are reported individually with per-seed and per-subject values, no multiplicity correction; any failure is reported as such and the corresponding claim is dropped or weakened.",
+ "no_retuning": "No hyperparameter, checkpoint rule, arm definition or threshold changes after TEST inference. TEST is evaluated once (amodal_test_eval.py refuses to overwrite)."
+}

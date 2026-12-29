@@ -1,0 +1,150 @@
+{
+ "1F/video with stimuli/eye_left.mp4": {
+  "container": 16252,
+  "decoded": 16060,
+  "first_failure_after": 2206,
+  "pts_index_mismatch_before_failure": 0,
+  "runs": [
+   [
+    0,
+    2207
+   ],
+   [
+    2400,
+    16251
+   ]
+  ],
+  "n_runs": 2,
+  "unique": 16060
+ },
+ "1M/baseline/eye_left.mp4": {
+  "container": 16261,
+  "decoded": 16069,
+  "first_failure_after": 777,
+  "pts_index_mismatch_before_failure": 0,
+  "runs": [
+   [
+    0,
+    776
+   ],
+   [
+    778,
+    778
+   ],
+   [
+    970,
+    971
+   ],
+   [
+    780,
+    780
+   ],
+   [
+    973,
+    16260
+   ]
+  ],
+  "n_runs": 5,
+  "unique": 16069
+ },
+ "2M/baseline/eye_left.mp4": {
+  "container": 18249,
+  "decoded": 17934,
+  "first_failure_after": 4185,
+  "pts_index_mismatch_before_failure": 0,
+  "runs": [
+   [
+    0,
+    4184
+   ],
+   [
+    4186,
+    4186
+   ],
+   [
+    4188,
+    4188
+   ],
+   [
+    4500,
+    4500
+   ],
+   [
+    4502,
+    4504
+   ],
+   [
+    4506,
+    4508
+   ],
+   [
+    4510,
+    4510
+   ],
+   [
+    4479,
+    4479
+   ],
+   [
+    4511,
+    18248
+   ]
+  ],
+  "n_runs": 9,
+  "unique": 17934
+ },
+ "4F/baseline/eye_left.mp4": {
+  "container": 18037,
+  "decoded": 17689,
+  "first_failure_after": 3346,
+  "pts_index_mismatch_before_failure": 0,
+  "runs": [
+   [
+    0,
+    3345
+   ],
+   [
+    3505,
+    3505
+   ],
+   [
+    3346,
+    3346
+   ],
+   [
+    3507,
+    3509
+   ],
+   [
+    3350,
+    3350
+   ],
+   [
+    3510,
+    4690
+   ],
+   [
+    4882,
+    4882
+   ],
+   [
+    4692,
+    4692
+   ],
+   [
+    4884,
+    4885
+   ],
+   [
+    4694,
+    4694
+   ],
+   [
+    4886,
+    18036
+   ]
+  ],
+  "n_runs": 11,
+  "unique": 17689
+ }
+}

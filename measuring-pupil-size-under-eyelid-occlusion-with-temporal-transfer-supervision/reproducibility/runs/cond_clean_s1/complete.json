@@ -1,0 +1,20 @@
+{
+ "arm": "cond_clean",
+ "seed": 1,
+ "cfg": {
+  "steps": 30000,
+  "batch": 16,
+  "lr": 0.0002,
+  "wd": 0.0001,
+  "warmup": 1000,
+  "eval_every": 3000,
+  "tau": 2.0,
+  "workers": 6
+ },
+ "best_score": 52.676830937510225,
+ "best_step": 3000,
+ "seconds": 1757.0440442562103,
+ "code_sha256": "1d7c98fd918790e060959d93c817cfc71f639a1ad2a7460449f677917cddfec9",
+ "best_sha256": "4a3e4dc09db5c3f90995c24a880799c784acb391715064fddc19acc0a60caeaa",
+ "last_sha256": "263a65afca432c88ae3d41f0d18990b4d2f1b855ac99a4bfee161cf47e7a5416"
+}

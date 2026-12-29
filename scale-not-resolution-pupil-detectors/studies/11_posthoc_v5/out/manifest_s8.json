@@ -1,0 +1,13 @@
+{
+ "step": "s8",
+ "note": "POST HOC on frozen data; written by posthoc_v5_20261211",
+ "utc": "2026-12-11 04:04:18",
+ "python": "3.9.23",
+ "numpy": "1.26.4",
+ "inputs": {
+  "posthoc_v5_20261211/scripts/s8_audit_check.py": "e21f4bed8a8c57aa81897074e0f50c49cfcfeff874c737b9c744f3e4691c35ca"
+ },
+ "outputs": {
+  "posthoc_v5_20261211/out/audit_check_v5.json": "638f37a84de568931570e0eefd0b4dfd6aea074689331b36a0788b6ccf3750a7"
+ }
+}

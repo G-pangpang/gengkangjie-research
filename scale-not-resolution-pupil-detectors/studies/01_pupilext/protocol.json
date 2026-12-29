@@ -1,0 +1,117 @@
+{
+ "date": "2026-11-05",
+ "stage": "external validation 1 (first untouched device for the v2 line)",
+ "data": {
+  "source": "PupilEXT stereo demo recording (Zandi et al. 2021, Front. Neurosci.); two Basler acA2040-120um, 2048x1536, ~30 fps, 2236 synchronised pairs, one participant, one session",
+  "zip_sha256": {
+   "cam0": "27985ab8b5dcedec59f173351875ba8d06a60fb26bb5d86e4b7aaa68f3991b66",
+   "cam1": "de7721d0066ec9bbedd9aeaa700371a09b49fe61297bd41587d9597c4db4f4c5",
+   "calib": "43c83ba99ce0255c754a3a7879e8d6b6f810a4aee4d7ac1b75c75efc821f226d"
+  },
+  "camera_mapping": "cam0 = calibration primary (detector-free SIFT check, data_check.json)",
+  "status": "never scored by any method of this project before this protocol"
+ },
+ "disclosures": [
+  "Feasibility look (downscaled, no detector): cam0 frames 100, 600, 1000, 1600, 2100 and cam1 frame 1000. Visual estimate: pupil ~64-107 px native, i.e. ~0.23-0.38x the source view scale after letterbox.",
+  "SIFT correspondences on skin texture (no pupil information) for camera mapping and F_self.",
+  "Mean grey per frame computed (label-free); ~175 frames per camera are dark (lights-off periods)."
+ ],
+ "arms": {
+  "primary": "MH-Canon v1.0 frozen (mh_canon_freeze.json), 3DeepVOG original weights; methods H0, H1, MH, MH_pupil, MH_centre_H0flag",
+  "secondary": [
+   "same methods with replay_s0/s1/s2 (mean of 3)",
+   "RITnet author weights: H0 and MH",
+   "PuRe any/t066 (primary classical baseline)",
+   "PuRe-wide any/t066",
+   "ElSe any",
+   "ExCuSe any",
+   "PuReST any/t066: each camera run as one sequence in time order (contiguous 30 fps video), reset at start"
+  ],
+  "not_included": "No v1.1 variant (none is developed). v1.1 must be validated on a different untouched set."
+ },
+ "input": "each full native 2048x1536 frame, single image (PuReST: sequence), no ROI, no per-device tuning; all frames of both cameras are predicted",
+ "annotation": {
+  "set": "150 equal index bins over 2236 frames, one random frame per bin (seed 20261105), both cameras -> 300 images, shuffled order; 50-image repeat subset re-annotated in pass 2 (>=12 h later or by a second annotator)",
+  "rules": "ANNOTATION_GUIDE.md; states visible / none / unusable; >=6 boundary clicks; ellipse = cv2.fitEllipse; pixel-centre convention; annotator blind to all method outputs",
+  "reference": "annotated ellipse centre c and major axis D (native px)"
+ },
+ "metrics": {
+  "primary": "M1 rel10: accepted and |c_hat - c| <= 0.1*D, over pass-1 visible images (both cameras pooled; misses count as failures)",
+  "secondary": [
+   "native C5 / C10 / C20 px",
+   "detection rate on visible",
+   "false accepts on none images",
+   "median error of accepted visible",
+   "per-camera results",
+   "stereo (all 2236 pairs, F_self): SC(tau) = both accepted and Sampson distance <= tau, tau in {5,10,20} px (10 primary); IA(tau) = both accepted and > tau; ONE = exactly one camera accepted",
+   "proxy validity on annotated pairs with both views visible: precision = P(both rel10-correct | SC(10)), recall = P(SC(10) | both rel10-correct)",
+   "annotation repeatability: centre difference and relative diameter difference on the repeat subset"
+  ]
+ },
+ "acceptance": "each arm uses its own flag as in Phase 1 (MH found = H0|H1; MH_pupil; MH_centre_H0flag; classical any/t066 as in pure_protocol.json). Coordinates: PuRe/ElSe/ExCuSe half-pixel convention fix c + 0.5/s - 0.5 primary, raw secondary; PuReST raw only (its per-frame tracking scale is not exposed).",
+ "statistics": "paired moving-block bootstrap over the 150 bins (block 10 bins, 5000 reps, seed 20261105) for annotated metrics; stereo metrics: moving-block bootstrap over frames (block 150 frames, 5000 reps)",
+ "hypotheses": {
+  "X1": "M1: MH(original) - H0(original) >= 10 pp and 95% CI lower bound > 0",
+  "X2": "M1: MH(original) >= PuRe any and >= PuRe t066 (point estimates)",
+  "X2b": "M1: MH(original) >= PuReST any and >= PuReST t066 (point estimates)",
+  "X3": "SC(10): MH(original) - H0(original) > 0 with 95% CI lower bound > 0",
+  "X4": "Stereo proxy validity: precision(SC(10) -> both rel10-correct) >= 0.90 for MH(original)",
+  "X5": "Mechanism prediction: PuRe default minimum pupil size (~124 native px here) exceeds the pupil, so PuRe-wide any M1 > PuRe any M1"
+ },
+ "limitations": "one participant, one session, one rig, temporally correlated frames: a device-level case study, not a population estimate. Same author (research team) designs and scores; annotator is human and blind.",
+ "stereo_geometry": {
+  "method": "SIFT (6000 features, ratio 0.7) on full-resolution cam0/cam1 frames, pooled RANSAC fundamental matrix (2 px, 0.9999, 20000 it); no pupil detector, no labels",
+  "fit_frames": [
+   300,
+   400,
+   500,
+   600,
+   700,
+   800,
+   900,
+   1000,
+   1100,
+   1200,
+   1300,
+   1400,
+   1500,
+   1600,
+   1700,
+   1800,
+   1900,
+   2000,
+   2100,
+   2200
+  ],
+  "heldout_frames": [
+   250,
+   350,
+   450,
+   550,
+   650,
+   750,
+   850,
+   950,
+   1050,
+   1150,
+   1250,
+   1350,
+   1450,
+   1550,
+   1650,
+   1750,
+   1850,
+   1950,
+   2050,
+   2150
+  ],
+  "fit_matches": 3391,
+  "fit_inliers": 2618,
+  "heldout_matches": 3334,
+  "heldout_median_sampson_px": 0.4959481851285379,
+  "heldout_frac_le_2px": 0.829634073185363,
+  "calibration_F_heldout_median_sampson_px": 4.851613853642991,
+  "note": "The shipped stereo calibration shows a ~4.7 px systematic epipolar offset on this recording (rig likely moved after calibration); F_self is primary, calibration F secondary."
+ },
+ "annotation_set_sha256": "2ce3c90222d6eb4e9949032c7ae3faa4201f4b1398270bbc436c4e7d04533e06"
+}

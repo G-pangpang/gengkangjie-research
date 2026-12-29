@@ -1,0 +1,130 @@
+{
+ "stage": "APURE external test (direction A): pre-registration of arms, analyses and decision rules",
+ "status": "Written before any detector touched APURE. Annotation pass 1 was completed before this freeze (the protocol waited for the MH-Canon v1.1 freeze); research team did not read any annotated value before the freeze (only file integrity: code/apure_check_annotations.py).",
+ "data": {
+  "source": "APURE (La Rosa et al. 2024, Data 9:43; Zenodo 17914333, CC BY 4.0); F:/瞳孔数据集/APURE/extracted; archive MD5 d41af6ea8af20013605a73dcfa0e576d, 122/122 CRC",
+  "structure": "20 IDs (1F-10F, 1M-10M) x {audio, baseline} x {left, right} = 80 videos, 400x400, 60 fps",
+  "facts": [
+   "20 IDs come from 16 persons; 4 persons were recorded under both illuminations and the IDs are not identified: ID-level resampling overstates independence (disclosed).",
+   "IDs 1-5: low light 8-12 lux; IDs 6-10: high light 95-115 lux.",
+   "Stimulus: 2000 Hz tone, 500 ms, every 4 s for about 4 min; onsets only in the per-subject tables (\"audio\" column).",
+   "4 videos contain corrupted h264 packets (1F audio left; 1M, 2M, 4F baseline left), 192-337 frames each undecodable; decoder v3 for every arm."
+  ]
+ },
+ "annotation": {
+  "freeze_record": "cace4aa53f4a19bcf23239df5bbb561340673037faffb226efa37ec0b69edb3d",
+  "amendments": "0c35d66e05d55d48ba4383043d40e44b410e6ac7eb55d793322539031866c21f",
+  "rules": "ANNOTATION_GUIDE.md (identical to PupilEXT rules); states visible / none / unusable; >= 6 boundary clicks; cv2.fitEllipse; annotator A blind to all outputs",
+  "pass1": {
+   "complete_utc": "2026-11-11T08:50:27",
+   "sha256": "3cfb505a0fb41b19c30651ccd881487b353b0ebd09696551b2af8114c518f48e",
+   "items": 360
+  },
+  "pass2": "50 repeat items, >= 12 h after pass 1 (not before 2026-11-11T20:50:27Z); repeatability only, pass 1 stays the reference"
+ },
+ "annotation_set_sha256": "5eec411aad16ae0cc702b9291bf14e026e06cbb4f2512e152bb01281cf4eaab6",
+ "arms": {
+  "primary": "MH-Canon v1.0 (frozen 2026-11-04, mh_canon_freeze.json), 3DeepVOG original weights: H0, H1, MH, MH_pupil, MH_centre_H0flag; MH-Canon v1.1 (frozen 2026-11-11, mh_canon_v11_freeze.json): V1 static v11_run.make(m, \"v11b\") with found (default) and found_any (high recall, reported separately), V2 video tracker Tracker(make(\"original\",\"v11b\"), redetect_every=30, rule=\"c\") = \"track\". Both versions are cited from the monocular paper.",
+  "secondary": [
+   "v1.0 MH with replay_s0/s1/s2 (mean of 3) and RITnet (H0, MH)",
+   "v1.1 V1 with replay_s0 and RITnet",
+   "PuRe any / t066, PuRe-wide any / t066, ElSe any, ExCuSe any (PyPupilEXT 0.0.1, author defaults; raw and half-pixel-fixed coordinates, the better reported)",
+   "PuReST any / t066 (video, reset per video)",
+   "Pupil Labs 2D pipeline output in the per-subject tables (diameter, confidence, blink) for C6 and Z4 only"
+  ],
+  "frames": "annotated frames for every arm; additionally every 4th decodable frame (15 Hz) for ['v10:original', 'classic']; track and PuReST on every decodable frame (60 Hz)",
+  "decoder": "apure_video.frames v3: OpenCV, index = round(pts * fps / 1000), resynchronisation after corrupted packets; annotated frames are asserted pixel-identical to the frozen PNGs"
+ },
+ "run": {
+  "code_sha256": {
+   "apure_run.py": "678e29ff0dcf12197b76e66d1d01e8036b8fecfd7be620311351e381fef9166a",
+   "apure_video.py": "3f56b5cfe341c9737b23451b994bc79a727bdb3a47761259076d3ae19f3709f0",
+   "acommon.py": "2bc3018335d992020adf55d321d99f76159f58a2206783d1438943693498288d"
+  },
+  "command": "python -I code/apure_run.py --workers 2",
+  "compute": "about 13 GPU/CPU hours single process (dev timing), resumable per (arm, video)"
+ },
+ "frozen_dependencies": {
+  "<workstation>\\双目近红外\\experiments\\v2_geometry_consistency\\mh_canon.py": "0f42c3b2912ffc104350fb0cdb41a98245fa07dac6ec8f5bfd6a9e83fe98cd72",
+  "<workstation>\\双目近红外\\experiments\\v2_geometry_consistency\\backbones.py": "31b2512c63284a9cce7645b3225fa9472b259363769323acda02e336f303c025",
+  "<workstation>\\双目近红外\\experiments\\v2_geometry_consistency\\backbone_ritnet.py": "47ed2b7f1280373cada811121a299f36ba66d7fd608b5a0b7983ace76111077f",
+  "<workstation>\\双目近红外\\experiments\\v2_geometry_consistency\\mh_canon_v11.py": "a2e241ed404617f13485d2226d87dd3a8fc155cddd498063ac3beab6cd183f98",
+  "<workstation>\\双目近红外\\experiments\\v2_geometry_consistency\\v11_run.py": "472548f76b28240d24833c2d93b388649ee67976f97deac7516e7df993f47e9c",
+  "<workstation>\\双目近红外\\experiments\\v2_geometry_consistency\\v11_track.py": "852f0f9222182316ff27e0ab8e94b120bee195b61bd955a7a3e92821d7633c12",
+  "<workstation>\\双目近红外\\experiments\\v2_geometry_consistency\\mh_run.py": "14754a8c306b5d977d485c37bbf7dd9fa6a92edc5cee8112c4f587b0b6d828f6",
+  "<workstation>\\双目近红外\\experiments\\v2_geometry_consistency\\phase0_predict.py": "04d7d1195d2888e2d3857c1e60b9490bd3a279f7a93ecbf37be77f0e6fcf7d05",
+  "<workstation>\\双目近红外\\experiments\\v2_geometry_consistency\\common.py": "e15e8de12c6d6b43d992060a4d3a8963ea1e903a86f9edc1b8df3ef49c4cb9d2",
+  "<workstation>\\双目近红外\\experiments\\v2_geometry_consistency\\pure_baseline.py": "ca78fdcf2651b5c2ba4b56b56f9bad09496519bba3ee191bc8eac8270aaa854f",
+  "<workstation>\\双目近红外\\experiments\\v2_geometry_consistency\\pure_env.py": "95dba9ef11b818cac155962bbc9f031b06738b673bbc9b6539f1056fdc098c3e",
+  "<workstation>\\双目近红外\\experiments\\v2_geometry_consistency\\scale_sweep.py": "7c34e15d8e873309892a426cbc0d50ceed2f9b42b9cd7568b90f5e12eb5bfdd5",
+  "<workstation>\\双目近红外\\research\\v2_phase1_20261104\\mh_canon_freeze.json": "4efc9dbffb80a0e5bf499140e05c93b43176257f41f5cd8e8a00200bda8232a5",
+  "<workstation>\\双目近红外\\research\\v11_dev_20261111\\mh_canon_v11_freeze.json": "c7b13502417c9646cc0bcac6434518b13035d5a7de11c333399b57d1c6a56d60"
+ },
+ "eval": {
+  "code_sha256": "41f04c4abc99bc6e958ff8a0b0c86a787e5ccac838c75f81f73431096bb1aac4",
+  "helpers": {
+   "xlsx_dump.py": "2c9d6fe27bba19527613b1a459468bf32cbb47b24c136c387432acb417955903",
+   "apure_video.py": "3f56b5cfe341c9737b23451b994bc79a727bdb3a47761259076d3ae19f3709f0"
+  },
+  "synthetic_test": "code/apure_eval_synthtest.py (fully synthetic data with implanted effects; recovered before the freeze)"
+ },
+ "definitions": {
+  "D": "annotated major axis = max(w, h) of the fitted ellipse (native px)",
+  "s": "D * 0.6 / d_src, d_src = 43.925716400146484",
+  "M1": "accepted and centre error <= 0.1 D over pass-1 visible frames; misses count as failures",
+  "diameter": "every method: its major axis (native px)",
+  "plausibility": "diameter-based analyses keep an accepted sample only if its diameter lies within [0.5, 2] x the median accepted diameter of the same method in the same recording; annotated or method pairs with > 50 % change within 2 s are excluded (all methods and the human reference alike)",
+  "reference": "\"track\" (v1.1 V2) for proxy analyses; validity: M1 >= 0.95 on the annotations and >= 0.93 in each tertile of annotated s (replaces the draft criterion \"own amplitude <= 0.03\", which the synthetic test showed to be noise-dominated when the reference rarely fails)",
+  "amplitude": "ID fixed-effects logistic with log2(s / median s) and its square; amplitude = max - min over p5..p95 of x of the ID-averaged predicted probability"
+ },
+ "hypotheses": {
+  "Y1-Y5": "unchanged from 假设草案_解压前.md (sha256 81bfc32e...): Y1 mismatch stratum (recording median s < 0.6) MH - H0 >= 10 pp with ID-cluster CI lower > 0, \"not testable\" with < 3 IDs; Y2 matched stratum (0.6-1.5) MH - H0 CI lower > -3 pp; Y3 MH >= PuRe any and t066; Y3b MH >= PuReST any and t066; Y4 MH_centre_H0flag false accepts on \"none\" frames within 1 pp of H0; Y5 recording-level Spearman(s, MH - H0) < 0. MH = v1.0 original weights.",
+  "Z1a": "H0 M1 on the annotations: ID fixed-effects logistic with x, x^2, annotated aspect ratio and occlusion flag; LRT of (x, x^2) p < 0.05 (expected power 7-21 %, z1_power_sim.json).",
+  "Z1b": "amplitude A(H0) - A(method) for MH v1.0, v1.1 V1 and track: ID-cluster bootstrap CI lower bound > 0 (same covariates).",
+  "Z1c": "descriptive: H0 M1 low-light IDs minus high-light IDs, and the group coefficient with and without s.",
+  "Z1d": "powered test on every 15 Hz frame: H0 proxy-correct (centre within 0.1 x reference major of the track centre) ~ x + x^2 with ID fixed effects; holds if LRT p < 0.05 and the ID-cluster CI lower bound of A(H0) > 0; \"not interpretable\" if the reference validity fails. MH v1.0 analysed alike (flattening CI reported).",
+  "Z2": "on annotated frames where H0 and track are both M1-correct: slope of log(D_H0 / D_track) on log2(D) with ID fixed effects; holds if the ID-cluster CI excludes 0. Same for MH v1.0, v1.1 V1, PuReST (descriptive). Dense analogue reported. Own (D_hat - D)/D slopes descriptive only (errors-in-variables artefact).",
+  "Z3": "evoked dilation (mean 0.5-2.5 s after onset minus mean -0.5-0 s, % of baseline, epochs with >= 50 % valid samples in both windows, >= 5 epochs per recording, ID mean over eyes): H0 minus track, ID bootstrap CI excludes 0; direction compared with Z2.",
+  "C5a": "inter-ocular correlation of relative diameter series (15 Hz, both eyes valid, same frame index, Fisher z per recording, ID mean): track minus H0 CI lower > 0.",
+  "C5b": "inter-ocular agreement flag (both accepted and |log(D_L/D_R) - ID median| <= 0.1) as a label-free indicator of \"both eyes M1-correct\": precision >= 0.90 for track.",
+  "C6": "descriptive with ID-bootstrap CIs: evoked dilation per method (H0, MH, track, PuRe any, Pupil Labs); missingness post minus pre window per method (MNAR); human paired frames (member 0.5-2.5 s after the latest onset = post) as reference: method dilation minus human dilation on the same pairs.",
+  "Z4": "descriptive: Pupil Labs data loss (confidence < 0.8 or blink) ~ x + x^2 of the reference size with ID fixed effects (LRT, amplitude, CI).",
+  "C3_P2_P3": "descriptive checks of the frozen c3_prediction.json: median s low-light vs high-light IDs, within-ID p5-p95 span of annotated s. P1/P4 are background only (monocular paper)."
+ },
+ "onset_and_alignment": {
+  "sheets": "per-subject table, sheet whose name contains \"audio\" or \"stim\" (audio) / \"baseline\"; columns found by header substrings \"millisec\", \"audio\", \"diam\", \"conf\", \"blink\"",
+  "mapping": "row order = video frame index if the row count is within 2 % of the container frame count, otherwise round(milliseconds * 60 / 1000)",
+  "onsets": "rising edges of the \"audio\" flag; recording used for C6 / Z3 only if the median inter-onset interval is 3.5-4.5 s",
+  "alignment": "lag maximising the correlation between the valid Pupil Labs diameter and the track major on the 15 Hz grid within +-120 frames; shift applied if |lag| >= 8 frames and r >= 0.5; a recording is excluded from C6 / Z3 / Z4 if the lags of its first and last third differ by more than 30 frames",
+  "deviation_rule": "any table that does not fit these rules is reported and excluded from C6 / Z3 / Z4; no ad hoc parsing"
+ },
+ "statistics": {
+  "unit": "ID cluster bootstrap (20 IDs)",
+  "reps": "5000 (means, slopes); 1000 for analyses that refit a logistic model",
+  "seed": 20261111,
+  "alpha": 0.05,
+  "model": "IRLS logistic with ridge 1e-4 on non-intercept terms (statsmodels unavailable; no random effects)"
+ },
+ "fallback": {
+  "rule": "switch the main line to direction B (label-free deployment tool), C2 becomes secondary, if (i) the median within-ID p5-p95 span of annotated s < 1.15, or (ii) Z1d is interpretable and fails, or (iii) Z1d is not interpretable and Z1a fails",
+  "reason": "the original rule \"Z1a fails\" would trigger regardless of the truth at 7-21 % power (z1_power_sim.json)"
+ },
+ "deviations_from_draft": [
+  "sampling by stimulus-timing pairs + equidistant baseline frames (360 + 50) instead of per-video equidistant random frames (~300)",
+  "Z1-Z4, C5, C6 added after the 2026-11-11 redesign; Y1-Y5 unchanged",
+  "MH-Canon v1.1 (frozen 2026-11-11 by the monocular paper) added as an arm",
+  "IDs are not persons (disclosed above)",
+  "annotation pass 1 finished before the protocol freeze (protocol waited for v1.1); values not read before the freeze"
+ ],
+ "disclosures": [
+  "file names, sizes, CRC, container metadata (binocular session, before split)",
+  "audio_stimuli.xlsx opened 2026-11-11 (allowed): Subject ID, 2000 Hz, 70 dB for all 20 subjects; no timing",
+  "mp4 box structure parsed (no decoding): video track only, avc1, stts constant 1500/90000 s (60 fps)",
+  "data descriptor (La Rosa 2024) read by the literature subagent for protocol facts only; its figures with diameters not transcribed",
+  "annotation frames decoded and written (no pixel statistics; not viewed by research team); decodability probe of 4 damaged videos (success/failure and timestamps only)",
+  "no detector run, no Pupil Labs table opened",
+  "Development-only analyses used to set this protocol: W0/W1 report, z1_power_sim.json, synthetic test of the evaluation code."
+ ],
+ "division": "Direction A contributions: C2 (within-recording size dependence and its measurement consequences), C5, C6. Cross-device audit, design chart and all method development belong to the monocular paper and are cited.",
+ "frozen_utc": "2026-11-11T09:14:24"
+}

@@ -1,0 +1,65 @@
+{
+ "items_v1": 347,
+ "items_v3": 360,
+ "compared": 347,
+ "differing": [],
+ "only_v3": [
+  0,
+  2,
+  4,
+  6,
+  8,
+  10,
+  68,
+  70,
+  192,
+  194,
+  196,
+  212,
+  214
+ ],
+ "v3_videos_with_failures": {
+  "1F/video with stimuli/eye_left.mp4": {
+   "failed_reads": 192,
+   "first_failure_after": 2206,
+   "decoded": 16060,
+   "container": 16252
+  },
+  "1M/baseline/eye_left.mp4": {
+   "failed_reads": 191,
+   "first_failure_after": 777,
+   "decoded": 16069,
+   "container": 16261
+  },
+  "2M/baseline/eye_left.mp4": {
+   "failed_reads": 293,
+   "first_failure_after": 4185,
+   "decoded": 17934,
+   "container": 18249
+  },
+  "4F/baseline/eye_left.mp4": {
+   "failed_reads": 337,
+   "first_failure_after": 3346,
+   "decoded": 17689,
+   "container": 18037
+  }
+ },
+ "v3_pts_mismatch_before_failure": {},
+ "v3_duplicates": {},
+ "v3_missing": {},
+ "v3_written_after_failure": [
+  0,
+  2,
+  4,
+  6,
+  8,
+  10,
+  68,
+  70,
+  192,
+  194,
+  196,
+  212,
+  214
+ ]
+}

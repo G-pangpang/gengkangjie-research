@@ -1,0 +1,41 @@
+{
+ "note": "Local absolute paths replaced by \"<local path removed>\". Set the data paths before running the scripts.",
+ "files": [
+  {
+   "path": "code/r6c_riteyes.py",
+   "replacements": 1,
+   "sha256_original": "87b5a7b6b4dcafdc25f660a151b89d773eb86b9bff2c2fe1ab170ee549bebf3e",
+   "sha256_redacted": "3d2c6316484e0a0c5c68cfc831416ef54235c6a018e1ccdb4c0c176cebb5fbdd"
+  },
+  {
+   "path": "code/r6d_apure_analyse.py",
+   "replacements": 1,
+   "sha256_original": "aa7a77ad40e4020a56cdc7d210308f15f775f28e729ea1265956afe52eee7f1d",
+   "sha256_redacted": "77f7152065575bbf29b545f465f06c7449c955ad899e3d5213ca72c29c74c3fc"
+  },
+  {
+   "path": "code/r6d_apure_infer.py",
+   "replacements": 1,
+   "sha256_original": "84ffdaef284b35168d71f6511d5083b68f27c9d1ecfa8109034f223f5187f098",
+   "sha256_redacted": "0a8c12416bc3c6a3d49da5cbad7c6aef89787545fb4db3c910b41ee0c7bf29c4"
+  },
+  {
+   "path": "code/r6d_run_all.bat",
+   "replacements": 1,
+   "sha256_original": "fcdff04f5a123e30531711fc831cb1d9ed184f47063ee72d1c862fcc94a4607d",
+   "sha256_redacted": "3175b89c78ded8058a2ad075956b1900dbb486af8711655fab4d16877a23c24d"
+  },
+  {
+   "path": "preregistration/revision6_plan.md",
+   "replacements": 2,
+   "sha256_original": "f6ba1b9bf311a23fd9589c6425c7ce256548213dc97b95323502b5834690be67",
+   "sha256_redacted": "c3e7cb3ed9b6d881511b9803a795e445a435be581f67cfabd583b5ba68357ed9"
+  },
+  {
+   "path": "results/apure/run1_13subjects/r6d_analyse_run1.log",
+   "replacements": 1,
+   "sha256_original": "0a613831c22816b6d52ae5ee118257e803cbdb9439d8ef747db9453321eef3fe",
+   "sha256_redacted": "e03da5edff620a39e828b2d1542a5288a9e8cd8fcea7098cc2bc7e516e30a10c"
+  }
+ ]
+}

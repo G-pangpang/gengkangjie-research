@@ -1,0 +1,9 @@
+{
+ "pupilext_protocol.py": "acd2c20476311cf5aaef389250e47edf78fe2841e35e4a10e6f201c78e8de800",
+ "pupilext_data.py": "b061bfe631fadbb1496ff59bc10a4ae832f601d76edc255623b21a223ea67955",
+ "pupilext_check.py": "e36dd8e24134584bcd0719e7c89ed91af64fdfbed924bcaad2aef894ac3c87bd",
+ "mh_canon.py": "0f42c3b2912ffc104350fb0cdb41a98245fa07dac6ec8f5bfd6a9e83fe98cd72",
+ "backbones.py": "31b2512c63284a9cce7645b3225fa9472b259363769323acda02e336f303c025",
+ "backbone_ritnet.py": "47ed2b7f1280373cada811121a299f36ba66d7fd608b5a0b7983ace76111077f",
+ "pure_baseline.py": "ca78fdcf2651b5c2ba4b56b56f9bad09496519bba3ee191bc8eac8270aaa854f"
+}

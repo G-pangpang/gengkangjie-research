@@ -1,0 +1,20 @@
+{
+ "registered_at": "2026-11-06 (before any model inference on DK-Occ frames; written while the frame cache was being built)",
+ "benchmark": "DK-Occ: TEyeD-Dikablis (384x288 NIR, driving-related recordings T/SA/SS/R), cross-device, frozen models only (final_freeze.json runs, best.pt), no training, no tuning",
+ "prior_information": "Pilot on dikablisR_1_1 and DikablisSA_10_1 (both EXCLUDED from DK-Occ): on R_1_1 tts occluded |diam| 4.5% vs cond 23.7% / modal 29.1% / EllSeg 11.7%; on SA_10_1 (small pupils, r~13-15 px) tts OVER-estimated (+34%) while cond 9.1% / EllSeg 9.6%. Hence K6.",
+ "frames": "data/cache/dkocc (amodal_dik_prepare.py, seed 2026): per subject <=300 occluded frames (valid TEyeD pupil, TEyeD upper-lid occlusion fraction >= 0.25, clean frame within +-2) and <=150 clean frames",
+ "reference": "occluded frames: TEyeD ellipse of the nearest clean frame (gap 1 before 2; 40-80 ms at 25 Hz). TEyeD labels are semi-automatic; references are taken only from clean frames.",
+ "unit": "subject = <group>_<number>; subject-macro averages; seeds = 3 per arm",
+ "primary_metric": "median |relative diameter error| (sqrt(ab)) on occluded frames",
+ "hypotheses": {
+  "K1_tts_vs_cond (primary)": "seed-mean occluded |diam| error of tts < cond, >= 2/3 seeds lower, >= ceil(2/3 x subjects) with lower seed-mean error",
+  "K2_tts_vs_modal": "same rule vs modal",
+  "K3_tts_vs_synth": "same rule vs synth",
+  "K4_tts_vs_ellseg_zeroshot": "seed-mean tts occluded |diam| error < EllSeg-all zero-shot, >= ceil(2/3 x subjects) lower (caveat: EllSeg-all training data may include Dikablis-recorded public sets, so not guaranteed zero-shot)",
+  "K5_ellseg_tts_vs_ellseg_clean": "same rule as K1 for the EllSeg pair",
+  "K6_small_pupil_failure": "across subjects, Spearman(subject median clean-frame TEyeD pupil radius, tts seed-mean signed occluded diameter bias) < 0 with p < 0.05",
+  "K7_clean_nonregression": "tts clean-frame center C5 (vs TEyeD label, px scaled to 640x480) >= modal - 1 pp (seed means)"
+ },
+ "descriptive": ["tts_only, tts_couple, tts_synth, label (TEyeD's own occluded-frame ellipse vs reference)", "breakdown by group (T/SA/SS/R) and by occlusion bin 0.25-0.5 / >=0.5", "center C5/C10 on occluded frames (eye motion at 25 Hz makes centers noisy)"],
+ "no_retuning": "evaluated once (amodal_dik_eval.py refuses to overwrite); any failure is reported as such"
+}

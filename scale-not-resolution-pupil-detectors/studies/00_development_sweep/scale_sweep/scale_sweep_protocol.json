@@ -1,0 +1,69 @@
+{
+ "date": "2026-11-04",
+ "status": "pre-registered before any sweep prediction; development data (OpenEDS, ExCuSe seen in Phase 0)",
+ "conditions": [
+  [
+   "fov",
+   0.35
+  ],
+  [
+   "fov",
+   0.5
+  ],
+  [
+   "fov",
+   0.7
+  ],
+  [
+   "fov",
+   1.0
+  ],
+  [
+   "fov",
+   1.4
+  ],
+  [
+   "fov",
+   2.0
+  ],
+  [
+   "res",
+   0.25
+  ],
+  [
+   "res",
+   0.35
+  ],
+  [
+   "res",
+   0.5
+  ]
+ ],
+ "datasets": [
+  "openeds",
+  "excuse"
+ ],
+ "models": [
+  "original",
+  "replay_s0"
+ ],
+ "stride": 4,
+ "eval_set": "every 4th valid frame whose GT centre stays >=5% inside the frame at f=2 (labels define the frame set only, identical for every method/condition)",
+ "fill": "zoom-out canvas filled with the image median grey",
+ "metrics": [
+  "detection rate (method acceptance flag)",
+  "C5_orig: error/k <= 5 original px (misses count as failures)",
+  "C2_orig",
+  "OpenEDS: error/(k*D_gt) <= 0.1"
+ ],
+ "hypotheses": {
+  "Ha": "H0 and H1 C5_orig drop as f decreases below 1 (view-scale sensitivity of the fixed-input backbone)",
+  "Hb": "MH-Canon loses less than half of the H1 drop between f=1 and f=0.5 (both models, both datasets)",
+  "Hc": "at matched pupil pixel size, MH-Canon on the FOV axis is within 5pp of H1 on the RES axis (MH removes the view-scale component, leaving resolution)"
+ },
+ "code_sha256": {
+  "scale_sweep.py": "7c34e15d8e873309892a426cbc0d50ceed2f9b42b9cd7568b90f5e12eb5bfdd5",
+  "mh_canon.py": "0f42c3b2912ffc104350fb0cdb41a98245fa07dac6ec8f5bfd6a9e83fe98cd72",
+  "backbones.py": "31b2512c63284a9cce7645b3225fa9472b259363769323acda02e336f303c025"
+ }
+}

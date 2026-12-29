@@ -1,0 +1,566 @@
+{
+ "base": {
+  "n_frames": 160,
+  "n_halves": 320,
+  "annotation_states": {
+   "visible": 238,
+   "none": 27,
+   "unusable": 55
+  },
+  "frames_included": 122,
+  "frames_included_per_subject": {
+   "03": 19,
+   "04": 20,
+   "05": 2,
+   "06": 20,
+   "07": 19,
+   "08": 20,
+   "09": 20,
+   "10": 2
+  },
+  "D_px_p5_50_95": [
+   12.56,
+   15.36,
+   20.44
+  ],
+  "footprint_px_p5_50_95": [
+   2.94,
+   3.6,
+   4.79
+  ]
+ },
+ "R": {
+  "J1": {
+   "footprint_median_px": 3.6,
+   "H0_M1_pct": 0.0,
+   "bins": [
+    {
+     "px": "0-6",
+     "n": 122,
+     "observed": 0.0,
+     "predicted": 0.0,
+     "abs_diff_pp": 0.0
+    }
+   ],
+   "bins_judged": 1,
+   "pass_": true,
+   "criteria": "footprint median < 10 px; whole-frame H0 M1 <= 15%; |observed - predicted| <= 15 pp in every bin with >= 30 frames"
+  },
+  "J2": {
+   "pooled_pp": 88.52,
+   "ci95_pp": [
+    75.581,
+    97.102
+   ],
+   "subjects_positive": 7,
+   "per_subject_pp": {
+    "03": 100.0,
+    "04": 100.0,
+    "05": 0.0,
+    "06": 65.0,
+    "07": 94.74,
+    "08": 85.0,
+    "09": 100.0,
+    "10": 50.0
+   },
+   "pass_": true,
+   "criteria": "pooled >= 20 pp, CI low > 0, >= 6/8 subjects > 0"
+  },
+  "J3": {
+   "curve": {
+    "b0": -5.1921,
+    "b1": 2.3538,
+    "source_sha256": "e466479a1768bf23df38a04aace022fe5bc912b476f821d2f1673fc5e0062bc5"
+   },
+   "n_located": 120,
+   "located_pct_of_included": 98.36,
+   "observed_located_pct": 90.0,
+   "predicted_located_pct": 78.22,
+   "observed_all_pct": 88.52,
+   "predicted_all_pct": 78.03,
+   "all_diff_pp_ci95": [
+    -0.595,
+    18.337
+   ],
+   "pass_": true,
+   "criteria": "located frames: observed P M1 >= mean MR-NIRP-curve prediction - 10 pp"
+  },
+  "J4": {
+   "pooled_pp": 59.02,
+   "ci95_pp": [
+    31.429,
+    81.431
+   ],
+   "subjects_positive": 5,
+   "per_subject_pp": {
+    "03": 100.0,
+    "04": 90.0,
+    "05": 0.0,
+    "06": 65.0,
+    "07": 42.11,
+    "08": 70.0,
+    "09": 0.0,
+    "10": 0.0
+   },
+   "pass_": true,
+   "criteria": "pooled >= 10 pp, CI low > 0, >= 5/8 subjects > 0"
+  },
+  "J5": {
+   "n_frames_lt8": 122,
+   "M1_pct": 0.0,
+   "pass_": true,
+   "criteria": "EllSeg-all whole-frame M1 <= 20% on frames with footprint < 8 px"
+  },
+  "J6": {
+   "s_hat": {
+    "03": 0.1113,
+    "04": 0.1121,
+    "05": 0.0669,
+    "06": 0.0924,
+    "07": 0.0764,
+    "08": 0.0828,
+    "09": 0.0927,
+    "10": 0.1813
+   },
+   "s_annot": {
+    "03": 0.0978,
+    "04": 0.1053,
+    "05": 0.0658,
+    "06": 0.0784,
+    "07": 0.0723,
+    "08": 0.0809,
+    "09": 0.0827,
+    "10": 0.0541
+   },
+   "rel_err": {
+    "03": 0.138,
+    "04": 0.064,
+    "05": 0.018,
+    "06": 0.178,
+    "07": 0.057,
+    "08": 0.023,
+    "09": 0.121,
+    "10": 2.35
+   },
+   "s_hat_median": 0.0926,
+   "a_pass": true,
+   "b_subjects_within_25pct": 7,
+   "b_pass": true,
+   "c_subjects_overestimated": 8,
+   "c_pass": true,
+   "criteria": "(a) median s_hat < 0.6; (b) >= 7/8 subjects |s_hat/s - 1| <= 25%; (c) >= 6/8 subjects s_hat/s > 1"
+  }
+ },
+ "D": {
+  "methods": {
+   "base:whole:H0": {
+    "M1_pct": 0.0,
+    "CI95": [
+     0.0,
+     0.0
+    ],
+    "per_subject": {
+     "03": 0.0,
+     "04": 0.0,
+     "05": 0.0,
+     "06": 0.0,
+     "07": 0.0,
+     "08": 0.0,
+     "09": 0.0,
+     "10": 0.0
+    },
+    "found_on_nopupil_frames_pct": 100.0,
+    "diameter_ratio_median_on_correct": null
+   },
+   "base:whole:v10": {
+    "M1_pct": 0.0,
+    "CI95": [
+     0.0,
+     0.0
+    ],
+    "per_subject": {
+     "03": 0.0,
+     "04": 0.0,
+     "05": 0.0,
+     "06": 0.0,
+     "07": 0.0,
+     "08": 0.0,
+     "09": 0.0,
+     "10": 0.0
+    },
+    "found_on_nopupil_frames_pct": 100.0,
+    "diameter_ratio_median_on_correct": null
+   },
+   "base:whole:v11": {
+    "M1_pct": 0.0,
+    "CI95": [
+     0.0,
+     0.0
+    ],
+    "per_subject": {
+     "03": 0.0,
+     "04": 0.0,
+     "05": 0.0,
+     "06": 0.0,
+     "07": 0.0,
+     "08": 0.0,
+     "09": 0.0,
+     "10": 0.0
+    },
+    "found_on_nopupil_frames_pct": 100.0,
+    "diameter_ratio_median_on_correct": null
+   },
+   "base:whole:ms_seed": {
+    "M1_pct": 0.0,
+    "CI95": [
+     0.0,
+     0.0
+    ],
+    "per_subject": {
+     "03": 0.0,
+     "04": 0.0,
+     "05": 0.0,
+     "06": 0.0,
+     "07": 0.0,
+     "08": 0.0,
+     "09": 0.0,
+     "10": 0.0
+    },
+    "found_on_nopupil_frames_pct": 100.0,
+    "diameter_ratio_median_on_correct": null
+   },
+   "base:whole:recrop_z3": {
+    "M1_pct": 0.0,
+    "CI95": [
+     0.0,
+     0.0
+    ],
+    "per_subject": {
+     "03": 0.0,
+     "04": 0.0,
+     "05": 0.0,
+     "06": 0.0,
+     "07": 0.0,
+     "08": 0.0,
+     "09": 0.0,
+     "10": 0.0
+    },
+    "found_on_nopupil_frames_pct": 100.0,
+    "diameter_ratio_median_on_correct": null
+   },
+   "base:P:ms_seed": {
+    "M1_pct": 88.52,
+    "CI95": [
+     75.581,
+     97.102
+    ],
+    "per_subject": {
+     "03": 100.0,
+     "04": 100.0,
+     "05": 0.0,
+     "06": 65.0,
+     "07": 94.74,
+     "08": 85.0,
+     "09": 100.0,
+     "10": 50.0
+    },
+    "found_on_nopupil_frames_pct": 7.69,
+    "diameter_ratio_median_on_correct": 1.059
+   },
+   "base:P:H0": {
+    "M1_pct": 90.16,
+    "CI95": [
+     80.682,
+     96.694
+    ],
+    "per_subject": {
+     "03": 100.0,
+     "04": 85.0,
+     "05": 0.0,
+     "06": 85.0,
+     "07": 89.47,
+     "08": 100.0,
+     "09": 100.0,
+     "10": 0.0
+    },
+    "found_on_nopupil_frames_pct": 7.69,
+    "diameter_ratio_median_on_correct": 1.0
+   },
+   "base:P:v10": {
+    "M1_pct": 95.08,
+    "CI95": [
+     88.235,
+     98.726
+    ],
+    "per_subject": {
+     "03": 100.0,
+     "04": 100.0,
+     "05": 0.0,
+     "06": 90.0,
+     "07": 94.74,
+     "08": 100.0,
+     "09": 100.0,
+     "10": 50.0
+    },
+    "found_on_nopupil_frames_pct": 7.69,
+    "diameter_ratio_median_on_correct": 1.027
+   },
+   "ritnet:whole:H0": {
+    "M1_pct": 0.0,
+    "CI95": [
+     0.0,
+     0.0
+    ],
+    "per_subject": {
+     "03": 0.0,
+     "04": 0.0,
+     "05": 0.0,
+     "06": 0.0,
+     "07": 0.0,
+     "08": 0.0,
+     "09": 0.0,
+     "10": 0.0
+    },
+    "found_on_nopupil_frames_pct": 100.0,
+    "diameter_ratio_median_on_correct": null
+   },
+   "ritnet:whole:v11": {
+    "M1_pct": 0.82,
+    "CI95": [
+     0.0,
+     2.439
+    ],
+    "per_subject": {
+     "03": 0.0,
+     "04": 5.0,
+     "05": 0.0,
+     "06": 0.0,
+     "07": 0.0,
+     "08": 0.0,
+     "09": 0.0,
+     "10": 0.0
+    },
+    "found_on_nopupil_frames_pct": 100.0,
+    "diameter_ratio_median_on_correct": 1.381
+   },
+   "ritnet:whole:ms_seed": {
+    "M1_pct": 0.0,
+    "CI95": [
+     0.0,
+     0.0
+    ],
+    "per_subject": {
+     "03": 0.0,
+     "04": 0.0,
+     "05": 0.0,
+     "06": 0.0,
+     "07": 0.0,
+     "08": 0.0,
+     "09": 0.0,
+     "10": 0.0
+    },
+    "found_on_nopupil_frames_pct": 100.0,
+    "diameter_ratio_median_on_correct": null
+   },
+   "ritnet:P:ms_seed": {
+    "M1_pct": 59.02,
+    "CI95": [
+     31.429,
+     81.431
+    ],
+    "per_subject": {
+     "03": 100.0,
+     "04": 90.0,
+     "05": 0.0,
+     "06": 65.0,
+     "07": 42.11,
+     "08": 70.0,
+     "09": 0.0,
+     "10": 0.0
+    },
+    "found_on_nopupil_frames_pct": 0.0,
+    "diameter_ratio_median_on_correct": 0.983
+   },
+   "ritnet:P:H0": {
+    "M1_pct": 51.64,
+    "CI95": [
+     25.795,
+     76.667
+    ],
+    "per_subject": {
+     "03": 100.0,
+     "04": 80.0,
+     "05": 0.0,
+     "06": 70.0,
+     "07": 36.84,
+     "08": 35.0,
+     "09": 0.0,
+     "10": 0.0
+    },
+    "found_on_nopupil_frames_pct": 0.0,
+    "diameter_ratio_median_on_correct": 0.945
+   },
+   "pure:whole:H0": {
+    "M1_pct": 0.0,
+    "CI95": [
+     0.0,
+     0.0
+    ],
+    "per_subject": {
+     "03": 0.0,
+     "04": 0.0,
+     "05": 0.0,
+     "06": 0.0,
+     "07": 0.0,
+     "08": 0.0,
+     "09": 0.0,
+     "10": 0.0
+    },
+    "found_on_nopupil_frames_pct": 100.0,
+    "diameter_ratio_median_on_correct": null
+   },
+   "pure:whole:L": {
+    "M1_pct": 13.93,
+    "CI95": [
+     3.546,
+     24.793
+    ],
+    "per_subject": {
+     "03": 31.58,
+     "04": 30.0,
+     "05": 0.0,
+     "06": 0.0,
+     "07": 0.0,
+     "08": 20.0,
+     "09": 0.0,
+     "10": 50.0
+    },
+    "found_on_nopupil_frames_pct": 100.0,
+    "diameter_ratio_median_on_correct": null
+   },
+   "pure:P:H0": {
+    "M1_pct": 67.21,
+    "CI95": [
+     41.856,
+     85.989
+    ],
+    "per_subject": {
+     "03": 94.74,
+     "04": 90.0,
+     "05": 0.0,
+     "06": 55.0,
+     "07": 15.79,
+     "08": 65.0,
+     "09": 95.0,
+     "10": 0.0
+    },
+    "found_on_nopupil_frames_pct": 100.0,
+    "diameter_ratio_median_on_correct": null
+   },
+   "pure:P:L": {
+    "M1_pct": 72.95,
+    "CI95": [
+     51.088,
+     89.431
+    ],
+    "per_subject": {
+     "03": 94.74,
+     "04": 95.0,
+     "05": 0.0,
+     "06": 60.0,
+     "07": 31.58,
+     "08": 70.0,
+     "09": 100.0,
+     "10": 0.0
+    },
+    "found_on_nopupil_frames_pct": 100.0,
+    "diameter_ratio_median_on_correct": null
+   },
+   "ellseg_all:whole:H0": {
+    "M1_pct": 0.0,
+    "CI95": [
+     0.0,
+     0.0
+    ],
+    "per_subject": {
+     "03": 0.0,
+     "04": 0.0,
+     "05": 0.0,
+     "06": 0.0,
+     "07": 0.0,
+     "08": 0.0,
+     "09": 0.0,
+     "10": 0.0
+    },
+    "found_on_nopupil_frames_pct": 15.38,
+    "diameter_ratio_median_on_correct": null
+   }
+  },
+  "D_bins": [
+   {
+    "D_px": "0-10",
+    "n": 1,
+    "P_M1_pct": 100.0,
+    "P_M1_located_pct": 100.0,
+    "predicted_pct": 50.71,
+    "H0_M1_pct": 0.0
+   },
+   {
+    "D_px": "10-14",
+    "n": 21,
+    "P_M1_pct": 71.43,
+    "P_M1_located_pct": 75.0,
+    "predicted_pct": 69.67,
+    "H0_M1_pct": 0.0
+   },
+   {
+    "D_px": "14-18",
+    "n": 68,
+    "P_M1_pct": 88.24,
+    "P_M1_located_pct": 89.55,
+    "predicted_pct": 77.45,
+    "H0_M1_pct": 0.0
+   },
+   {
+    "D_px": "18-22",
+    "n": 32,
+    "P_M1_pct": 100.0,
+    "P_M1_located_pct": 100.0,
+    "predicted_pct": 85.59,
+    "H0_M1_pct": 0.0
+   },
+   {
+    "D_px": ">=22",
+    "n": 0,
+    "P_M1_pct": null,
+    "P_M1_located_pct": null,
+    "predicted_pct": null,
+    "H0_M1_pct": null
+   }
+  ],
+  "n_nopupil_frames": 13,
+  "locator": {
+   "no_face_pct": 0.0,
+   "eye_from_cascade_pct": {
+    "L": 85.0,
+    "R": 76.25
+   }
+  },
+  "repeat": {
+   "n": 50,
+   "state_agreement_pct": 100.0,
+   "n_both_visible": 37,
+   "centre_dist_px_median": 0.39,
+   "major_rel_diff_median_pct": 2.67,
+   "centre_within_0p1_major_pct": 100.0
+  }
+ },
+ "provenance": {
+  "utc": "2026-12-11 01:28:14",
+  "annotator": "E",
+  "repeat_present": true,
+  "script_sha256": "2cac638ab154daeb56411efb321593a97ec3ac4d6762d15a609eea1d4eef8b56",
+  "predictions_sha256": "8f1a334d42ca95da145ffd5d19824bca923673adb69d4c20d08c37adff49d45d",
+  "pass1_sha256": "435cebbc8bf845c7eac0572d6a6935ab17d9d8416fda63452f4c7fc7986e222b"
+ }
+}

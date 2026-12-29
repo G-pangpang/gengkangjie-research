@@ -1,0 +1,343 @@
+{
+ "split": {
+  "test": [
+   3,
+   6,
+   9,
+   12,
+   16,
+   19
+  ],
+  "val": [
+   5,
+   10,
+   18
+  ],
+  "train": [
+   1,
+   2,
+   4,
+   7,
+   8,
+   11,
+   13,
+   14,
+   17
+  ]
+ },
+ "doc": "Amodal-occlusion study: frame cache preparation (decode only, no training).\nFixed person split (decided BEFORE any model training of this study):\n  TEST (reserved, untouched during development): 3, 6, 9, 12, 16, 19\n  VAL: 5, 10, 18          TRAIN: 1, 2, 4, 7, 8, 11, 13, 14, 17\nFrame selection per subject (deterministic):\n  all state-5 frames; all state-0 frames whose pupil landmarks are < 4 px from / beyond the eyelid margin (\"touch\");\n  every 10th clean state-0 frame (margin >= 4); every 4th frame of states 1-4 (no visible pupil; used for rejection only).\nPer frame we store the 320x240 image (INTER_AREA), official 28 landmarks (native px, 0-based), state, lid margin and the\ntemporal-transfer amodal target: pupil ellipse of the nearest CLEAN frame (margin >= 8 px) within +-2 rows, with its gap.\nOutputs: data/cache/amodal_ire/{split}_images.npy (uint8 N,240,320) and {split}_meta.npz ; manifest.json\n",
+ "subjects": {
+  "3": {
+   "stem": "eye0_sub3",
+   "label_rows": 53580,
+   "video_frames": 53580,
+   "fps": 60.0,
+   "selected": 8154,
+   "decoded": 8154,
+   "state_counts": {
+    "0": 6858,
+    "1": 193,
+    "2": 8,
+    "3": 138,
+    "4": 0,
+    "5": 957
+   },
+   "with_amodal_target": 6343
+  },
+  "6": {
+   "stem": "eye1_sub6",
+   "label_rows": 48652,
+   "video_frames": 52651,
+   "fps": 60.0,
+   "selected": 10488,
+   "decoded": 10488,
+   "state_counts": {
+    "0": 9114,
+    "1": 136,
+    "2": 19,
+    "3": 122,
+    "4": 0,
+    "5": 1097
+   },
+   "with_amodal_target": 4807
+  },
+  "9": {
+   "stem": "eye0_sub9",
+   "label_rows": 22625,
+   "video_frames": 22625,
+   "fps": 60.0,
+   "selected": 3177,
+   "decoded": 3177,
+   "state_counts": {
+    "0": 2519,
+    "1": 26,
+    "2": 32,
+    "3": 47,
+    "4": 0,
+    "5": 553
+   },
+   "with_amodal_target": 2680
+  },
+  "12": {
+   "stem": "eye0_sub12",
+   "label_rows": 51750,
+   "video_frames": 54220,
+   "fps": 60.0,
+   "selected": 8379,
+   "decoded": 8379,
+   "state_counts": {
+    "0": 6954,
+    "1": 357,
+    "2": 35,
+    "3": 335,
+    "4": 0,
+    "5": 698
+   },
+   "with_amodal_target": 5734
+  },
+  "16": {
+   "stem": "eye0_sub16",
+   "label_rows": 44107,
+   "video_frames": 47074,
+   "fps": 60.0,
+   "selected": 10949,
+   "decoded": 10949,
+   "state_counts": {
+    "0": 8765,
+    "1": 85,
+    "2": 85,
+    "3": 290,
+    "4": 0,
+    "5": 1724
+   },
+   "with_amodal_target": 4879
+  },
+  "19": {
+   "stem": "eye0_sub19",
+   "label_rows": 53910,
+   "video_frames": 57182,
+   "fps": 60.0,
+   "selected": 6976,
+   "decoded": 6976,
+   "state_counts": {
+    "0": 6144,
+    "1": 167,
+    "2": 14,
+    "3": 155,
+    "4": 0,
+    "5": 496
+   },
+   "with_amodal_target": 5682
+  },
+  "5": {
+   "stem": "eye0_sub5",
+   "label_rows": 46280,
+   "video_frames": 49800,
+   "fps": 60.0,
+   "selected": 14226,
+   "decoded": 14226,
+   "state_counts": {
+    "0": 13108,
+    "1": 84,
+    "2": 54,
+    "3": 203,
+    "4": 0,
+    "5": 777
+   },
+   "with_amodal_target": 3613
+  },
+  "10": {
+   "stem": "eye1_sub10",
+   "label_rows": 51060,
+   "video_frames": 53251,
+   "fps": 60.0,
+   "selected": 8177,
+   "decoded": 8177,
+   "state_counts": {
+    "0": 7143,
+    "1": 174,
+    "2": 35,
+    "3": 149,
+    "4": 0,
+    "5": 676
+   },
+   "with_amodal_target": 5435
+  },
+  "18": {
+   "stem": "eye0_sub18",
+   "label_rows": 51700,
+   "video_frames": 54219,
+   "fps": 60.0,
+   "selected": 13616,
+   "decoded": 13616,
+   "state_counts": {
+    "0": 10571,
+    "1": 700,
+    "2": 50,
+    "3": 340,
+    "4": 9,
+    "5": 1946
+   },
+   "with_amodal_target": 5077
+  },
+  "1": {
+   "stem": "eye0_sub1",
+   "label_rows": 55979,
+   "video_frames": 57967,
+   "fps": 60.0,
+   "selected": 8696,
+   "decoded": 8696,
+   "state_counts": {
+    "0": 7151,
+    "1": 215,
+    "2": 33,
+    "3": 204,
+    "4": 50,
+    "5": 1043
+   },
+   "with_amodal_target": 5691
+  },
+  "2": {
+   "stem": "eye0_sub2",
+   "label_rows": 51286,
+   "video_frames": 53660,
+   "fps": 60.0,
+   "selected": 15166,
+   "decoded": 15166,
+   "state_counts": {
+    "0": 12625,
+    "1": 273,
+    "2": 0,
+    "3": 157,
+    "4": 0,
+    "5": 2111
+   },
+   "with_amodal_target": 4887
+  },
+  "4": {
+   "stem": "eye0_sub4",
+   "label_rows": 68940,
+   "video_frames": 71772,
+   "fps": 60.0,
+   "selected": 7738,
+   "decoded": 7738,
+   "state_counts": {
+    "0": 7144,
+    "1": 217,
+    "2": 17,
+    "3": 80,
+    "4": 0,
+    "5": 280
+   },
+   "with_amodal_target": 7056
+  },
+  "7": {
+   "stem": "eye0_sub7",
+   "label_rows": 66450,
+   "video_frames": 66866,
+   "fps": 60.0,
+   "selected": 17249,
+   "decoded": 17249,
+   "state_counts": {
+    "0": 14093,
+    "1": 337,
+    "2": 1,
+    "3": 537,
+    "4": 0,
+    "5": 2281
+   },
+   "with_amodal_target": 6659
+  },
+  "8": {
+   "stem": "eye0_sub8",
+   "label_rows": 49070,
+   "video_frames": 52811,
+   "fps": 60.0,
+   "selected": 12298,
+   "decoded": 12298,
+   "state_counts": {
+    "0": 10584,
+    "1": 144,
+    "2": 0,
+    "3": 383,
+    "4": 0,
+    "5": 1187
+   },
+   "with_amodal_target": 4036
+  },
+  "11": {
+   "stem": "eye1_sub11",
+   "label_rows": 47170,
+   "video_frames": 49609,
+   "fps": 60.0,
+   "selected": 10303,
+   "decoded": 10303,
+   "state_counts": {
+    "0": 7927,
+    "1": 108,
+    "2": 72,
+    "3": 238,
+    "4": 0,
+    "5": 1958
+   },
+   "with_amodal_target": 5312
+  },
+  "13": {
+   "stem": "eye0_sub13",
+   "label_rows": 45300,
+   "video_frames": 48364,
+   "fps": 60.0,
+   "selected": 11358,
+   "decoded": 11358,
+   "state_counts": {
+    "0": 10847,
+    "1": 133,
+    "2": 1,
+    "3": 100,
+    "4": 0,
+    "5": 277
+   },
+   "with_amodal_target": 4335
+  },
+  "14": {
+   "stem": "eye0_sub14",
+   "label_rows": 48259,
+   "video_frames": 51496,
+   "fps": 60.0,
+   "selected": 8784,
+   "decoded": 8784,
+   "state_counts": {
+    "0": 7878,
+    "1": 486,
+    "2": 5,
+    "3": 103,
+    "4": 0,
+    "5": 312
+   },
+   "with_amodal_target": 4962
+  },
+  "17": {
+   "stem": "eye0_sub17",
+   "label_rows": 57300,
+   "video_frames": 59447,
+   "fps": 60.0,
+   "selected": 7524,
+   "decoded": 7524,
+   "state_counts": {
+    "0": 6649,
+    "1": 368,
+    "2": 13,
+    "3": 131,
+    "4": 0,
+    "5": 363
+   },
+   "with_amodal_target": 6148
+  }
+ },
+ "test_images_sha256": "4bb527feed37325b932665b78ba4d6be861591f299ba1a2b76095de8583c2231",
+ "test_n": 48123,
+ "val_images_sha256": "e4acb0db2fa16ae3093b4b563ac28c84ac4b2f52b99c1d2939d058ac59e28aec",
+ "val_n": 36019,
+ "train_images_sha256": "80a083915ceef2f3fba6042a2cfe7c169573b4aae3dc8e10a5736ce96426cd02",
+ "train_n": 99116
+}

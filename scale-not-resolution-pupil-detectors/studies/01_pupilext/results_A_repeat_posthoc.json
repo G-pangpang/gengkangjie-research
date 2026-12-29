@@ -1,0 +1,575 @@
+{
+ "note": "exploratory, not pre-registered",
+ "annotator": "A",
+ "n": 50,
+ "states_pass1": {
+  "visible": 41,
+  "none": 8,
+  "unusable": 1
+ },
+ "state_agreement": 1.0,
+ "timing": {
+  "pass1_last_utc": "2026-11-05T11:31:07",
+  "pass2_first_utc": "2026-11-06T07:22:56",
+  "pass2_last_utc": "2026-11-06T07:37:48",
+  "min_item_gap_h": 19.89666666666667,
+  "min_gap_after_pass1_end_h": 19.863611111111112,
+  "same_tool_version": [
+   4
+  ]
+ },
+ "diff_over_tol": {
+  "median": 0.060648641997592054,
+  "max": 0.13914407349775948
+ },
+ "verdict_flips_total": 7,
+ "methods_with_flips": {
+  "replay_s0:MH": 1,
+  "replay_s0:MH_pupil": 1,
+  "replay_s0:MH_centre_H0flag": 1,
+  "pure_any@raw": 2,
+  "pure_t066@raw": 2
+ },
+ "m1_on_repeat_subset": {
+  "original:MH": {
+   "pass1_labels": 0.975609756097561,
+   "pass2_labels": 0.975609756097561
+  },
+  "original:H0": {
+   "pass1_labels": 0.0,
+   "pass2_labels": 0.0
+  },
+  "pure_any": {
+   "pass1_labels": 0.0975609756097561,
+   "pass2_labels": 0.0975609756097561
+  },
+  "pure_any@raw": {
+   "pass1_labels": 0.21951219512195122,
+   "pass2_labels": 0.17073170731707318
+  },
+  "purest_any": {
+   "pass1_labels": 0.6341463414634146,
+   "pass2_labels": 0.6341463414634146
+  },
+  "ritnet:MH": {
+   "pass1_labels": 0.024390243902439025,
+   "pass2_labels": 0.024390243902439025
+  }
+ },
+ "per_item": [
+  {
+   "item": 0,
+   "cam": "cam0",
+   "frame": 11,
+   "state1": "none",
+   "state2": "none"
+  },
+  {
+   "item": 5,
+   "cam": "cam1",
+   "frame": 38,
+   "state1": "none",
+   "state2": "none"
+  },
+  {
+   "item": 12,
+   "cam": "cam0",
+   "frame": 103,
+   "state1": "none",
+   "state2": "none"
+  },
+  {
+   "item": 23,
+   "cam": "cam1",
+   "frame": 166,
+   "state1": "none",
+   "state2": "none"
+  },
+  {
+   "item": 30,
+   "cam": "cam0",
+   "frame": 227,
+   "state1": "none",
+   "state2": "none"
+  },
+  {
+   "item": 35,
+   "cam": "cam1",
+   "frame": 264,
+   "state1": "visible",
+   "state2": "visible",
+   "centre_diff_px": 0.29606089247683776,
+   "rel_diam_diff": 0.011329522942180358,
+   "tol_px": 12.519198608398439,
+   "diff_over_tol": 0.023648549858313363
+  },
+  {
+   "item": 48,
+   "cam": "cam0",
+   "frame": 365,
+   "state1": "visible",
+   "state2": "visible",
+   "centre_diff_px": 0.6770922699974302,
+   "rel_diam_diff": 0.0008978987666101879,
+   "tol_px": 13.809231567382813,
+   "diff_over_tol": 0.04903185718144603
+  },
+  {
+   "item": 51,
+   "cam": "cam1",
+   "frame": 380,
+   "state1": "none",
+   "state2": "none"
+  },
+  {
+   "item": 56,
+   "cam": "cam0",
+   "frame": 423,
+   "state1": "visible",
+   "state2": "visible",
+   "centre_diff_px": 0.24752407096601373,
+   "rel_diam_diff": 0.009167919107114064,
+   "tol_px": 13.863517761230469,
+   "diff_over_tol": 0.01785434802544982
+  },
+  {
+   "item": 73,
+   "cam": "cam1",
+   "frame": 549,
+   "state1": "visible",
+   "state2": "visible",
+   "centre_diff_px": 0.22262095288694927,
+   "rel_diam_diff": 0.008412791933962908,
+   "tol_px": 6.042044067382813,
+   "diff_over_tol": 0.03684530440430573
+  },
+  {
+   "item": 82,
+   "cam": "cam0",
+   "frame": 623,
+   "state1": "visible",
+   "state2": "visible",
+   "centre_diff_px": 0.14054394743851176,
+   "rel_diam_diff": 0.00226969885881043,
+   "tol_px": 6.401810455322266,
+   "diff_over_tol": 0.02195378142157706
+  },
+  {
+   "item": 90,
+   "cam": "cam0",
+   "frame": 671,
+   "state1": "visible",
+   "state2": "visible",
+   "centre_diff_px": 0.06507937038599258,
+   "rel_diam_diff": 0.019882072797930056,
+   "tol_px": 6.171202850341797,
+   "diff_over_tol": 0.010545654058736396
+  },
+  {
+   "item": 94,
+   "cam": "cam0",
+   "frame": 708,
+   "state1": "visible",
+   "state2": "visible",
+   "centre_diff_px": 0.4793435485953073,
+   "rel_diam_diff": 0.004963896515880314,
+   "tol_px": 6.380759811401368,
+   "diff_over_tol": 0.07512327101527928
+  },
+  {
+   "item": 97,
+   "cam": "cam1",
+   "frame": 724,
+   "state1": "visible",
+   "state2": "visible",
+   "centre_diff_px": 0.38201478637917813,
+   "rel_diam_diff": 0.0028854439394566224,
+   "tol_px": 6.454505920410156,
+   "diff_over_tol": 0.059185751952165334
+  },
+  {
+   "item": 106,
+   "cam": "cam0",
+   "frame": 803,
+   "state1": "unusable",
+   "state2": "unusable"
+  },
+  {
+   "item": 112,
+   "cam": "cam0",
+   "frame": 842,
+   "state1": "visible",
+   "state2": "visible",
+   "centre_diff_px": 0.6941587547989408,
+   "rel_diam_diff": 0.004220183530540014,
+   "tol_px": 6.3198287963867195,
+   "diff_over_tol": 0.10983822143976703
+  },
+  {
+   "item": 116,
+   "cam": "cam0",
+   "frame": 875,
+   "state1": "visible",
+   "state2": "visible",
+   "centre_diff_px": 0.5574983020789224,
+   "rel_diam_diff": 0.006882456566802306,
+   "tol_px": 6.50018539428711,
+   "diff_over_tol": 0.08576652330084264
+  },
+  {
+   "item": 119,
+   "cam": "cam1",
+   "frame": 883,
+   "state1": "visible",
+   "state2": "visible",
+   "centre_diff_px": 0.13234045133229128,
+   "rel_diam_diff": 0.020447982797697536,
+   "tol_px": 6.593753051757813,
+   "diff_over_tol": 0.020070580486330307
+  },
+  {
+   "item": 122,
+   "cam": "cam0",
+   "frame": 910,
+   "state1": "visible",
+   "state2": "visible",
+   "centre_diff_px": 0.4304492527168842,
+   "rel_diam_diff": 0.0025175162616993298,
+   "tol_px": 6.409710693359376,
+   "diff_over_tol": 0.06715580052042609
+  },
+  {
+   "item": 126,
+   "cam": "cam0",
+   "frame": 949,
+   "state1": "visible",
+   "state2": "visible",
+   "centre_diff_px": 0.3572220699826624,
+   "rel_diam_diff": 0.00838662146745167,
+   "tol_px": 6.078865051269531,
+   "diff_over_tol": 0.05876459947207727
+  },
+  {
+   "item": 134,
+   "cam": "cam0",
+   "frame": 1005,
+   "state1": "visible",
+   "state2": "visible",
+   "centre_diff_px": 0.6129055641656045,
+   "rel_diam_diff": 0.0009300943021407871,
+   "tol_px": 6.267773437500001,
+   "diff_over_tol": 0.09778680902832242
+  },
+  {
+   "item": 143,
+   "cam": "cam1",
+   "frame": 1071,
+   "state1": "visible",
+   "state2": "visible",
+   "centre_diff_px": 0.36729363292475936,
+   "rel_diam_diff": 0.015051052419082613,
+   "tol_px": 6.3171531677246096,
+   "diff_over_tol": 0.05814227123719651
+  },
+  {
+   "item": 146,
+   "cam": "cam0",
+   "frame": 1094,
+   "state1": "visible",
+   "state2": "visible",
+   "centre_diff_px": 0.25147891144151885,
+   "rel_diam_diff": 0.014808481030432204,
+   "tol_px": 6.552781677246094,
+   "diff_over_tol": 0.038377428675024416
+  },
+  {
+   "item": 153,
+   "cam": "cam1",
+   "frame": 1139,
+   "state1": "visible",
+   "state2": "visible",
+   "centre_diff_px": 0.7239252701534585,
+   "rel_diam_diff": 0.008280851399455927,
+   "tol_px": 6.326218414306641,
+   "diff_over_tol": 0.11443254449076769
+  },
+  {
+   "item": 161,
+   "cam": "cam1",
+   "frame": 1195,
+   "state1": "visible",
+   "state2": "visible",
+   "centre_diff_px": 0.1074441236517434,
+   "rel_diam_diff": 0.0071437043105284335,
+   "tol_px": 6.062810897827148,
+   "diff_over_tol": 0.017721833232544053
+  },
+  {
+   "item": 164,
+   "cam": "cam0",
+   "frame": 1222,
+   "state1": "visible",
+   "state2": "visible",
+   "centre_diff_px": 0.40351235479781977,
+   "rel_diam_diff": 0.0014936610910191775,
+   "tol_px": 5.846698760986328,
+   "diff_over_tol": 0.06901541729674267
+  },
+  {
+   "item": 166,
+   "cam": "cam0",
+   "frame": 1240,
+   "state1": "visible",
+   "state2": "visible",
+   "centre_diff_px": 0.29294119546375097,
+   "rel_diam_diff": 0.019578572091227094,
+   "tol_px": 5.941717147827148,
+   "diff_over_tol": 0.04930244711680324
+  },
+  {
+   "item": 168,
+   "cam": "cam0",
+   "frame": 1255,
+   "state1": "visible",
+   "state2": "visible",
+   "centre_diff_px": 0.42121270190257404,
+   "rel_diam_diff": 0.002526016495866764,
+   "tol_px": 5.926333618164063,
+   "diff_over_tol": 0.07107475364052536
+  },
+  {
+   "item": 180,
+   "cam": "cam0",
+   "frame": 1345,
+   "state1": "visible",
+   "state2": "visible",
+   "centre_diff_px": 0.3829589400655596,
+   "rel_diam_diff": 0.005386021189875252,
+   "tol_px": 6.218371200561524,
+   "diff_over_tol": 0.06158508839597386
+  },
+  {
+   "item": 184,
+   "cam": "cam0",
+   "frame": 1373,
+   "state1": "visible",
+   "state2": "visible",
+   "centre_diff_px": 0.051682327214625116,
+   "rel_diam_diff": 0.013707710558040988,
+   "tol_px": 6.052912521362305,
+   "diff_over_tol": 0.008538422954606517
+  },
+  {
+   "item": 186,
+   "cam": "cam0",
+   "frame": 1400,
+   "state1": "visible",
+   "state2": "visible",
+   "centre_diff_px": 0.7150697845844469,
+   "rel_diam_diff": 5.920887731084044e-05,
+   "tol_px": 5.882257461547852,
+   "diff_over_tol": 0.12156383654725038
+  },
+  {
+   "item": 188,
+   "cam": "cam0",
+   "frame": 1413,
+   "state1": "visible",
+   "state2": "visible",
+   "centre_diff_px": 0.4802287062299057,
+   "rel_diam_diff": 0.0016113019697668951,
+   "tol_px": 5.998440170288086,
+   "diff_over_tol": 0.08005893075480018
+  },
+  {
+   "item": 196,
+   "cam": "cam0",
+   "frame": 1466,
+   "state1": "visible",
+   "state2": "visible",
+   "centre_diff_px": 0.1829974682509349,
+   "rel_diam_diff": 0.005826204945705482,
+   "tol_px": 6.164519882202149,
+   "diff_over_tol": 0.02968559948671344
+  },
+  {
+   "item": 201,
+   "cam": "cam1",
+   "frame": 1498,
+   "state1": "visible",
+   "state2": "visible",
+   "centre_diff_px": 0.5264494987279459,
+   "rel_diam_diff": 0.007137614348852658,
+   "tol_px": 6.107746887207032,
+   "diff_over_tol": 0.08619373206683131
+  },
+  {
+   "item": 203,
+   "cam": "cam1",
+   "frame": 1516,
+   "state1": "none",
+   "state2": "none"
+  },
+  {
+   "item": 220,
+   "cam": "cam0",
+   "frame": 1640,
+   "state1": "visible",
+   "state2": "visible",
+   "centre_diff_px": 0.8782457418216721,
+   "rel_diam_diff": 0.024186547836256803,
+   "tol_px": 6.3117725372314455,
+   "diff_over_tol": 0.13914407349775948
+  },
+  {
+   "item": 221,
+   "cam": "cam1",
+   "frame": 1640,
+   "state1": "visible",
+   "state2": "visible",
+   "centre_diff_px": 0.18406739923015808,
+   "rel_diam_diff": 0.0002456039374498439,
+   "tol_px": 6.231400680541992,
+   "diff_over_tol": 0.029538687795333415
+  },
+  {
+   "item": 231,
+   "cam": "cam1",
+   "frame": 1728,
+   "state1": "visible",
+   "state2": "visible",
+   "centre_diff_px": 0.37816971665198207,
+   "rel_diam_diff": 0.006054325300775611,
+   "tol_px": 5.921599197387696,
+   "diff_over_tol": 0.06386276815540151
+  },
+  {
+   "item": 240,
+   "cam": "cam0",
+   "frame": 1795,
+   "state1": "none",
+   "state2": "none"
+  },
+  {
+   "item": 248,
+   "cam": "cam0",
+   "frame": 1851,
+   "state1": "visible",
+   "state2": "visible",
+   "centre_diff_px": 0.3865245044668467,
+   "rel_diam_diff": 0.0018277478167703165,
+   "tol_px": 6.373176574707031,
+   "diff_over_tol": 0.060648641997592054
+  },
+  {
+   "item": 251,
+   "cam": "cam1",
+   "frame": 1871,
+   "state1": "visible",
+   "state2": "visible",
+   "centre_diff_px": 0.5949641201138787,
+   "rel_diam_diff": 0.004890889612780273,
+   "tol_px": 6.436540222167969,
+   "diff_over_tol": 0.09243539224143643
+  },
+  {
+   "item": 267,
+   "cam": "cam1",
+   "frame": 1983,
+   "state1": "visible",
+   "state2": "visible",
+   "centre_diff_px": 0.5317479002251572,
+   "rel_diam_diff": 0.00028489652996526214,
+   "tol_px": 6.107071304321289,
+   "diff_over_tol": 0.08707085175981143
+  },
+  {
+   "item": 269,
+   "cam": "cam1",
+   "frame": 2001,
+   "state1": "visible",
+   "state2": "visible",
+   "centre_diff_px": 0.22257374397657945,
+   "rel_diam_diff": 0.0018145404594599422,
+   "tol_px": 6.129237747192383,
+   "diff_over_tol": 0.03631344600371126
+  },
+  {
+   "item": 273,
+   "cam": "cam1",
+   "frame": 2033,
+   "state1": "visible",
+   "state2": "visible",
+   "centre_diff_px": 0.4101994128449593,
+   "rel_diam_diff": 0.012471119159709753,
+   "tol_px": 5.9015136718750005,
+   "diff_over_tol": 0.06950749174738974
+  },
+  {
+   "item": 275,
+   "cam": "cam1",
+   "frame": 2042,
+   "state1": "visible",
+   "state2": "visible",
+   "centre_diff_px": 0.5103747101653764,
+   "rel_diam_diff": 0.009057911340793486,
+   "tol_px": 6.172558975219727,
+   "diff_over_tol": 0.08268446072598414
+  },
+  {
+   "item": 283,
+   "cam": "cam1",
+   "frame": 2105,
+   "state1": "visible",
+   "state2": "visible",
+   "centre_diff_px": 0.5928328490610589,
+   "rel_diam_diff": 0.004938339509084566,
+   "tol_px": 6.297448348999024,
+   "diff_over_tol": 0.09413858061341454
+  },
+  {
+   "item": 286,
+   "cam": "cam0",
+   "frame": 2139,
+   "state1": "visible",
+   "state2": "visible",
+   "centre_diff_px": 0.259176297442322,
+   "rel_diam_diff": 0.009101641697706882,
+   "tol_px": 6.330542755126953,
+   "diff_over_tol": 0.04094061243523257
+  },
+  {
+   "item": 288,
+   "cam": "cam0",
+   "frame": 2157,
+   "state1": "visible",
+   "state2": "visible",
+   "centre_diff_px": 0.6069917443822079,
+   "rel_diam_diff": 0.006999246662835466,
+   "tol_px": 6.405620574951172,
+   "diff_over_tol": 0.09475924108833668
+  },
+  {
+   "item": 293,
+   "cam": "cam1",
+   "frame": 2184,
+   "state1": "visible",
+   "state2": "visible",
+   "centre_diff_px": 0.17572996927994616,
+   "rel_diam_diff": 0.01252105435937447,
+   "tol_px": 5.898420715332032,
+   "diff_over_tol": 0.029792715331946957
+  },
+  {
+   "item": 296,
+   "cam": "cam0",
+   "frame": 2208,
+   "state1": "visible",
+   "state2": "visible",
+   "centre_diff_px": 0.34191171215595784,
+   "rel_diam_diff": 0.0431095406360424,
+   "tol_px": 5.684419631958008,
+   "diff_over_tol": 0.0601489218413289
+  }
+ ]
+}

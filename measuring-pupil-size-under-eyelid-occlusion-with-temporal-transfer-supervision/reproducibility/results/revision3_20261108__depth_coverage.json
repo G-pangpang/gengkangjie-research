@@ -1,0 +1,104 @@
+{
+ "definition": "Depth f = covered fraction of the pupil height at the pupil column: (upper-lid chain - top of the target ellipse) / ellipse height.",
+ "sample_p": [
+  0.3,
+  0.1,
+  0.3,
+  0.25,
+  0.05
+ ],
+ "tts": {
+  "near_lid": {
+   "frames_with_target": 1267,
+   "share_of_category_with_target": 0.41459424083769636,
+   "batch_share_with_target": 0.04145942408376964,
+   "f_percentiles_5_25_50_75_95": [
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0
+   ],
+   "f_ge_0_5": 0.0007892659826361484,
+   "f_ge_0_75": 0.0007892659826361484
+  },
+  "lid_contact": {
+   "frames_with_target": 6721,
+   "share_of_category_with_target": 0.1564660691421255,
+   "batch_share_with_target": 0.046939820742637646,
+   "f_percentiles_5_25_50_75_95": [
+    0.0,
+    0.0,
+    0.037,
+    0.154,
+    0.361
+   ],
+   "f_ge_0_5": 0.012498140157714626,
+   "f_ge_0_75": 0.0026781728909388482
+  },
+  "heavy": {
+   "frames_with_target": 2211,
+   "share_of_category_with_target": 0.22533632286995517,
+   "batch_share_with_target": 0.05633408071748879,
+   "f_percentiles_5_25_50_75_95": [
+    0.0,
+    0.0,
+    0.372,
+    0.553,
+    0.731
+   ],
+   "f_ge_0_5": 0.32338308457711445,
+   "f_ge_0_75": 0.036635006784260515
+  },
+  "batch_share_polygon_f_ge": {
+   "0.5": 0.01883687176094616,
+   "0.75": 0.002222234897777748,
+   "0.9": 0.0005496742401284089
+  },
+  "batch_share_state5_with_target": 0.05633408071748879
+ },
+ "synth": {
+  "f_range": [
+   0.3,
+   0.75
+  ],
+  "synthetic_fraction_of_batch": 0.15,
+  "batch_share_f_ge_0_5": 0.08333333333333333,
+  "batch_share_f_ge_0_75": 0.0,
+  "realised_f_on_600_clean_frames": {
+   "applied": 600,
+   "of": 600,
+   "pct": [
+    0.313,
+    0.396,
+    0.511,
+    0.608,
+    0.711
+   ],
+   "share_ge_0_5": 0.5183333333333333,
+   "share_ge_0_8": 0.0
+  }
+ },
+ "synth_deep": {
+  "f_range": [
+   0.3,
+   0.95
+  ],
+  "synthetic_fraction_of_batch": 0.15,
+  "batch_share_f_ge_0_5": 0.10384615384615385,
+  "batch_share_f_ge_0_75": 0.04615384615384615,
+  "realised_f_on_600_clean_frames": {
+   "applied": 600,
+   "of": 600,
+   "pct": [
+    0.323,
+    0.442,
+    0.609,
+    0.749,
+    0.897
+   ],
+   "share_ge_0_5": 0.6816666666666666,
+   "share_ge_0_8": 0.18333333333333332
+  }
+ }
+}

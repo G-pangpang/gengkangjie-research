@@ -1,0 +1,25 @@
+{
+ "registered_at": "2026-11-06 (before running any classical detector on any IREye4Task or DK-Occ frame in this study)",
+ "context": "Supplementary baselines requested for the paper AFTER the one-shot TEST (H1-H7) and DK-Occ (K1-K7) evaluations. Nothing about our models changes: TTS numbers are the existing frozen results (test/test_results.json, dkocc/dkocc_results.json). Only fixed, untrained classical algorithms are added. This addition and its timing are disclosed in the paper.",
+ "detectors": {
+  "pure": "PuRe (Santini et al. 2018), PyPupilEXT 0.0.1 (.venv-benchmark), default parameters, run()",
+  "else": "ElSe (Fuhl et al. 2016), PyPupilEXT 0.0.1, default parameters, runWithConfidence()",
+  "excuse": "ExCuSe (Fuhl et al. 2015), PyPupilEXT 0.0.1, default parameters, run()",
+  "pupillabs2d": "Pupil Labs 2D detector, pupil-detectors 2.0.2, default properties, fresh Detector2D per frame"
+ },
+ "excluded": "Temporal trackers (PuReST etc.): the frame caches are not contiguous video, so tracking state would be meaningless.",
+ "input": "The same cached gray frames the networks see (IRE: 320x240 from 640x480; DK-Occ: 320x240 from 384x288). Outputs are mapped to the 640x480 output frame exactly like network outputs.",
+ "tuning_on_VAL_only": {
+  "input_scale": "per detector, x1 (320x240) or x2 (bicubic 640x480), chosen by max VAL score (mean C5 over clean/touch/state5 on amodal_train.val_subset; the same criterion as our checkpoint selection)",
+  "best_classical": "the detector with the lowest VAL state5 median |diameter error| at its chosen scale",
+  "DK-Occ": "uses the IRE-VAL choices unchanged (no tuning on Dikablis)"
+ },
+ "missing_detection": "pupil = (-1000, -1000, rho=0), i.e. counted as a failure in every metric, same convention as network misses; detection rate reported separately; metrics on detected frames only reported as descriptive",
+ "hypotheses": {
+  "B1": "TEST state5: TTS seed-mean median |diameter error| < best classical, macro over subjects, and lower in >= ceil(2/3 x qualifying subjects)",
+  "B2": "TEST state5: TTS seed-mean C5 > best classical, same subject rule",
+  "B3": "DK-Occ occluded frames: TTS seed-mean median |diameter error| < best classical, same subject rule (subjects with >= 10 frames)"
+ },
+ "descriptive": ["all four detectors on clean / touch / state5 C5 and |diam|, detection rates", "deep-occlusion bins (amodal_eval_deep.build) on TEST", "DK-Occ by occlusion bin and by radius quartile"],
+ "one_shot": "test/classical_results.json and dkocc/classical_results.json are written once; the script refuses to overwrite them"
+}

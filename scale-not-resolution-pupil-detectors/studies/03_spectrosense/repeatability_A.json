@@ -1,0 +1,59 @@
+{
+ "dataset": "spectrosense",
+ "annotator": "A",
+ "n": 50,
+ "gap_hours_after_pass1_end": 21.41,
+ "states_pass1": {
+  "visible": 45,
+  "none": 2,
+  "unusable": 3
+ },
+ "state_agreement": 0.96,
+ "state_changes": [
+  {
+   "item": 77,
+   "pass1": "unusable",
+   "pass2": "visible"
+  },
+  {
+   "item": 72,
+   "pass1": "unusable",
+   "pass2": "visible"
+  }
+ ],
+ "centre_diff_px": {
+  "median": 0.665,
+  "p90": 2.084
+ },
+ "rel_diam_diff_median": 0.0226,
+ "exploratory": {
+  "centre_diff_over_tol": {
+   "median": 0.104,
+   "max": 0.549
+  },
+  "verdict_flips": {
+   "original:H0": 1,
+   "original:H1": 1,
+   "original:v10": 1,
+   "original:v11": 1,
+   "original:v11_any": 1,
+   "replay_s0:H0": 1,
+   "replay_s0:H1": 1,
+   "replay_s0:v10": 1,
+   "replay_s0:v11": 2,
+   "replay_s0:v11_any": 2,
+   "replay_s1:H0": 1,
+   "replay_s1:H1": 1,
+   "replay_s1:v10": 1,
+   "replay_s1:v11": 1,
+   "replay_s1:v11_any": 1,
+   "replay_s2:H0": 1,
+   "replay_s2:H1": 1,
+   "replay_s2:v10": 1,
+   "replay_s2:v11": 1,
+   "replay_s2:v11_any": 1
+  },
+  "verdict_flips_total": 22,
+  "n_visible_both": 45
+ }
+}

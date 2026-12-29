@@ -1,0 +1,32 @@
+{
+ "ellseg_tts_s0": {
+  "n": 2375,
+  "miss_new": 3,
+  "miss_archive": 3,
+  "miss_both": 3,
+  "miss_only_new": 0,
+  "miss_only_archive": 0,
+  "both_detected": 2372,
+  "n_logr_ge_0p01": 7,
+  "max_abs_logr_both": 0.04260361194610596,
+  "max_abs_centre_both": 0.674407958984375,
+  "p999_abs_logr_both": 0.0346091091632843,
+  "median_signed_logr_diff": 0.0,
+  "mean_signed_logr_diff": 5.48850730410777e-05
+ },
+ "ellseg_zs": {
+  "n": 2375,
+  "miss_new": 13,
+  "miss_archive": 12,
+  "miss_both": 12,
+  "miss_only_new": 1,
+  "miss_only_archive": 0,
+  "both_detected": 2362,
+  "n_logr_ge_0p01": 9,
+  "max_abs_logr_both": 0.04222416877746582,
+  "max_abs_centre_both": 0.622222900390625,
+  "p999_abs_logr_both": 0.025286316871643066,
+  "median_signed_logr_diff": 0.0,
+  "mean_signed_logr_diff": 5.912114374950761e-06
+ }
+}

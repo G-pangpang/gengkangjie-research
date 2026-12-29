@@ -1,0 +1,158 @@
+{
+ "backbone": "original",
+ "tau": 0.02,
+ "pooled_closed_fa_rel_reduction": 0.133,
+ "pooled_open_miss_increase_pp": 1.93,
+ "per_device": {
+  "open_openeds": {
+   "base": 0.0,
+   "with_rule": 0.12
+  },
+  "open_neepu_halves": {
+   "base": 21.56,
+   "with_rule": 22.48
+  },
+  "open_excuse": {
+   "base": 0.05,
+   "with_rule": 0.51
+  },
+  "open_else": {
+   "base": 1.34,
+   "with_rule": 7.25
+  },
+  "open_meye": {
+   "base": 1.24,
+   "with_rule": 2.08
+  },
+  "open_itmo": {
+   "base": 0.99,
+   "with_rule": 0.99
+  },
+  "open_pupilnet": {
+   "base": 0.47,
+   "with_rule": 6.17
+  },
+  "open_meyelens": {
+   "base": 8.01,
+   "with_rule": 9.78
+  },
+  "open_mrl01": {
+   "base": 1.87,
+   "with_rule": 8.46
+  },
+  "open_mrl02": {
+   "base": 0.0,
+   "with_rule": 0.82
+  },
+  "open_mrl03": {
+   "base": 0.37,
+   "with_rule": 0.37
+  },
+  "closed_mrl01": {
+   "base": 76.95,
+   "with_rule": 58.64
+  },
+  "closed_mrl02": {
+   "base": 90.3,
+   "with_rule": 84.33
+  },
+  "closed_mrl03": {
+   "base": 85.42,
+   "with_rule": 75.0
+  },
+  "closed_popeye": {
+   "base": 48.44,
+   "with_rule": 43.36
+  },
+  "open_popeye": {
+   "base": 0.39,
+   "with_rule": 0.39
+  }
+ },
+ "leave_one_device_out": {
+  "closed_mrl01": {
+   "tau": 0.01,
+   "base": 76.95,
+   "with_rule": 59.54
+  },
+  "closed_mrl02": {
+   "tau": 0.02,
+   "base": 90.3,
+   "with_rule": 84.33
+  },
+  "closed_mrl03": {
+   "tau": 0.02,
+   "base": 85.42,
+   "with_rule": 75.0
+  },
+  "closed_popeye": {
+   "tau": 0.02,
+   "base": 48.44,
+   "with_rule": 43.36
+  },
+  "open_openeds": {
+   "tau": 0.01,
+   "base": 0.0,
+   "with_rule": 0.12
+  },
+  "open_neepu_halves": {
+   "tau": 0.01,
+   "base": 21.56,
+   "with_rule": 22.48
+  },
+  "open_excuse": {
+   "tau": 0.01,
+   "base": 0.05,
+   "with_rule": 0.51
+  },
+  "open_else": {
+   "tau": 0.05,
+   "base": 1.34,
+   "with_rule": 9.15
+  },
+  "open_meye": {
+   "tau": 0.01,
+   "base": 1.24,
+   "with_rule": 2.01
+  },
+  "open_itmo": {
+   "tau": 0.01,
+   "base": 0.99,
+   "with_rule": 0.99
+  },
+  "open_pupilnet": {
+   "tau": 0.04,
+   "base": 0.47,
+   "with_rule": 7.19
+  },
+  "open_meyelens": {
+   "tau": 0.02,
+   "base": 8.01,
+   "with_rule": 9.78
+  },
+  "open_mrl01": {
+   "tau": 0.05,
+   "base": 1.87,
+   "with_rule": 10.24
+  },
+  "open_mrl02": {
+   "tau": 0.01,
+   "base": 0.0,
+   "with_rule": 0.67
+  },
+  "open_mrl03": {
+   "tau": 0.01,
+   "base": 0.37,
+   "with_rule": 0.37
+  },
+  "open_popeye": {
+   "tau": 0.01,
+   "base": 0.39,
+   "with_rule": 0.39
+  }
+ },
+ "criterion": {
+  "closed_fa_rel_reduction_ge_30pct": false,
+  "open_miss_increase_le_2pp": true
+ }
+}

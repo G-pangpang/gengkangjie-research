@@ -1,0 +1,361 @@
+{
+ "created": "2026-12-11 13:28:24",
+ "seed": 20261212,
+ "n": 50,
+ "items": [
+  {
+   "file": "5cb33544.png",
+   "file_sha256": "210333412a397d7f7be4a140ebce3239dfb399030494dd3f1cb4f6f8513e0f6e",
+   "seq": 0,
+   "half": ""
+  },
+  {
+   "file": "dec23cac.png",
+   "file_sha256": "3ee702a8fcbbb788afdc0012038d50f6477b6f83c1ea62c576d928d5d413543b",
+   "seq": 1,
+   "half": ""
+  },
+  {
+   "file": "a4343612.png",
+   "file_sha256": "686f66ce3df8beb1d0120f9b64e041f03b792cc5f5aaa27d9d0cc28392185826",
+   "seq": 2,
+   "half": ""
+  },
+  {
+   "file": "7b603502.png",
+   "file_sha256": "d769ced209011a2bd775a80f9aa26be234ee3df7e06bc7f230a26f3357dc2cd5",
+   "seq": 3,
+   "half": ""
+  },
+  {
+   "file": "e5b75989.png",
+   "file_sha256": "9165fe6da10d2d99eafe099ff4052b4d721477afbeb34d5dca21d6ac50f9bc94",
+   "seq": 4,
+   "half": ""
+  },
+  {
+   "file": "67ae1869.png",
+   "file_sha256": "c5f159205b925ae63d14ca13264ee8cbad41159557d1e982adbdb2a06f7f6a6a",
+   "seq": 5,
+   "half": ""
+  },
+  {
+   "file": "483b395e.png",
+   "file_sha256": "c4577de1b9ca298898e7d49a7646f1cc2755b097b81adf8fc89bc770b8f85894",
+   "seq": 6,
+   "half": ""
+  },
+  {
+   "file": "58bf00f4.png",
+   "file_sha256": "893039f32f414163a4ae0c7200117cbe739798f449832447914af61d2aa94ec1",
+   "seq": 7,
+   "half": ""
+  },
+  {
+   "file": "1a2f9cec.png",
+   "file_sha256": "5c1c49efb787a5cb4a5749a9a327c9648b4e4b8c57c018c8b6ee175c4a82f60e",
+   "seq": 8,
+   "half": ""
+  },
+  {
+   "file": "bb82930a.png",
+   "file_sha256": "2fc76bc8056339ef1883203b6d56f917753a6f366643db94e5604ebd2b4aee3a",
+   "seq": 9,
+   "half": ""
+  },
+  {
+   "file": "779e4147.png",
+   "file_sha256": "fb636c74fd87aa2db47cfce8cecd243a9cf92245e2cd8f96e840cfa5cdab78b9",
+   "seq": 10,
+   "half": ""
+  },
+  {
+   "file": "db72d24a.png",
+   "file_sha256": "ee8083847cb6ea7eee522368c6092d48a3c0c873b14a9cd72a3be32bf87fc59a",
+   "seq": 11,
+   "half": ""
+  },
+  {
+   "file": "31c73e1d.png",
+   "file_sha256": "a11c435d1c7d1a5da66b9b3a7e898466c4d7e426a090e8507937caed8f10aac4",
+   "seq": 12,
+   "half": ""
+  },
+  {
+   "file": "33d392cc.png",
+   "file_sha256": "23e29ed47283a1863eae3cb51f39c1d165b1269856d1b91fc04aee265418789b",
+   "seq": 13,
+   "half": ""
+  },
+  {
+   "file": "6835b4ad.png",
+   "file_sha256": "4442514dd6a012ce823195fdabbd4d000eb0bb82ae8c8a36c7338f4a5d604acd",
+   "seq": 14,
+   "half": ""
+  },
+  {
+   "file": "22e38256.png",
+   "file_sha256": "8414fdbf2ef6baabc337eb07d7af2403c81a551658908f420db5efef099a6855",
+   "seq": 15,
+   "half": ""
+  },
+  {
+   "file": "2bd2f95f.png",
+   "file_sha256": "8b0421662640c9186eda3a2e0a3f9d3f47650456cb12ba3b8294f4474c9c7bdf",
+   "seq": 16,
+   "half": ""
+  },
+  {
+   "file": "e2396e40.png",
+   "file_sha256": "3757cb22f79e6e450811a14d6428ca4a6f21352335b2a83f305b71dc1982bf00",
+   "seq": 17,
+   "half": ""
+  },
+  {
+   "file": "ff52322b.png",
+   "file_sha256": "90af92010c8f18d71581b763f9e30d343d480b3c3ff81c6718a6dde9a150df42",
+   "seq": 18,
+   "half": ""
+  },
+  {
+   "file": "bbaddded.png",
+   "file_sha256": "c18fec66d470c151cce3c05c796737aca9ab132ee7bd9195458ddc2377dcb6ab",
+   "seq": 19,
+   "half": ""
+  },
+  {
+   "file": "e44c38ed.png",
+   "file_sha256": "1b95a67519a30b2fe704b1deee8e4e0159951eeec961cda9f8df5ab629925b9a",
+   "seq": 20,
+   "half": ""
+  },
+  {
+   "file": "b460ed5e.png",
+   "file_sha256": "35d7540162c7e5bb09b70c3fc9f53121efcc5faa9a3329e23db0edfcce2e4463",
+   "seq": 21,
+   "half": ""
+  },
+  {
+   "file": "dd90d6eb.png",
+   "file_sha256": "90acadbf7baa20e1b2714723dac7efe8e0c4dbf9e7c557f7951b2aa81c2af452",
+   "seq": 22,
+   "half": ""
+  },
+  {
+   "file": "e751c212.png",
+   "file_sha256": "e8792a2e18864791b368063bd0338a829ad969d64478d67e912074f3770e46fc",
+   "seq": 23,
+   "half": ""
+  },
+  {
+   "file": "f7b89458.png",
+   "file_sha256": "3b326ea58c1e5e9353ea8ab2a4562460b1e95700328361921636a3a5e8ecaf1a",
+   "seq": 24,
+   "half": ""
+  },
+  {
+   "file": "2d3f2d76.png",
+   "file_sha256": "e9d1a42e057a4df6973d3352cfb737863a2ddec8bf92079838e15fa2f70b162d",
+   "seq": 25,
+   "half": ""
+  },
+  {
+   "file": "63498d0c.png",
+   "file_sha256": "72befaec382c6a5e6f33bad9eefbc3cd147af30e0f1b95f3483c2d201d05055a",
+   "seq": 26,
+   "half": ""
+  },
+  {
+   "file": "d7e32724.png",
+   "file_sha256": "602c6fb2b7d3470324d8a9ccc53ced8f52ca3c752d2454f7d9c5f3588c2934f3",
+   "seq": 27,
+   "half": ""
+  },
+  {
+   "file": "0b37aa10.png",
+   "file_sha256": "30bdeb24b3160cb5cb3119afddd106ad6d623bfbeaca873034dc42398f1a08f3",
+   "seq": 28,
+   "half": ""
+  },
+  {
+   "file": "8bc698ac.png",
+   "file_sha256": "4579a04bfb3c18174af1a91a6d3b2c83d6307127e3f1b8e41c8e0c5bb9a47842",
+   "seq": 29,
+   "half": ""
+  },
+  {
+   "file": "a65eb1fc.png",
+   "file_sha256": "76c00683a714ce3dbeddbd662e14d5b3b33d5e03e4cf74f1c4625ef9fc032769",
+   "seq": 30,
+   "half": ""
+  },
+  {
+   "file": "673d4f9b.png",
+   "file_sha256": "ca868b318e41292d66c0941c5f9e8a489ecd2ba944560f702f38ff52a763ccb7",
+   "seq": 31,
+   "half": ""
+  },
+  {
+   "file": "3da7482c.png",
+   "file_sha256": "0fe1eafb34b82efde89bde1e2bc87457fe5ad25c1d7d0ed2d1a41ce7b4eef899",
+   "seq": 32,
+   "half": ""
+  },
+  {
+   "file": "30413aa9.png",
+   "file_sha256": "29ea56b898771bdc6c5b352b6b81883dfada5210b5487b6d920211e4e8de7908",
+   "seq": 33,
+   "half": ""
+  },
+  {
+   "file": "de10b627.png",
+   "file_sha256": "ff828284d0bb78958a36abd933e3f6be550958d71ce1da989059e9da919d1a34",
+   "seq": 34,
+   "half": ""
+  },
+  {
+   "file": "9cee0498.png",
+   "file_sha256": "284b9c08e453ae668b8855f94bd1ab957a0d050c0f855549c94e334cddfa218e",
+   "seq": 35,
+   "half": ""
+  },
+  {
+   "file": "edcb82bd.png",
+   "file_sha256": "d58e24c28a2a599b4ec1e200d1b59d2fbe9fe270e41528d2e5047d09ccadd419",
+   "seq": 36,
+   "half": ""
+  },
+  {
+   "file": "c4f51dde.png",
+   "file_sha256": "ec29f91c851991ab04ee823c16aa13678855e7483e2b4ddd889c3b9e2c25ae0b",
+   "seq": 37,
+   "half": ""
+  },
+  {
+   "file": "a2318bb1.png",
+   "file_sha256": "ba4c7fd4c1aae9f6d7012d555b7ced94df2c41683a0489bbf33d60ffb007ac80",
+   "seq": 38,
+   "half": ""
+  },
+  {
+   "file": "135fe24e.png",
+   "file_sha256": "216ab2e73efbb2fa8f73273ea2e7b55c64cd9eb19579765272f48c0f16e9dfe1",
+   "seq": 39,
+   "half": ""
+  },
+  {
+   "file": "0838ad25.png",
+   "file_sha256": "cad1b223657053cf1f1afc94465fb48fab8f502a76209eedd18137b3981c7df9",
+   "seq": 40,
+   "half": ""
+  },
+  {
+   "file": "8d944542.png",
+   "file_sha256": "e0704a0694386fc6d1523a84b913a644d4cbeb289d5ce59f5452246a6b2642c5",
+   "seq": 41,
+   "half": ""
+  },
+  {
+   "file": "e9333095.png",
+   "file_sha256": "ec2a75fb5d570b024192c5fee093e8b6fcb4546dc4ef93aa1b106d039d0d814b",
+   "seq": 42,
+   "half": ""
+  },
+  {
+   "file": "27a8e9c3.png",
+   "file_sha256": "16c40f79115afcbf95bc747f6700036530fdf1d324a63d2cabc61450ca5be577",
+   "seq": 43,
+   "half": ""
+  },
+  {
+   "file": "0bbae677.png",
+   "file_sha256": "7e43d3a5b6710bf35be08c0ea49fb4338b47d2e573b198332d8e721e97c6081b",
+   "seq": 44,
+   "half": ""
+  },
+  {
+   "file": "050531d8.png",
+   "file_sha256": "2f6803d3a8968e730b8ab6c08da988655df8651702d2cb41e820ceb44ac6c49a",
+   "seq": 45,
+   "half": ""
+  },
+  {
+   "file": "a1fdfbe9.png",
+   "file_sha256": "a7df016a1ab21c8c4b81e08bd9b8a99b600a9b1483e50861d8f3956364aa99e2",
+   "seq": 46,
+   "half": ""
+  },
+  {
+   "file": "d40b8cfa.png",
+   "file_sha256": "0aec0b9df826cdf59ee15a6d92bd8fa3206a1b3ba5ea80c2e386a5229060d126",
+   "seq": 47,
+   "half": ""
+  },
+  {
+   "file": "11eeab78.png",
+   "file_sha256": "29b11cef4405b452043c92fccc22222585103078d5f980b67640233b540881e8",
+   "seq": 48,
+   "half": ""
+  },
+  {
+   "file": "1c914e34.png",
+   "file_sha256": "3d7957ba4bfa0e86bddff2406f626b4b4842a3d7e0b4d2187667cfe3aba286ae",
+   "seq": 49,
+   "half": ""
+  }
+ ],
+ "pass1_order": [
+  0,
+  1,
+  2,
+  3,
+  4,
+  5,
+  6,
+  7,
+  8,
+  9,
+  10,
+  11,
+  12,
+  13,
+  14,
+  15,
+  16,
+  17,
+  18,
+  19,
+  20,
+  21,
+  22,
+  23,
+  24,
+  25,
+  26,
+  27,
+  28,
+  29,
+  30,
+  31,
+  32,
+  33,
+  34,
+  35,
+  36,
+  37,
+  38,
+  39,
+  40,
+  41,
+  42,
+  43,
+  44,
+  45,
+  46,
+  47,
+  48,
+  49
+ ],
+ "pass2_order": [],
+ "note": "EV-Eye check of the dataset authors' labels: 25 + 25 test images (s < 0.6 / >= 0.6), single pass"
+}

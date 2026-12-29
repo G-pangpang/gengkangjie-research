@@ -1,0 +1,25 @@
+{
+ "arm": "tts_synth",
+ "seed": 0,
+ "cfg": {
+  "steps": 30000,
+  "batch": 16,
+  "lr": 0.0002,
+  "wd": 0.0001,
+  "warmup": 1000,
+  "eval_every": 3000,
+  "tau": 2.0,
+  "workers": 6
+ },
+ "spec": {
+  "base": "tts",
+  "synth": 1,
+  "model": "unet"
+ },
+ "best_score": 68.80756006474381,
+ "best_step": 18000,
+ "seconds": 1654.6351861953735,
+ "synthetic_fraction": 0.150875,
+ "code_sha256": "6cc1bfe401fbb3805e52b7bf83e762e73c7b75eb840dd630167980066d4a9532",
+ "base_code_sha256": "1d7c98fd918790e060959d93c817cfc71f639a1ad2a7460449f677917cddfec9"
+}

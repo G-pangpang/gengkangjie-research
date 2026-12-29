@@ -1,0 +1,25 @@
+{
+ "arm": "synth",
+ "seed": 0,
+ "cfg": {
+  "steps": 500,
+  "batch": 16,
+  "lr": 0.0002,
+  "wd": 0.0001,
+  "warmup": 1000,
+  "eval_every": 3000,
+  "tau": 2.0,
+  "workers": 6
+ },
+ "spec": {
+  "base": "cond_clean",
+  "synth": 1,
+  "model": "unet"
+ },
+ "best_score": 51.56721455023228,
+ "best_step": 500,
+ "seconds": 103.05771446228027,
+ "synthetic_fraction": 0.148375,
+ "code_sha256": "a2af56fc85c168191d27f295b32c4edb068bf5766ce57984b3657c70c06acf90",
+ "base_code_sha256": "1d7c98fd918790e060959d93c817cfc71f639a1ad2a7460449f677917cddfec9"
+}

@@ -1,0 +1,23 @@
+{
+ "arm": "T0",
+ "n_images": 64,
+ "steps": 30,
+ "batch": 8,
+ "lr": 0.0001,
+ "seed": 0,
+ "bn": "eval (frozen running stats), dropout off",
+ "precision": "bf16 autocast forward, fp32 loss/weights",
+ "loss": "4-class CE (ignore 255) + 0.5 x balanced pupil/non-pupil log loss",
+ "seconds": 6.957104444503784,
+ "peak_gpu_mb": 6225.162109375,
+ "loss_first100": 0.016441323483983677,
+ "loss_last100": 0.016441323483983677,
+ "loss_curve": [
+  0.03495286777615547,
+  0.013592129573225975
+ ],
+ "d_src": 56.17012023925781,
+ "d_med": 60.11200974679234,
+ "model_sha256": "5f9ad3cbfb0f249ba47abbe83cf7db95631084244ccd98d52756dcd35e13b13a",
+ "code_sha256": "{\"strain.py\": \"cc6eeff8961c8ac108525978ee9e503b5dba2699173f98b6f37dad5ac2894d8c\", \"adapt_pilot.py\": \"db83e30246fc93493388de60668255dcb14ab6690240c5f784aedec71e4f7945\", \"mh_canon_v11.py\": \"a2e241ed404617f13485d2226d87dd3a8fc155cddd498063ac3beab6cd183f98\", \"mh_canon.py\": \"0f42c3b2912ffc104350fb0cdb41a98245fa07dac6ec8f5bfd6a9e83fe98cd72\", \"backbone_ritnet.py\": \"47ed2b7f1280373cada811121a299f36ba66d7fd608b5a0b7983ace76111077f\", \"scale_sweep.py\": \"7c34e15d8e873309892a426cbc0d50ceed2f9b42b9cd7568b90f5e12eb5bfdd5\"}"
+}

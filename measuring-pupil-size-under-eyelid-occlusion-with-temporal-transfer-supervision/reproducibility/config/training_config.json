@@ -1,0 +1,104 @@
+{
+ "CFG": {
+  "steps": 30000,
+  "batch": 16,
+  "lr": 0.0002,
+  "wd": 0.0001,
+  "warmup": 1000,
+  "eval_every": 3000,
+  "tau": 2.0,
+  "workers": 6
+ },
+ "ARMS": {
+  "modal": {
+   "modal": 1,
+   "cond": 0,
+   "clean": 0,
+   "tts": 0,
+   "couple": 0
+  },
+  "cond": {
+   "modal": 0,
+   "cond": 1,
+   "clean": 0,
+   "tts": 0,
+   "couple": 0
+  },
+  "cond_clean": {
+   "modal": 0,
+   "cond": 1,
+   "clean": 1,
+   "tts": 0,
+   "couple": 0
+  },
+  "tts": {
+   "modal": 0,
+   "cond": 1,
+   "clean": 1,
+   "tts": 1,
+   "couple": 0
+  },
+  "tts_couple": {
+   "modal": 0,
+   "cond": 1,
+   "clean": 1,
+   "tts": 1,
+   "couple": 1
+  },
+  "cond_couple": {
+   "modal": 0,
+   "cond": 1,
+   "clean": 1,
+   "tts": 0,
+   "couple": 1
+  },
+  "tts_only": {
+   "modal": 0,
+   "cond": 0,
+   "clean": 1,
+   "tts": 1,
+   "couple": 0
+  }
+ },
+ "SAMPLE_P": [
+  0.3,
+  0.1,
+  0.3,
+  0.25,
+  0.05
+ ],
+ "CAT_NAMES": [
+  "clean",
+  "mid",
+  "touch",
+  "state5",
+  "nopupil"
+ ],
+ "augmentation": {
+  "flip": 0.5,
+  "scale": "log-uniform 0.85-1.15",
+  "rotation_deg": "uniform -10..10",
+  "translation_px": "uniform -40..40 (640 scale)",
+  "gamma": "log-uniform 0.7-1.4",
+  "contrast": "uniform 0.8-1.2",
+  "brightness": "uniform -20..20 (of 255)",
+  "blur": "p=0.2, sigma 0.8",
+  "noise": "p=0.3, sd 0.02"
+ },
+ "losses": {
+  "seg": "BCE + Dice on eye opening, visible pupil, visible iris",
+  "presence": "0.2 * BCE",
+  "cond": "BCE + Dice of rendered ellipse x opening vs visible mask (tau 2.0)",
+  "ellipse": "pseudo-Huber centre (scale 4 px) + 5 |rho| + 2 |e| ; clean weight 1, TTS weight 0.7 (gap 1) / 0.5 (gap 2)",
+  "uncertainty": "0.1 * Laplace NLL on detached errors"
+ },
+ "synthetic_band_remap": "amodal_train2.synth_occlude (p 0.5 on clean frames, 30-75% of pupil height)",
+ "paste": "amodal_train3 (revision): attempted on every clean frame, f in [0.2, 0.95]",
+ "synth_deep": "amodal_train4 (third revision): as synthetic, 30-95% of pupil height, seed 0 only",
+ "checkpoint_rule": "best VAL score (mean subject-macro C5 over clean, lid-contact, heavily occluded), evaluated every 3000 steps (U-Net arms) or 1500 steps (EllSeg fine-tuning)",
+ "seeds": [
+  0,
+  1,
+  2
+ ]
+}

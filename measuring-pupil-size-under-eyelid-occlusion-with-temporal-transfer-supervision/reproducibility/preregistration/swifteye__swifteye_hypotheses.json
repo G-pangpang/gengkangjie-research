@@ -1,0 +1,39 @@
+{
+ "title": "SE-Occ: pre-registered one-shot evaluation of the frozen models on the Swift-Eye test data (third device, human full-ellipse annotation)",
+ "written": "2026-11-08, before any model or detector was run on these data",
+ "seen_before_writing": [
+  "label statistics of all 48 users: annotation counts, occlusion ratios, pupil radii, copying of axes from open frames (revision2_20261108/swifteye_provenance.md)",
+  "8 randomly drawn heavily occluded images with their annotated ellipses (no model output)",
+  "no model, detector or prediction of any kind on these data"
+ ],
+ "data": {
+  "archive": "data/external/swifteye_test/test_data.zip (SHA-256 1352BB06F9F71CC18787D02EB4D6F9272478430DEEAE0451C0107AA06A6CC304), read without extraction",
+  "frames": "every annotated frame (2,375; 48 users, both eyes); DAVIS346 frames 346x260, 25 fps",
+  "reference": "Swift-Eye annotation of the same frame: oriented box 'poly' of the full pupil ellipse; centre = mean of the 4 corners, semi-axes = half the edge lengths, angle = direction of the longer edge",
+  "categories": "by the annotated occlusion_ratio: heavy >= 0.5 (primary), partial 0.25-0.5, open < 0.25",
+  "nature_of_reference": "human amodal annotation by an independent group, made with neighbouring frames in view; 37% of heavy frames copy the axes of an open frame of the same sequence. It is not free of the temporal assumption for size."
+ },
+ "preprocessing": "fixed, no tuning: grayscale, full frame resized with INTER_AREA from 346x260 to 320x240, normalised as in training ((x/255 - 0.45)/0.25). No crop, no data-specific parameter. Same rule as DK-Occ.",
+ "models": "all frozen runs (final_freeze.json: 10 arms x 3 seeds), the real-lid paste arm (3 seeds), released EllSeg weights; classical detectors with their IREye4Task-validation input scale (PuRe is the registered classical comparison; ElSe, ExCuSe, Pupil Labs descriptive). No model is trained, tuned or selected on these data.",
+ "metrics": "diameter d = 2 sqrt(ab); per-frame |d_hat/d - 1| and signed d_hat/d - 1; centre error in px at 640x480 scale (factor 640/346); per user (eyes pooled): median |error|, median signed error, C5, C10, and median vertical offset (pred y - ref y); macro = mean over users. Users enter a category with >= 5 heavy frames (heavy, partial) or >= 10 frames (open). Trained arms: seed mean of the per-user values.",
+ "hypotheses": {
+  "E0_domain_check": "descriptive gate: label-trained model, open frames, macro median |diameter error| <= 15%. If not, E1-E3 and E5-E6 are still reported but described as out of domain for the U-Net models.",
+  "E1_primary": "TTS < CondSeg-style on heavy frames (median |diameter error|): macro lower AND lower in >= 2/3 of users AND lower in >= 2 of 3 seeds",
+  "E2": "TTS < label-trained on heavy frames, same rule as E1",
+  "E3": "TTS < PuRe on heavy frames: macro lower AND lower in >= 2/3 of users",
+  "E4_modal_bias": "on heavy frames the CondSeg-style model, the label-trained model and PuRe each have macro signed diameter error <= -10%",
+  "E5_secondary": "TTS < synthetic occlusion on heavy frames, rule as E1",
+  "E6_secondary": "TTS < released EllSeg weights on heavy frames, rule as E3",
+  "E7_small_pupils": "prediction from DK-Occ: Spearman rho between user pupil radius (median over open frames, 640 scale) and the TTS signed diameter error on heavy frames (seed mean) is < 0 with two-sided p < 0.05",
+  "E8_centre_descriptive": "median vertical offset on heavy frames (macro, 640 scale) for TTS, synthetic occlusion, real-lid paste, EllSeg + TTS, released EllSeg, CondSeg-style. Pattern A (as against IREye4Task neighbouring frames): TTS has the smallest |offset| of the amodal arms. Pattern B (as on lid-transplant composites): TTS offset exceeds that of synthetic occlusion by >= 3 px (TTS lower). Reported as A, B or neither; no pass/fail.",
+  "E9_clean_nonregression": "TTS open-frame C5 >= label-trained open-frame C5 - 1 pp"
+ },
+ "statistics": "users are the units; per-user paired differences (seed means), mean with t-interval over users, exact one-sided Wilcoxon over users; Holm within the family E1, E2, E3, E5, E6. The criteria above, not p values, decide pass/fail.",
+ "sensitivity": [
+  "heavy frames whose annotated axes are not identical to those of an open frame (< 0.25) of the same sequence (|delta a| + |delta b| >= 1e-3 px), i.e. annotations adjusted by hand",
+  "heavy frames with occlusion_ratio >= 0.8",
+  "partial frames (0.25-0.5)"
+ ],
+ "one_shot": "the evaluation script refuses to overwrite swifteye/se_results.json; per-model partial files only for crash recovery (deterministic inference)",
+ "reporting": "all outcomes are reported in the manuscript whatever their direction, labelled as a post hoc external evaluation pre-registered on 2026-11-08 after all other results were known"
+}

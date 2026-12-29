@@ -1,0 +1,29 @@
+{
+ "arm": "ellseg_clean",
+ "seed": 0,
+ "cfg": {
+  "steps": 6000,
+  "batch": 16,
+  "lr": 0.0003,
+  "wd": 0.0001,
+  "warmup": 1000,
+  "eval_every": 1500,
+  "tau": 2.0,
+  "workers": 6
+ },
+ "spec": {
+  "base": null,
+  "tts": 0,
+  "model": "ellseg"
+ },
+ "best_score": 65.85244101307076,
+ "best_step": 1500,
+ "seconds": 913.4047763347626,
+ "synthetic_fraction": 0.0,
+ "code_sha256": "d42e756e15c51e0792d47fd03b463ebb17c9cb2af4c8fbe71fd00d97d882de5b",
+ "base_code_sha256": [
+  "1d7c98fd918790e060959d93c817cfc71f639a1ad2a7460449f677917cddfec9",
+  "9cc12460ae8b08948c3a0df251353a163a75652ad174edcddb6d5c17d3eca458"
+ ],
+ "best_sha256": "747f8b992a83bb56245e924bae619010e9115c87b928e116dfd54d276d94dbd9"
+}

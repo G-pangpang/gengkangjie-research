@@ -1,0 +1,7 @@
+reference,assumption,CondSeg- style,Synthetic occlusion,"Synthetic, deep †",Real-lid paste,"EllSeg, released",EllSeg + TTS,TTS,source
+IREye4Task · heavy occlusion vs nearest clean frame,time: shares the TTS target,25.1,9.5,10.5,10.5,8.8,5.7,5.9,Table 2; S16
+IREye4Task · 7–15 frames deep vs interpolated diameter,"time, beyond any TTS target",29.8,15.4,14.8,17.6,17.9,11.3,9.8,Table 4
+IREye4Task · lid-transplant composites vs full-pupil label,construction: shares synthesis,27.0,4.7,6.9,5.0,6.7,6.0,6.8,Table 3; S16
+DK-Occ (2nd device) · occluded vs nearest clean frame,time; EllSeg data may include device,20.5,15.7,15.6,17.0,12.7,13.1,14.8,Table 6; S16
+SE-Occ (3rd device) · occlusion ≥ 0.5 vs another group's full ellipses,human annotation (partly time),16.7,11.6,10.9,12.3,12.2,10.5,10.2,Table 7; S16
+SE-Occ (3rd device) · occlusion ≥ 0.8 vs another group's full ellipses,human annotation (partly time),24.1,17.3,14.9,15.0,18.5,12.4,11.6,Table 7; S16

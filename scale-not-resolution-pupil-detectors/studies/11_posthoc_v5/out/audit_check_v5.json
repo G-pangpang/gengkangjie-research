@@ -1,0 +1,323 @@
+{
+ "note": "hash re-check for Table S1 rows A2, A3, A4, A5 (protocol only), A6",
+ "checked_at": "2026-12-11T12:04:15",
+ "records": {
+  "imvia_protocol": [
+   {
+    "file": "external_imvia_20261209\\协议_冻结.md",
+    "recorded": "5F0F03436A8478D3",
+    "now": "5F0F03436A8478D3"
+   },
+   {
+    "file": "external_imvia_20261209\\协议草案.md",
+    "recorded": "198B849CE23B2329",
+    "now": "198B849CE23B2329"
+   },
+   {
+    "file": "external_imvia_20261209\\imvia_build.py",
+    "recorded": "6B11A95EC329A772",
+    "now": "6B11A95EC329A772"
+   },
+   {
+    "file": "external_imvia_20261209\\imvia_run.py",
+    "recorded": "86E0773CB581C5C6",
+    "now": "86E0773CB581C5C6"
+   },
+   {
+    "file": "external_imvia_20261209\\imvia_eval.py",
+    "recorded": "2CAC638AB154DAEB",
+    "now": "2CAC638AB154DAEB"
+   },
+   {
+    "file": "external_imvia_20261209\\imvia_annotate.py",
+    "recorded": "1C27594A4E069FF5",
+    "now": "1C27594A4E069FF5"
+   },
+   {
+    "file": "external_imvia_20261209\\标注说明.md",
+    "recorded": "001768F8EC3C8245",
+    "now": "001768F8EC3C8245"
+   },
+   {
+    "file": "external_imvia_20261209\\标注_第1轮.cmd",
+    "recorded": "CFB9A956B96CF468",
+    "now": "CFB9A956B96CF468"
+   },
+   {
+    "file": "external_imvia_20261209\\标注_第2轮.cmd",
+    "recorded": "7F29D1021F26631B",
+    "now": "7F29D1021F26631B"
+   },
+   {
+    "file": "external_imvia_20261209\\imvia_manifest.json",
+    "recorded": "47985602EEA68906",
+    "now": "47985602EEA68906"
+   },
+   {
+    "file": "external_imvia_20261209\\pilot\\pilot_frames.py",
+    "recorded": "89020F7FE1DAA699",
+    "now": "89020F7FE1DAA699"
+   },
+   {
+    "file": "external_imvia_20261209\\pilot\\pilot_run.py",
+    "recorded": "AFDE438572871073",
+    "now": "AFDE438572871073"
+   },
+   {
+    "file": "external_imvia_20261209\\pilot\\out\\pilot_summary.json",
+    "recorded": "F41399B9C858DBDD",
+    "now": "F41399B9C858DBDD"
+   },
+   {
+    "file": "haarcascade_frontalface_default.xml",
+    "recorded": "0F7D4527844EB514",
+    "now": null,
+    "note": "not stored in the project; not re-checked"
+   },
+   {
+    "file": "haarcascade_eye.xml",
+    "recorded": "71CC64FC305A355D",
+    "now": null,
+    "note": "not stored in the project; not re-checked"
+   },
+   {
+    "file": "elevation_20261207\\A1_real_curve\\real_curve.json",
+    "recorded": "781320FEEE55FA62",
+    "now": "781320FEEE55FA62"
+   },
+   {
+    "file": "external_mrnirp_20261208\\test\\results\\results.json",
+    "recorded": "E466479A1768BF23",
+    "now": "E466479A1768BF23"
+   }
+  ],
+  "evye_protocol": [
+   {
+    "file": "<project>\\external_evye_20261211\\协议_冻结.md",
+    "recorded": "2E6490DDDEA4EA92",
+    "now": "2E6490DDDEA4EA92"
+   },
+   {
+    "file": "<project>\\external_evye_20261211\\evye_run.py",
+    "recorded": "24838F41B4B5F40F",
+    "now": "24838F41B4B5F40F"
+   },
+   {
+    "file": "<project>\\external_evye_20261211\\evye_eval.py",
+    "recorded": "080BF02CABC1D6D8",
+    "now": "080BF02CABC1D6D8"
+   },
+   {
+    "file": "<project>\\external_evye_20261211\\evye_check_build.py",
+    "recorded": "B2BFB00CDB26F66E",
+    "now": "B2BFB00CDB26F66E"
+   },
+   {
+    "file": "<project>\\external_evye_20261211\\evye_annotate.py",
+    "recorded": "DA6CCFA4FD712289",
+    "now": "DA6CCFA4FD712289"
+   },
+   {
+    "file": "<project>\\external_evye_20261211\\evye_manifest.py",
+    "recorded": "0CAEA182E4CF8E65",
+    "now": "0CAEA182E4CF8E65"
+   },
+   {
+    "file": "<project>\\external_evye_20261211\\evye_manifest.json",
+    "recorded": "9AF43406DD85E320",
+    "now": "9AF43406DD85E320"
+   },
+   {
+    "file": "<project>\\external_evye_20261211\\pilot_run\\predictions.npz",
+    "recorded": "52D552DA9D37F2CD",
+    "now": "52D552DA9D37F2CD"
+   },
+   {
+    "file": "<project>\\external_evye_20261211\\pilot_run\\run_info.json",
+    "recorded": "689500AF5E2A7258",
+    "now": "689500AF5E2A7258"
+   },
+   {
+    "file": "<project>\\elevation_20261207\\A1_real_curve\\real_curve.json",
+    "recorded": "781320FEEE55FA62",
+    "now": "781320FEEE55FA62"
+   }
+  ],
+  "W_protocol": [
+   {
+    "file": "footprint_public_20261211\\协议_W.md",
+    "recorded": "EA890AAA8546B3D7",
+    "now": "EA890AAA8546B3D7"
+   },
+   {
+    "file": "footprint_public_20261211\\fov_pub_sweep.py",
+    "recorded": "AE532F46A714235C",
+    "now": "AE532F46A714235C"
+   },
+   {
+    "file": "footprint_public_20261211\\w_eval.py",
+    "recorded": "C6864FECEF205794",
+    "now": "C6864FECEF205794"
+   },
+   {
+    "file": "footprint_public_20261211\\run_w_all.ps1",
+    "recorded": "8FFBAC53D0DB3C2B",
+    "now": "8FFBAC53D0DB3C2B"
+   },
+   {
+    "file": "work_tools\\real_fov_sweep.py",
+    "recorded": "6F212D2977E53BD0",
+    "now": "6F212D2977E53BD0"
+   },
+   {
+    "file": "work_tools\\real_fov_sweep_nets.py",
+    "recorded": "F16FAEB0253B0125",
+    "now": "F16FAEB0253B0125"
+   },
+   {
+    "file": "external_mrnirp_20261208\\test\\frames.npz",
+    "recorded": "CD34F300DA1DABC2",
+    "now": "CD34F300DA1DABC2"
+   },
+   {
+    "file": "external_mrnirp_20261208\\test\\annotation\\annotations\\D_pass1.jsonl",
+    "recorded": "5D92AFF12B8AF1AF",
+    "now": "5D92AFF12B8AF1AF"
+   },
+   {
+    "file": "external_imvia_20261209\\test\\frames.npz",
+    "recorded": "D4A974B84C09B29D",
+    "now": "D4A974B84C09B29D"
+   },
+   {
+    "file": "external_imvia_20261209\\test\\annotation\\annotations\\E_pass1.jsonl",
+    "recorded": "435CEBBC8BF845C7",
+    "now": "435CEBBC8BF845C7"
+   },
+   {
+    "file": "elevation_20261207\\A4_real_fov\\pupilext_original.npz",
+    "recorded": "690B0ECD7BFE61D4",
+    "now": "690B0ECD7BFE61D4"
+   },
+   {
+    "file": "elevation_20261207\\N_nets\\pupilext_ellseg_all.npz",
+    "recorded": "C4B0BBE642FE2AFE",
+    "now": "C4B0BBE642FE2AFE"
+   },
+   {
+    "file": "elevation_20261207\\L_law\\pupilext_strain_Ts.npz",
+    "recorded": "6D395C7EC6CAB5C2",
+    "now": "6D395C7EC6CAB5C2"
+   }
+  ]
+ },
+ "cited": {
+  "A2": {
+   "pkg/project/research/v2_external6_aria2_20261129/协议_冻结.md": {
+    "cited": "F1955AE5",
+    "now": "F1955AE5",
+    "mtime": "2026-12-03T10:32:32"
+   },
+   "pkg/project/research/v2_external6_aria2_20261129/annotation/annotation_set.json": {
+    "cited": "D3F6FB6B",
+    "now": "D3F6FB6B",
+    "mtime": "2026-12-03T10:32:06"
+   },
+   "pkg/project/research/v2_external6_aria2_20261129/results_B.json": {
+    "cited": "7AAB9D8B",
+    "now": "7AAB9D8B",
+    "mtime": "2026-12-03T10:32:09"
+   }
+  },
+  "A3": {
+   "external_mrnirp_20261208/协议_冻结.md": {
+    "cited": "CD6FBF0F",
+    "now": "CD6FBF0F",
+    "mtime": "2026-12-08T23:30:23"
+   },
+   "external_mrnirp_20261208/data_manifest.json": {
+    "cited": "3D44F643",
+    "now": "3D44F643",
+    "mtime": "2026-12-09T04:04:41"
+   },
+   "external_mrnirp_20261208/test/annotation/annotation_set.json": {
+    "cited": "D0A5B99D",
+    "now": "D0A5B99D",
+    "mtime": "2026-12-09T04:08:46"
+   },
+   "external_mrnirp_20261208/test/pred/predictions.npz": {
+    "cited": "526AC45F",
+    "now": "526AC45F",
+    "mtime": "2026-12-09T04:25:34"
+   },
+   "external_mrnirp_20261208/test/results/results.json": {
+    "cited": "E466479A",
+    "now": "E466479A",
+    "mtime": "2026-12-10T09:24:20"
+   }
+  },
+  "A4": {
+   "external_imvia_20261209/imvia_manifest.json": {
+    "cited": "47985602",
+    "now": "47985602",
+    "mtime": "2026-12-09T20:04:58"
+   },
+   "external_imvia_20261209/协议_冻结.md": {
+    "cited": "5F0F0343",
+    "now": "5F0F0343",
+    "mtime": "2026-12-10T09:43:05"
+   },
+   "external_imvia_20261209/test/annotation/annotation_set.json": {
+    "cited": "7C565705",
+    "now": "7C565705",
+    "mtime": "2026-12-10T09:45:14"
+   },
+   "external_imvia_20261209/test/frames.npz": {
+    "cited": "D4A974B8",
+    "now": "D4A974B8",
+    "mtime": "2026-12-10T09:45:10"
+   },
+   "external_imvia_20261209/test/pred/predictions.npz": {
+    "cited": "8F1A334D",
+    "now": "8F1A334D",
+    "mtime": "2026-12-10T09:53:39"
+   },
+   "external_imvia_20261209/test/annotation/annotations/E_pass1.jsonl": {
+    "cited": "435CEBBC",
+    "now": "435CEBBC",
+    "mtime": "2026-12-10T11:27:56"
+   },
+   "external_imvia_20261209/test/annotation/annotations/E_pass2.jsonl": {
+    "cited": "2C0E2F3C",
+    "now": "2C0E2F3C",
+    "mtime": "2026-12-11T09:27:45"
+   },
+   "external_imvia_20261209/test/results/results.json": {
+    "cited": "91737149",
+    "now": "91737149",
+    "mtime": "2026-12-11T09:28:09"
+   }
+  },
+  "A5": {
+   "external_evye_20261211/协议_冻结.md": {
+    "cited": "2E6490DD",
+    "now": "2E6490DD",
+    "mtime": "2026-12-11T11:23:46"
+   }
+  },
+  "A6": {
+   "footprint_public_20261211/协议_W.md": {
+    "cited": "EA890AAA",
+    "now": "EA890AAA",
+    "mtime": "2026-12-11T09:48:27"
+   },
+   "footprint_public_20261211/results_W.json": {
+    "cited": "985D95DA",
+    "now": "985D95DA",
+    "mtime": "2026-12-11T11:31:13"
+   }
+  }
+ },
+ "all_match": true,
+ "mismatches": []
+}

@@ -1,0 +1,24 @@
+{
+ "step": "s2",
+ "note": "POST HOC on frozen data; written by posthoc_v5_20261211",
+ "utc": "2026-12-11 03:45:31",
+ "python": "3.9.23",
+ "numpy": "1.26.4",
+ "inputs": {
+  "elevation_20261207/A1_real_curve/pooled_apure.npz": "156d73558de766955f2c6d679b8f91cab8c856cd7ad81f44645f13a59f014683",
+  "elevation_20261207/A1_real_curve/pooled_aria.npz": "ceeac470fb5e8b805a0b4c3f30b5204917e067db030f18f9d1856d24c7a7eecc",
+  "elevation_20261207/A1_real_curve/pooled_aria2.npz": "7c46aefeda17a236d847f9ff6da6f096027aa729577d40a4732336a1491c2d96",
+  "elevation_20261207/A1_real_curve/pooled_own.npz": "f2654bd4e89071e6e3f247bd311a21466df51b62cc025ce4ff2f75205ab4893e",
+  "elevation_20261207/A1_real_curve/pooled_pupilext.npz": "480e692272c19cfafbd85a27328d2b6b7d97012fb861ed00f9b9bc15d19955ee",
+  "elevation_20261207/A1_real_curve/pooled_spectrosense.npz": "47057153e5e29b2ca5a75f975b6c28e664c1f0551bd7376727e0ab05a4afadce",
+  "elevation_20261207/A1_real_curve/real_curve.json": "781320feee55fa62627588284d4deea0310e5814ece96c0e85d40efbe0d06764",
+  "elevation_20261207/A_band_law/band_law.json": "47c79cacd830487010976273d3e8849c612ba66827437f5a19aec8b61d39878b",
+  "posthoc_v5_20261211/out/pooled_imvia.npz": "5734def5a2460a431d592d9d0042e00fa01fdc627f018c2509f1b3b975581c0f",
+  "posthoc_v5_20261211/out/pooled_mrnirp.npz": "d60b2b7a431eb7c13f73c0effc909af1444cba21988a5370fe4988d26bd5729b",
+  "posthoc_v5_20261211/scripts/s2_real_curve_v5.py": "da9f464aa8195e40c4d406e67b18fd64f410e676c1356319675c967229ceab70"
+ },
+ "outputs": {
+  "posthoc_v5_20261211/out/check_real_curve_v4_reproduced.json": "fc76693ea56be71740a954b6dafb730f27a8d3dcad48008a657a99fb73a01a6c",
+  "posthoc_v5_20261211/out/real_curve_v5.json": "12409a259f4a9bc89f4c7ed6cdc3c040049c73dd34782619dc22da7bcbab0697"
+ }
+}

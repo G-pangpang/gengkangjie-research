@@ -1,0 +1,35 @@
+{
+ "frozen_utc": "2026-11-11T03:44:52",
+ "stage": "APURE annotation set + C3 prediction (direction A)",
+ "note": "First written 2026-11-11T03:44:08Z with a BOM bug in the draft-hash comparison (reported False although the bytes match); rewritten minutes later with the fix. No frame was decoded and no frozen input changed in between.",
+ "sha256": {
+  "code/apure_sampling.py": "2ba8bdb165462d9a11bd575fa7e735ebf2097a4331a3f901e3c67b3ce4c64da4",
+  "research/apure_protocol/annotation_set_core.json": "a620c604de35535e1c211191c685609e5f0c4849d6ec2b4fe4530378853767b1",
+  "code/apure_extract_frames.py": "35c6b4d58ad0a9a73811b191015a469a235aafe2ec5941a13cd6a37ed580e0a8",
+  "code/apure_annotate.py": "307fd045838f35a6e277abb67f9974be942cab80ced72ca1846ad57228b8ad48",
+  "research/apure_protocol/ANNOTATION_GUIDE.md": "f1f767feeeb85e822c1c3167088564e41237e40ecba73a73409c5c2708bb57af",
+  "code/apure_c3_prediction.py": "48817a9e4b48a6b23454b723f14f60d28ca92aec73110519dce3d16bbea2c098",
+  "research/apure_protocol/c3_prediction.json": "2f7acfa0eb3b1f83dc76352c1f6272d17a1ed02c4fd4dcb38e95179b8e52b38b",
+  "research/apure_protocol/mp4_container_probe.json": "8d7c04697f24381f220f2c3d2624d7470fabca77e00c12903223d043755fea57",
+  "research/apure_protocol/audio_stimuli_dump.json": "70227fc37d7c3f955b71920dbea3e10985f4941d3978b5191eb43e172a762cd2"
+ },
+ "pre_extraction_draft": {
+  "path": "..\\双目近红外\\research\\v2_external2_apure_20261111\\假设草案_解压前.md",
+  "sha256": "81bfc32e3df0d1bf38a7e82de2424bef232b62149b3dfc814f1c9b2c780ff125",
+  "matches_recorded_hash": true
+ },
+ "blindness": [
+  "Before this record: file names, sizes, CRC and container metadata (binocular session); audio_stimuli.xlsx (frequency and level only);",
+  "mp4 box structure (video track only, constant 60 fps, no audio, no per-frame timestamps); the published data descriptor (protocol information only; its figures with diameters were not transcribed); public Pupil Core camera parameters.",
+  "No APURE frame has been decoded, no detector has been run, no per-subject table (*_dx.xlsx / *_sx.xlsx) has been opened.",
+  "After this record the annotation frames are decoded and written to research/apure_protocol/frames by apure_extract_frames.py; no pixel statistic is computed and research team does not view the frames. The human annotator views them through apure_annotate.py only."
+ ],
+ "deviations_from_draft": [
+  "Sampling: stimulus-timing pairs (t, t + 2 s) in the audio recordings + equidistant frames in the baseline recordings, both eyes, 360 images + 50 repeats, replacing the draft's per-video equidistant random frames (~300). Reason: cover pupil states without viewing frames and give paired post-onset / baseline-phase frames for the downstream analysis; the stimulus onsets are not available before the freeze.",
+  "Hypotheses Z1-Z3 and the C3 prediction are additions (see 协议修订草案_Z1-Z3.md); Y1-Y5 unchanged."
+ ],
+ "known_dataset_facts": [
+  "20 IDs from 16 persons (4 persons recorded twice under both illuminations; which IDs is not stated): ID-level resampling overstates independence.",
+  "IDs 1-5 (F and M): low light 8-12 lux; IDs 6-10: high light 95-115 lux."
+ ]
+}

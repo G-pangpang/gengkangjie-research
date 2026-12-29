@@ -1,0 +1,15 @@
+{
+ "best_classical": "pure",
+ "B1_state5_absdiam": {
+  "pass_": true,
+  "tts": 5.912554429637062,
+  "classical": 32.792116701602936,
+  "subjects_better": "6/6"
+ },
+ "B2_state5_C5": {
+  "pass_": true,
+  "tts": 55.549125329836635,
+  "classical": 16.266751789916473,
+  "subjects_better": "6/6"
+ }
+}

@@ -1,0 +1,686 @@
+{
+ "note": "POST HOC figures from frozen data",
+ "fig5_v5": {
+  "panel_a_rows": [
+   {
+    "label": "IMVIA-NIR, face camera\n(8 people)",
+    "s": 0.082,
+    "legacy": 0.0,
+    "corrected": 88.525,
+    "open": 0.0
+   },
+   {
+    "label": "MR-NIRP Car, in-car camera\n(15 people)",
+    "s": 0.12,
+    "legacy": 0.0,
+    "corrected": 70.833,
+    "open": 0.758
+   },
+   {
+    "label": "PupilEXT remote camera\n(1 person)",
+    "s": 0.224,
+    "legacy": 0.781,
+    "corrected": 98.828,
+    "open": null
+   },
+   {
+    "label": "EV-Eye, near-eye camera\n(46 people)",
+    "s": 0.671,
+    "legacy": 63.86,
+    "corrected": 72.42,
+    "open": null
+   },
+   {
+    "label": "Aria glasses, second test\n(25 new recordings)",
+    "s": 0.75,
+    "legacy": 92.51,
+    "corrected": 92.89,
+    "open": null
+   },
+   {
+    "label": "Aria glasses, first test\n(25 recordings)",
+    "s": 0.826,
+    "legacy": 90.909,
+    "corrected": 93.561,
+    "open": null
+   },
+   {
+    "label": "SpectroSense\n(83 people)",
+    "s": 0.942,
+    "legacy": 97.544,
+    "corrected": 98.246,
+    "open": null
+   },
+   {
+    "label": "APURE\n(16 people)",
+    "s": 0.985,
+    "legacy": 100.0,
+    "corrected": 100.0,
+    "open": null
+   }
+  ],
+  "panel_a_checks": {
+   "pupilext": {
+    "s": 0.224,
+    "legacy": 0.78,
+    "corrected": 98.83
+   },
+   "aria": {
+    "s": 0.826,
+    "legacy": 90.91,
+    "corrected": 93.56
+   },
+   "spectrosense": {
+    "s": 0.942,
+    "legacy": 97.54,
+    "corrected": 98.25
+   },
+   "apure": {
+    "s": 0.985,
+    "legacy": 100.0,
+    "corrected": 100.0
+   },
+   "aria2": {
+    "s": 0.75,
+    "legacy": 92.51,
+    "corrected": 92.89,
+    "note": "stratum-weighted over all images (v4 convention)"
+   },
+   "mrnirp": {
+    "s": 0.12,
+    "legacy": 0.0,
+    "corrected": 70.83,
+    "mh_canon_without_locator": 0.76
+   },
+   "imvia": {
+    "s": 0.082,
+    "legacy": 0.0,
+    "corrected": 88.52,
+    "mh_canon_without_locator": 0.0
+   },
+   "evye": {
+    "label": "EV-Eye, near-eye camera\n(46 people)",
+    "s": 0.671,
+    "legacy": 63.86,
+    "corrected": 72.42,
+    "open": null
+   }
+  },
+  "panel_b": {
+   "mrnirp": {
+    "Subject3": {
+     "n_frames": 19,
+     "legacy": 0.0,
+     "corrected": 94.74
+    },
+    "Subject4": {
+     "n_frames": 20,
+     "legacy": 0.0,
+     "corrected": 100.0
+    },
+    "Subject5": {
+     "n_frames": 13,
+     "legacy": 0.0,
+     "corrected": 38.46
+    },
+    "Subject6": {
+     "n_frames": 20,
+     "legacy": 0.0,
+     "corrected": 80.0
+    },
+    "Subject7": {
+     "n_frames": 20,
+     "legacy": 0.0,
+     "corrected": 35.0
+    },
+    "Subject8": {
+     "n_frames": 20,
+     "legacy": 0.0,
+     "corrected": 95.0
+    },
+    "Subject9": {
+     "n_frames": 18,
+     "legacy": 0.0,
+     "corrected": 16.67
+    },
+    "Subject11": {
+     "n_frames": 19,
+     "legacy": 0.0,
+     "corrected": 52.63
+    },
+    "Subject12": {
+     "n_frames": 19,
+     "legacy": 0.0,
+     "corrected": 57.89
+    },
+    "Subject13": {
+     "n_frames": 20,
+     "legacy": 0.0,
+     "corrected": 100.0
+    },
+    "Subject14": {
+     "n_frames": 19,
+     "legacy": 0.0,
+     "corrected": 100.0
+    },
+    "Subject15": {
+     "n_frames": 17,
+     "legacy": 0.0,
+     "corrected": 82.35
+    },
+    "Subject17": {
+     "n_frames": 1,
+     "legacy": 0.0,
+     "corrected": 0.0
+    },
+    "Subject18": {
+     "n_frames": 20,
+     "legacy": 0.0,
+     "corrected": 90.0
+    },
+    "Subject19": {
+     "n_frames": 19,
+     "legacy": 0.0,
+     "corrected": 36.84
+    }
+   },
+   "imvia": {
+    "03": {
+     "n_frames": 19,
+     "legacy": 0.0,
+     "corrected": 100.0
+    },
+    "04": {
+     "n_frames": 20,
+     "legacy": 0.0,
+     "corrected": 100.0
+    },
+    "05": {
+     "n_frames": 2,
+     "legacy": 0.0,
+     "corrected": 0.0
+    },
+    "06": {
+     "n_frames": 20,
+     "legacy": 0.0,
+     "corrected": 65.0
+    },
+    "07": {
+     "n_frames": 19,
+     "legacy": 0.0,
+     "corrected": 94.74
+    },
+    "08": {
+     "n_frames": 20,
+     "legacy": 0.0,
+     "corrected": 85.0
+    },
+    "09": {
+     "n_frames": 20,
+     "legacy": 0.0,
+     "corrected": 100.0
+    },
+    "10": {
+     "n_frames": 2,
+     "legacy": 0.0,
+     "corrected": 50.0
+    }
+   }
+  }
+ },
+ "fig6_v5": {
+  "3DeepVOG": {
+   "F_max_s05_mm_for_3_4_5mm": [
+    43.7,
+    58.3,
+    72.8
+   ]
+  },
+  "RITnet": {
+   "F_max_s05_mm_for_3_4_5mm": [
+    68.3,
+    91.1,
+    113.9
+   ]
+  },
+  "PuRe": {
+   "F_max_s05_mm_for_3_4_5mm": [
+    40.6,
+    54.1,
+    67.7
+   ]
+  }
+ },
+ "fig7_v5_windows": {
+  "3DeepVOG": {
+   "pupilext": {
+    "T": [
+     6,
+     8,
+     10,
+     13,
+     16,
+     20,
+     26,
+     34,
+     44
+    ],
+    "valid": [
+     0,
+     0,
+     176,
+     230,
+     230,
+     239,
+     256,
+     256,
+     256
+    ],
+    "pupils": 256,
+    "M1": [
+     null,
+     null,
+     0.0,
+     90.0,
+     100.0,
+     97.1,
+     98.8,
+     100.0,
+     100.0
+    ],
+    "diam_ratio_median": [
+     null,
+     null,
+     3.089,
+     1.194,
+     1.086,
+     1.065,
+     1.051,
+     1.032,
+     1.025
+    ]
+   },
+   "mrnirp": {
+    "T": [
+     6,
+     8,
+     10,
+     13,
+     16,
+     20,
+     26,
+     34,
+     44
+    ],
+    "valid": [
+     103,
+     411,
+     479,
+     483,
+     483,
+     483,
+     483,
+     483,
+     483
+    ],
+    "pupils": 483,
+    "M1": [
+     0.0,
+     0.0,
+     0.6,
+     7.2,
+     12.8,
+     16.8,
+     45.3,
+     67.3,
+     76.2
+    ],
+    "diam_ratio_median": [
+     11.531,
+     11.876,
+     1.422,
+     1.696,
+     1.839,
+     1.58,
+     1.28,
+     1.153,
+     1.104
+    ]
+   },
+   "imvia": {
+    "T": [
+     6,
+     8,
+     10,
+     13,
+     16,
+     20,
+     26,
+     34,
+     44
+    ],
+    "valid": [
+     238,
+     238,
+     238,
+     238,
+     238,
+     238,
+     238,
+     238,
+     238
+    ],
+    "pupils": 238,
+    "M1": [
+     0.0,
+     0.0,
+     1.3,
+     2.1,
+     11.3,
+     38.7,
+     72.7,
+     91.6,
+     97.1
+    ],
+    "diam_ratio_median": [
+     5.923,
+     3.037,
+     2.404,
+     2.052,
+     1.673,
+     1.325,
+     1.038,
+     0.998,
+     0.976
+    ]
+   }
+  },
+  "RITnet": {
+   "pupilext": {
+    "T": [
+     6,
+     8,
+     10,
+     13,
+     16,
+     20,
+     26,
+     34,
+     44
+    ],
+    "valid": [
+     0,
+     0,
+     176,
+     230,
+     230,
+     239,
+     256,
+     256,
+     256
+    ],
+    "pupils": 256,
+    "M1": [
+     null,
+     null,
+     2.8,
+     90.9,
+     100.0,
+     99.2,
+     98.8,
+     100.0,
+     100.0
+    ],
+    "diam_ratio_median": [
+     null,
+     null,
+     2.964,
+     1.037,
+     1.027,
+     1.009,
+     0.99,
+     0.995,
+     0.998
+    ]
+   },
+   "mrnirp": {
+    "T": [
+     6,
+     8,
+     10,
+     13,
+     16,
+     20,
+     26,
+     34,
+     44
+    ],
+    "valid": [
+     103,
+     411,
+     479,
+     483,
+     483,
+     483,
+     483,
+     483,
+     483
+    ],
+    "pupils": 483,
+    "M1": [
+     0.0,
+     5.8,
+     7.5,
+     26.1,
+     36.6,
+     49.9,
+     44.5,
+     19.0,
+     5.0
+    ],
+    "diam_ratio_median": [
+     5.349,
+     1.949,
+     1.537,
+     1.229,
+     1.086,
+     0.981,
+     0.922,
+     0.809,
+     0.346
+    ]
+   },
+   "imvia": {
+    "T": [
+     6,
+     8,
+     10,
+     13,
+     16,
+     20,
+     26,
+     34,
+     44
+    ],
+    "valid": [
+     238,
+     238,
+     238,
+     238,
+     238,
+     238,
+     238,
+     238,
+     238
+    ],
+    "pupils": 238,
+    "M1": [
+     2.5,
+     4.2,
+     8.0,
+     25.2,
+     48.3,
+     58.0,
+     50.4,
+     27.3,
+     15.1
+    ],
+    "diam_ratio_median": [
+     1.376,
+     1.137,
+     1.059,
+     1.054,
+     1.021,
+     0.992,
+     0.938,
+     0.851,
+     0.711
+    ]
+   }
+  },
+  "PuRe": {
+   "pupilext": {
+    "T": [
+     6,
+     8,
+     10,
+     13,
+     16,
+     20,
+     26,
+     34,
+     44
+    ],
+    "valid": [
+     0,
+     0,
+     176,
+     230,
+     230,
+     239,
+     256,
+     256,
+     256
+    ],
+    "pupils": 256,
+    "M1": [
+     null,
+     null,
+     5.1,
+     0.0,
+     0.0,
+     98.7,
+     100.0,
+     99.6,
+     100.0
+    ],
+    "diam_ratio_median": [
+     null,
+     null,
+     4.496,
+     4.414,
+     4.405,
+     1.029,
+     1.033,
+     1.032,
+     1.03
+    ]
+   },
+   "mrnirp": {
+    "T": [
+     6,
+     8,
+     10,
+     13,
+     16,
+     20,
+     26,
+     34,
+     44
+    ],
+    "valid": [
+     103,
+     411,
+     479,
+     483,
+     483,
+     483,
+     483,
+     483,
+     483
+    ],
+    "pupils": 483,
+    "M1": [
+     0.0,
+     0.7,
+     0.6,
+     0.2,
+     1.7,
+     6.4,
+     5.8,
+     8.7,
+     8.9
+    ],
+    "diam_ratio_median": [
+     5.593,
+     4.391,
+     4.164,
+     3.652,
+     3.399,
+     2.241,
+     1.405,
+     1.211,
+     1.196
+    ]
+   },
+   "imvia": {
+    "T": [
+     6,
+     8,
+     10,
+     13,
+     16,
+     20,
+     26,
+     34,
+     44
+    ],
+    "valid": [
+     238,
+     238,
+     238,
+     238,
+     238,
+     238,
+     238,
+     238,
+     238
+    ],
+    "pupils": 238,
+    "M1": [
+     0.4,
+     2.5,
+     7.1,
+     14.3,
+     22.3,
+     52.5,
+     55.0,
+     55.5,
+     52.5
+    ],
+    "diam_ratio_median": [
+     5.443,
+     4.143,
+     2.875,
+     2.642,
+     2.502,
+     1.248,
+     1.126,
+     1.119,
+     1.105
+    ]
+   }
+  }
+ },
+ "evye_included": true
+}

@@ -1,0 +1,82 @@
+{
+ "date": "2026-11-05",
+ "frames_per_camera": 2236,
+ "synchronised_by_filename": true,
+ "first_ms": 1599577799772,
+ "last_ms": 1599577874268,
+ "frame_interval_ms": {
+  "median": 33.0,
+  "min": 31,
+  "max": 36,
+  "gaps_over_50ms": 0
+ },
+ "zip_sha256": {
+  "cam0": "27985ab8b5dcedec59f173351875ba8d06a60fb26bb5d86e4b7aaa68f3991b66",
+  "cam1": "de7721d0066ec9bbedd9aeaa700371a09b49fe61297bd41587d9597c4db4f4c5",
+  "calib": "43c83ba99ce0255c754a3a7879e8d6b6f810a4aee4d7ac1b75c75efc821f226d"
+ },
+ "camera_mapping": {
+  "per_frame": [
+   {
+    "frame": 150,
+    "matches": 0
+   },
+   {
+    "frame": 500,
+    "matches": 163,
+    "ransac_inliers": 128,
+    "median_sampson_cam0_primary": 4.708521362915439,
+    "median_sampson_cam1_primary": 20.70382723556265
+   },
+   {
+    "frame": 900,
+    "matches": 150,
+    "ransac_inliers": 130,
+    "median_sampson_cam0_primary": 4.6621182577200635,
+    "median_sampson_cam1_primary": 21.234410365732202
+   },
+   {
+    "frame": 1300,
+    "matches": 151,
+    "ransac_inliers": 135,
+    "median_sampson_cam0_primary": 4.6743498434797885,
+    "median_sampson_cam1_primary": 21.508355440447435
+   },
+   {
+    "frame": 1700,
+    "matches": 143,
+    "ransac_inliers": 117,
+    "median_sampson_cam0_primary": 4.526147210508079,
+    "median_sampson_cam1_primary": 21.838362811013447
+   },
+   {
+    "frame": 2100,
+    "matches": 147,
+    "ransac_inliers": 130,
+    "median_sampson_cam0_primary": 4.5957513834992145,
+    "median_sampson_cam1_primary": 21.406450394680054
+   }
+  ],
+  "cam0_primary_median": 4.6621182577200635,
+  "cam1_primary_median": 21.406450394680054,
+  "decision": "cam0",
+  "margin": 4.591571730132077,
+  "calibration_stereo_rmse": 0.36026779515313573,
+  "calibration_epipolar_mae": 0.22077497921601677
+ },
+ "mean_grey": {
+  "cam0": {
+   "min": 15.375773111979166,
+   "median": 142.88262939453125,
+   "max": 147.9210408528646,
+   "frames_below_20": 179
+  },
+  "cam1": {
+   "min": 7.837748209635417,
+   "median": 190.30867513020831,
+   "max": 195.4983927408854,
+   "frames_below_20": 175
+  }
+ },
+ "seconds": 68.2300980091095
+}

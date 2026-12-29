@@ -1,0 +1,181 @@
+{
+ "note": "POST HOC; frozen predictions + pass-1 annotations (MR-NIRP annotator D; IMVIA annotator D filed as E). Units: frames with >= 1 visible eye.",
+ "devices": {
+  "mrnirp": {
+   "frames_included": 264,
+   "s_median": 0.12,
+   "footprint_median_px": 5.29,
+   "D_median_px": 14.1,
+   "methods": {
+    "base:whole:H0": {
+     "found_pct": 71.2,
+     "M1_pct": 0.0,
+     "found_wrong_place_pct": 71.2,
+     "n_found": 188,
+     "n_found_finite_axis": 185,
+     "ratio_median_found": 25.26,
+     "ratio_iqr_found": [
+      20.416,
+      27.616
+     ],
+     "within10_pct": 0.0,
+     "within10_and_correct_pct": 0.0,
+     "ratio_median_correct": null,
+     "ratio_median_wrong_place": 25.26
+    },
+    "base:P:ms_seed": {
+     "found_pct": 100.0,
+     "M1_pct": 70.8,
+     "found_wrong_place_pct": 29.2,
+     "n_found": 264,
+     "n_found_finite_axis": 264,
+     "ratio_median_found": 1.211,
+     "ratio_iqr_found": [
+      1.145,
+      1.312
+     ],
+     "within10_pct": 12.5,
+     "within10_and_correct_pct": 9.8,
+     "ratio_median_correct": 1.194,
+     "ratio_median_wrong_place": 1.304
+    },
+    "base:P:H0": {
+     "found_pct": 100.0,
+     "M1_pct": 77.7,
+     "found_wrong_place_pct": 22.3,
+     "n_found": 264,
+     "n_found_finite_axis": 264,
+     "ratio_median_found": 1.131,
+     "ratio_iqr_found": [
+      1.072,
+      1.229
+     ],
+     "within10_pct": 33.3,
+     "within10_and_correct_pct": 30.3,
+     "ratio_median_correct": 1.12,
+     "ratio_median_wrong_place": 1.302
+    },
+    "base:P:v10": {
+     "found_pct": 100.0,
+     "M1_pct": 75.0,
+     "found_wrong_place_pct": 25.0,
+     "n_found": 264,
+     "n_found_finite_axis": 264,
+     "ratio_median_found": 1.158,
+     "ratio_iqr_found": [
+      1.094,
+      1.269
+     ],
+     "within10_pct": 24.6,
+     "within10_and_correct_pct": 20.5,
+     "ratio_median_correct": 1.145,
+     "ratio_median_wrong_place": 1.296
+    },
+    "base:whole:v10": {
+     "found_pct": 100.0,
+     "M1_pct": 0.8,
+     "found_wrong_place_pct": 99.2,
+     "n_found": 264,
+     "n_found_finite_axis": 264,
+     "ratio_median_found": 11.871,
+     "ratio_iqr_found": [
+      7.093,
+      23.731
+     ],
+     "within10_pct": 0.4,
+     "within10_and_correct_pct": 0.0,
+     "ratio_median_correct": 1.308,
+     "ratio_median_wrong_place": 12.01
+    }
+   }
+  },
+  "imvia": {
+   "frames_included": 122,
+   "s_median": 0.082,
+   "footprint_median_px": 3.6,
+   "D_median_px": 15.36,
+   "methods": {
+    "base:whole:H0": {
+     "found_pct": 49.2,
+     "M1_pct": 0.0,
+     "found_wrong_place_pct": 49.2,
+     "n_found": 60,
+     "n_found_finite_axis": 60,
+     "ratio_median_found": 11.511,
+     "ratio_iqr_found": [
+      5.988,
+      16.584
+     ],
+     "within10_pct": 0.0,
+     "within10_and_correct_pct": 0.0,
+     "ratio_median_correct": null,
+     "ratio_median_wrong_place": 11.511
+    },
+    "base:P:ms_seed": {
+     "found_pct": 100.0,
+     "M1_pct": 88.5,
+     "found_wrong_place_pct": 11.5,
+     "n_found": 122,
+     "n_found_finite_axis": 122,
+     "ratio_median_found": 1.064,
+     "ratio_iqr_found": [
+      1.008,
+      1.139
+     ],
+     "within10_pct": 61.5,
+     "within10_and_correct_pct": 59.8,
+     "ratio_median_correct": 1.059,
+     "ratio_median_wrong_place": 1.468
+    },
+    "base:P:H0": {
+     "found_pct": 100.0,
+     "M1_pct": 90.2,
+     "found_wrong_place_pct": 9.8,
+     "n_found": 122,
+     "n_found_finite_axis": 122,
+     "ratio_median_found": 1.011,
+     "ratio_iqr_found": [
+      0.966,
+      1.078
+     ],
+     "within10_pct": 77.9,
+     "within10_and_correct_pct": 75.4,
+     "ratio_median_correct": 1.0,
+     "ratio_median_wrong_place": 1.256
+    },
+    "base:P:v10": {
+     "found_pct": 100.0,
+     "M1_pct": 95.1,
+     "found_wrong_place_pct": 4.9,
+     "n_found": 122,
+     "n_found_finite_axis": 122,
+     "ratio_median_found": 1.027,
+     "ratio_iqr_found": [
+      0.987,
+      1.076
+     ],
+     "within10_pct": 83.6,
+     "within10_and_correct_pct": 82.8,
+     "ratio_median_correct": 1.027,
+     "ratio_median_wrong_place": 1.161
+    },
+    "base:whole:v10": {
+     "found_pct": 50.8,
+     "M1_pct": 0.0,
+     "found_wrong_place_pct": 50.8,
+     "n_found": 62,
+     "n_found_finite_axis": 62,
+     "ratio_median_found": 11.676,
+     "ratio_iqr_found": [
+      7.509,
+      15.437
+     ],
+     "within10_pct": 0.0,
+     "within10_and_correct_pct": 0.0,
+     "ratio_median_correct": null,
+     "ratio_median_wrong_place": 11.676
+    }
+   }
+  }
+ }
+}

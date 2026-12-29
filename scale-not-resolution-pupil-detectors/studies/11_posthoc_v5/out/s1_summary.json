@@ -1,0 +1,35 @@
+{
+ "note": "POST HOC; per-frame tables rebuilt from frozen predictions + pass-1 annotations and checked against the frozen results/per_frame.npz and results.json (exact match asserted)",
+ "devices": {
+  "mrnirp": {
+   "frames": 300,
+   "frames_included": 264,
+   "frames_no_visible_eye": 36,
+   "participants": 15,
+   "participants_with_frames": 15,
+   "footprint_median": 5.29,
+   "s_median": 0.1204,
+   "M1_whole_H0": {
+    "base:whole:H0": 0.0,
+    "ritnet:whole:H0": 0.0,
+    "pure:whole:H0": 0.38,
+    "ellseg_all:whole:H0": 0.0
+   }
+  },
+  "imvia": {
+   "frames": 160,
+   "frames_included": 122,
+   "frames_no_visible_eye": 38,
+   "participants": 8,
+   "participants_with_frames": 8,
+   "footprint_median": 3.6,
+   "s_median": 0.0819,
+   "M1_whole_H0": {
+    "base:whole:H0": 0.0,
+    "ritnet:whole:H0": 0.0,
+    "pure:whole:H0": 0.0,
+    "ellseg_all:whole:H0": 0.0
+   }
+  }
+ }
+}

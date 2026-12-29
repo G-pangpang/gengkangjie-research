@@ -1,0 +1,31 @@
+{
+ "openeds": {
+  "n": 200,
+  "legacy_ms_median": 67.82150000000087,
+  "mh_ms_median": 253.4649999999985,
+  "ratio": 3.7372367169702123,
+  "forwards_mean": 3.98
+ },
+ "excuse": {
+  "n": 200,
+  "legacy_ms_median": 62.890850000002274,
+  "mh_ms_median": 248.7519999999961,
+  "ratio": 3.9552971537192945,
+  "forwards_mean": 3.995
+ },
+ "neepu_halves": {
+  "n": 88,
+  "legacy_ms_median": 62.7475000000004,
+  "mh_ms_median": 207.49250000000075,
+  "ratio": 3.3067851308816993,
+  "forwards_mean": 3.409090909090909
+ },
+ "mrl": {
+  "n": 200,
+  "legacy_ms_median": 64.17969999999684,
+  "mh_ms_median": 246.40979999999502,
+  "ratio": 3.8393728858191474,
+  "forwards_mean": 3.855
+ },
+ "note": "GPU shared with an unrelated training job during measurement; ratios are indicative, absolute ms are not an isolated benchmark."
+}

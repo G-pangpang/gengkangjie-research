@@ -1,0 +1,7 @@
+﻿{
+    "wave2a":  "tts_only x3 (pre-approved ablation)",
+    "decided_at":  "2026-11-05T09:47:20",
+    "G1":  "PASS for tts and tts_couple (state5 C5 +34.6pp vs cond, all seeds and subjects; clean -0.06..+0.19pp)",
+    "dropped":  "cond_couple (uninformative after G2)",
+    "G2":  "FAIL: tts_couple - tts state5 C5 -0.09pp, |diam| +0.5pp -\u003e coupling NOT claimed; method narrows to TTS (+uncertainty)"
+}

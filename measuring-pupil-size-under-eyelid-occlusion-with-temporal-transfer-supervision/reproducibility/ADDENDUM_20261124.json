@@ -1,0 +1,36 @@
+{
+ "note": "Files added after the package build of 2026-11-11 (not in MANIFEST.json). Checked by `python reproduce.py verify`.",
+ "added": "2026-11-24",
+ "files": [
+  {
+   "path": "reproduce.py",
+   "sha256": "4cd7ac3f04a91dc9ed5bf2c91bb0b4e9d99709930cbf2d51892eb1a91b1c6745",
+   "bytes": 11346
+  },
+  {
+   "path": "REPRODUCE.md",
+   "sha256": "698e31600302d7c014a8338aad37f69b1b4c10e5f4ba2d1e33fc8bef49dd0f01",
+   "bytes": 12585
+  },
+  {
+   "path": "code/teyed_label_audit.py",
+   "sha256": "e16689145c7b17feb807283f2df8586c5abb9f87b12eea2a43b3d1cf62b60979",
+   "bytes": 3741
+  },
+  {
+   "path": "code/teyed_peek.py",
+   "sha256": "862bf2fc52f0761b07a5176cbe80458136ebba6a3227de12dd838442fe81319f",
+   "bytes": 4826
+  },
+  {
+   "path": "code/teyed_lpw_extract.py",
+   "sha256": "6ebc322a52d1354f37a6924b65fee6bcb339850a25b04a25e2ff6fd2eb85db4f",
+   "bytes": 6821
+  },
+  {
+   "path": "splits/teyed_lpw_mapping.json",
+   "sha256": "1949d2a1f4e20694b2b36775227c86f6bd5169cbe5b1acef520f700a2b53f7ee",
+   "bytes": 10714
+  }
+ ]
+}

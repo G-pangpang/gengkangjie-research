@@ -1,0 +1,588 @@
+[
+ {
+  "id": "H1",
+  "timing": "A",
+  "data": "IRE test",
+  "comparison": "TTS vs CondSeg-style (primary)",
+  "effect": -19.201203684012096,
+  "ci": [
+   -28.918630897713477,
+   -9.483776470310715
+  ],
+  "consistency": "6/6 subjects, 3/3 seeds",
+  "test": "Wilcoxon, one-sided, subjects",
+  "p": 0.015625,
+  "p_holm": 0.0625,
+  "criterion_met": true,
+  "note": "diameter error, pp"
+ },
+ {
+  "id": "H2",
+  "timing": "A",
+  "data": "IRE test",
+  "comparison": "TTS vs synthetic occlusion",
+  "effect": -3.621870279312134,
+  "ci": [
+   -6.891710883814629,
+   -0.3520296748096383
+  ],
+  "consistency": "6/6 subjects, 3/3 seeds",
+  "test": "Wilcoxon, one-sided, subjects",
+  "p": 0.015625,
+  "p_holm": 0.0625,
+  "criterion_met": true,
+  "note": "diameter error, pp"
+ },
+ {
+  "id": "H3",
+  "timing": "A",
+  "data": "IRE test",
+  "comparison": "TTS vs EllSeg released",
+  "effect": -2.911306255393557,
+  "ci": [
+   -4.727410517794372,
+   -1.0952019929927426
+  ],
+  "consistency": "6/6 subjects",
+  "test": "Wilcoxon, one-sided, subjects",
+  "p": 0.015625,
+  "p_holm": 0.0625,
+  "criterion_met": true,
+  "note": "diameter error, pp"
+ },
+ {
+  "id": "H4",
+  "timing": "A",
+  "data": "IRE test",
+  "comparison": "EllSeg + TTS vs EllSeg clean",
+  "effect": -4.208364089330037,
+  "ci": [
+   -7.22437392201949,
+   -1.1923542566405838
+  ],
+  "consistency": "5/6 subjects, 3/3 seeds",
+  "test": "Wilcoxon, one-sided, subjects",
+  "p": 0.03125,
+  "p_holm": 0.0625,
+  "criterion_met": true,
+  "note": "diameter error, pp"
+ },
+ {
+  "id": "H5 (3-6)",
+  "timing": "A",
+  "data": "IRE test, deep",
+  "comparison": "coupling lowers deep error (secondary)",
+  "effect": -1.1871513396741016,
+  "ci": [
+   -3.105016946144632,
+   0.7307142667964288
+  ],
+  "consistency": "4/6 subjects, 3/3 seeds",
+  "test": "Wilcoxon, one-sided, subjects",
+  "p": 0.109375,
+  "p_holm": 0.3125,
+  "criterion_met": true,
+  "note": "diameter error, pp, 3-6 frames"
+ },
+ {
+  "id": "H5 (7-15)",
+  "timing": "A",
+  "data": "IRE test, deep",
+  "comparison": "coupling lowers deep error (secondary)",
+  "effect": -1.7476583146909903,
+  "ci": [
+   -3.940888427031787,
+   0.44557179764980615
+  ],
+  "consistency": "5/6 subjects, 3/3 seeds",
+  "test": "Wilcoxon, one-sided, subjects",
+  "p": 0.078125,
+  "p_holm": 0.3125,
+  "criterion_met": true,
+  "note": "diameter error, pp, 7-15 frames"
+ },
+ {
+  "id": "H6 (3-6)",
+  "timing": "A",
+  "data": "IRE test, deep",
+  "comparison": "TTS deep error below synthetic",
+  "effect": -6.42816550640612,
+  "ci": [
+   -10.316156044169679,
+   -2.5401749686425603
+  ],
+  "consistency": "6/6 subjects",
+  "test": "Wilcoxon, one-sided, subjects",
+  "p": 0.015625,
+  "p_holm": 0.125,
+  "criterion_met": true,
+  "note": "diameter error, pp, 3-6 frames"
+ },
+ {
+  "id": "H6 (7-15)",
+  "timing": "A",
+  "data": "IRE test, deep",
+  "comparison": "TTS deep error below synthetic",
+  "effect": -5.567231636540423,
+  "ci": [
+   -8.253389195619514,
+   -2.881074077461331
+  ],
+  "consistency": "6/6 subjects",
+  "test": "Wilcoxon, one-sided, subjects",
+  "p": 0.015625,
+  "p_holm": 0.125,
+  "criterion_met": true,
+  "note": "diameter error, pp, 7-15 frames"
+ },
+ {
+  "id": "H6 (3-6)",
+  "timing": "A",
+  "data": "IRE test, deep",
+  "comparison": "TTS deep error below EllSeg released",
+  "effect": -5.492007458946983,
+  "ci": [
+   -9.27104985647711,
+   -1.7129650614168566
+  ],
+  "consistency": "6/6 subjects",
+  "test": "Wilcoxon, one-sided, subjects",
+  "p": 0.015625,
+  "p_holm": 0.125,
+  "criterion_met": true,
+  "note": "diameter error, pp, 3-6 frames"
+ },
+ {
+  "id": "H6 (7-15)",
+  "timing": "A",
+  "data": "IRE test, deep",
+  "comparison": "TTS deep error below EllSeg released",
+  "effect": -8.140847463552143,
+  "ci": [
+   -15.852032105970387,
+   -0.4296628211339
+  ],
+  "consistency": "6/6 subjects",
+  "test": "Wilcoxon, one-sided, subjects",
+  "p": 0.015625,
+  "p_holm": 0.125,
+  "criterion_met": true,
+  "note": "diameter error, pp, 7-15 frames"
+ },
+ {
+  "id": "H7 (3-6)",
+  "timing": "A",
+  "data": "IRE test, deep",
+  "comparison": "removing L_vis lowers deep error",
+  "effect": -1.2826705330068793,
+  "ci": [
+   -2.938282312169802,
+   0.3729412461560433
+  ],
+  "consistency": "4/6 subjects, 3/3 seeds",
+  "test": "Wilcoxon, one-sided, subjects",
+  "p": 0.078125,
+  "p_holm": 0.3125,
+  "criterion_met": true,
+  "note": "diameter error, pp, 3-6 frames"
+ },
+ {
+  "id": "H7 (7-15)",
+  "timing": "A",
+  "data": "IRE test, deep",
+  "comparison": "removing L_vis lowers deep error",
+  "effect": -1.9140821871916431,
+  "ci": [
+   -5.2673263217334325,
+   1.4391619473501462
+  ],
+  "consistency": "4/6 subjects, 3/3 seeds",
+  "test": "Wilcoxon, one-sided, subjects",
+  "p": 0.15625,
+  "p_holm": 0.3125,
+  "criterion_met": true,
+  "note": "diameter error, pp, 7-15 frames"
+ },
+ {
+  "id": "B1",
+  "timing": "B",
+  "data": "IRE test",
+  "comparison": "TTS vs PuRe, diameter",
+  "effect": -26.879562271965877,
+  "ci": [
+   -41.51424251654454,
+   -12.244882027387215
+  ],
+  "consistency": "6/6 subjects",
+  "test": "Wilcoxon, one-sided, subjects",
+  "p": 0.015625,
+  "p_holm": 0.03125,
+  "criterion_met": true,
+  "note": "pp"
+ },
+ {
+  "id": "B2",
+  "timing": "B",
+  "data": "IRE test",
+  "comparison": "TTS vs PuRe, C5",
+  "effect": 39.28237353992016,
+  "ci": [
+   15.342182881394148,
+   63.222564198446165
+  ],
+  "consistency": "6/6 subjects",
+  "test": "Wilcoxon, one-sided, subjects",
+  "p": 0.015625,
+  "p_holm": 0.03125,
+  "criterion_met": true,
+  "note": "pp"
+ },
+ {
+  "id": "D1",
+  "timing": "B",
+  "data": "IRE test, blinks",
+  "comparison": "padding: TTS below PuRe and labels",
+  "effect": null,
+  "ci": null,
+  "consistency": "1 vs > 10 and 2 frames",
+  "test": "criterion only",
+  "p": null,
+  "p_holm": null,
+  "criterion_met": true,
+  "note": "required padding"
+ },
+ {
+  "id": "D2",
+  "timing": "B",
+  "data": "IRE test, blinks",
+  "comparison": "error at d = 1-3, TTS vs PuRe",
+  "effect": -16.769385629230076,
+  "ci": [
+   -21.84026337457397,
+   -11.698507883886183
+  ],
+  "consistency": "6/6 subjects",
+  "test": "Wilcoxon, one-sided, subjects",
+  "p": 0.015625,
+  "p_holm": 0.03125,
+  "criterion_met": true,
+  "note": "pp"
+ },
+ {
+  "id": "D2",
+  "timing": "B",
+  "data": "IRE test, blinks",
+  "comparison": "error at d = 1-3, TTS vs labels",
+  "effect": -14.809152894549898,
+  "ci": [
+   -19.673950024513367,
+   -9.944355764586428
+  ],
+  "consistency": "6/6 subjects",
+  "test": "Wilcoxon, one-sided, subjects",
+  "p": 0.015625,
+  "p_holm": 0.03125,
+  "criterion_met": true,
+  "note": "pp"
+ },
+ {
+  "id": "K1",
+  "timing": "C",
+  "data": "DK-Occ",
+  "comparison": "TTS vs CondSeg-style (primary)",
+  "effect": -5.6813918130486,
+  "ci": [
+   -8.347088970095857,
+   -3.015694656001343
+  ],
+  "consistency": "65/95 units, 3/3 seeds",
+  "test": "Wilcoxon, one-sided, units",
+  "p": 1.9549513860327118e-05,
+  "p_holm": 7.819805544130847e-05,
+  "criterion_met": true,
+  "note": "diameter error, pp"
+ },
+ {
+  "id": "K2",
+  "timing": "C",
+  "data": "DK-Occ",
+  "comparison": "TTS vs label-trained",
+  "effect": -18.79666874847008,
+  "ci": [
+   -21.61646146282123,
+   -15.976876034118925
+  ],
+  "consistency": "86/95 units, 3/3 seeds",
+  "test": "Wilcoxon, one-sided, units",
+  "p": 1.501666110998601e-14,
+  "p_holm": 7.508330554993006e-14,
+  "criterion_met": true,
+  "note": "diameter error, pp"
+ },
+ {
+  "id": "K3",
+  "timing": "C",
+  "data": "DK-Occ",
+  "comparison": "TTS vs synthetic occlusion",
+  "effect": -0.8898947179214557,
+  "ci": [
+   -2.9366935088578967,
+   1.1569040730149855
+  ],
+  "consistency": "58/95 units, 2/3 seeds",
+  "test": "Wilcoxon, one-sided, units",
+  "p": 0.07282786396502064,
+  "p_holm": 0.21848359189506192,
+  "criterion_met": false,
+  "note": "diameter error, pp"
+ },
+ {
+  "id": "K4",
+  "timing": "C",
+  "data": "DK-Occ",
+  "comparison": "TTS vs EllSeg released",
+  "effect": 2.119232751242564,
+  "ci": [
+   -0.31090647866369725,
+   4.549371981148825
+  ],
+  "consistency": "53/95 units",
+  "test": "Wilcoxon, one-sided, units",
+  "p": 0.7843339510615979,
+  "p_holm": 0.7843339510615979,
+  "criterion_met": false,
+  "note": "diameter error, pp"
+ },
+ {
+  "id": "K5",
+  "timing": "C",
+  "data": "DK-Occ",
+  "comparison": "EllSeg + TTS vs EllSeg clean",
+  "effect": 0.3081464272711513,
+  "ci": [
+   -2.1985216647735877,
+   2.81481451931589
+  ],
+  "consistency": "61/95 units, 1/3 seeds",
+  "test": "Wilcoxon, one-sided, units",
+  "p": 0.2167541520829831,
+  "p_holm": 0.4335083041659662,
+  "criterion_met": false,
+  "note": "diameter error, pp"
+ },
+ {
+  "id": "K6",
+  "timing": "C",
+  "data": "DK-Occ",
+  "comparison": "TTS overestimates small pupils",
+  "effect": -0.6941909294512878,
+  "ci": [
+   -0.7803931728024814,
+   -0.5926903395923311
+  ],
+  "consistency": "95 units",
+  "test": "Spearman, units",
+  "p": 6.172447975119671e-15,
+  "p_holm": null,
+  "criterion_met": true,
+  "note": "rho (size vs signed error); CI: cluster bootstrap"
+ },
+ {
+  "id": "K7",
+  "timing": "C",
+  "data": "DK-Occ",
+  "comparison": "clean C5 not below label-trained",
+  "effect": 13.700305810397554,
+  "ci": [
+   10.203395149626143,
+   17.197216471168964
+  ],
+  "consistency": "82/109 units",
+  "test": "Wilcoxon, one-sided, units",
+  "p": 5.983038467112901e-13,
+  "p_holm": null,
+  "criterion_met": true,
+  "note": "clean C5, pp"
+ },
+ {
+  "id": "B3",
+  "timing": "B",
+  "data": "DK-Occ",
+  "comparison": "TTS vs PuRe, diameter",
+  "effect": -17.47562758218455,
+  "ci": [
+   -20.56248218582074,
+   -14.38877297854836
+  ],
+  "consistency": "82/95 units",
+  "test": "Wilcoxon, one-sided, units",
+  "p": 8.188643265795513e-14,
+  "p_holm": null,
+  "criterion_met": true,
+  "note": "pp"
+ },
+ {
+  "id": "L1",
+  "timing": "R",
+  "data": "composites",
+  "comparison": "TTS vs CondSeg-style",
+  "effect": -20.230114128854538,
+  "ci": [
+   -24.00011744024555,
+   -16.460110817463526
+  ],
+  "consistency": "6/6 subjects, 3/3 seeds",
+  "test": "Wilcoxon, one-sided, subjects",
+  "p": 0.015625,
+  "p_holm": 0.0625,
+  "criterion_met": true,
+  "note": "diameter error, pp"
+ },
+ {
+  "id": "L2",
+  "timing": "R",
+  "data": "composites",
+  "comparison": "TTS vs perfect visible-region fit",
+  "effect": -31.849776042832264,
+  "ci": [
+   -36.81853385178931,
+   -26.881018233875213
+  ],
+  "consistency": "6/6 subjects",
+  "test": "Wilcoxon, one-sided, subjects",
+  "p": 0.015625,
+  "p_holm": 0.0625,
+  "criterion_met": true,
+  "note": "diameter error, pp"
+ },
+ {
+  "id": "L4",
+  "timing": "R",
+  "data": "composites",
+  "comparison": "TTS vs subject size prior",
+  "effect": -5.386687152915531,
+  "ci": [
+   -10.99880918476537,
+   0.22543487893430925
+  ],
+  "consistency": "5/6 subjects",
+  "test": "Wilcoxon, one-sided, subjects",
+  "p": 0.046875,
+  "p_holm": 0.09375,
+  "criterion_met": true,
+  "note": "diameter error, pp"
+ },
+ {
+  "id": "L5",
+  "timing": "R",
+  "data": "composites",
+  "comparison": "TTS vs synthetic occlusion",
+  "effect": 2.042446037133535,
+  "ci": [
+   -0.027134861364315643,
+   4.112026935631386
+  ],
+  "consistency": "0/6 subjects, 0/3 seeds",
+  "test": "Wilcoxon, one-sided, subjects",
+  "p": 1.0,
+  "p_holm": 1.0,
+  "criterion_met": false,
+  "note": "diameter error, pp"
+ },
+ {
+  "id": "L3",
+  "timing": "R",
+  "data": "composites",
+  "comparison": "TTS signed bias within +-5%",
+  "effect": -5.107012722227308,
+  "ci": null,
+  "consistency": "",
+  "test": "criterion only",
+  "p": null,
+  "p_holm": null,
+  "criterion_met": false,
+  "note": "signed bias, %"
+ },
+ {
+  "id": "H2b",
+  "timing": "R",
+  "data": "IRE test",
+  "comparison": "TTS vs real-lid paste",
+  "effect": -4.550073047478993,
+  "ci": [
+   -7.902774976687404,
+   -1.1973711182705835
+  ],
+  "consistency": "6/6 subjects, 3/3 seeds",
+  "test": "Wilcoxon, one-sided, subjects",
+  "p": 0.015625,
+  "p_holm": null,
+  "criterion_met": true,
+  "note": "diameter error, pp"
+ },
+ {
+  "id": "P1",
+  "timing": "R",
+  "data": "IRE test",
+  "comparison": "TTS vs subject size prior",
+  "effect": -5.5746865815144035,
+  "ci": [
+   -9.25446731110286,
+   -1.8949058519259454
+  ],
+  "consistency": "6/6 subjects",
+  "test": "Wilcoxon, one-sided, subjects",
+  "p": 0.015625,
+  "p_holm": 0.046875,
+  "criterion_met": true,
+  "note": "diameter error, pp"
+ },
+ {
+  "id": "P1",
+  "timing": "R",
+  "data": "IRE test",
+  "comparison": "TTS vs training-set size prior",
+  "effect": -9.232747028847205,
+  "ci": [
+   -19.296007739529898,
+   0.8305136818354875
+  ],
+  "consistency": "6/6 subjects",
+  "test": "Wilcoxon, one-sided, subjects",
+  "p": 0.015625,
+  "p_holm": 0.046875,
+  "criterion_met": true,
+  "note": "diameter error, pp"
+ },
+ {
+  "id": "P1",
+  "timing": "R",
+  "data": "IRE test",
+  "comparison": "TTS vs visible-arc circle fit",
+  "effect": -7.52497059500489,
+  "ci": [
+   -11.87691166956506,
+   -3.1730295204447216
+  ],
+  "consistency": "6/6 subjects",
+  "test": "Wilcoxon, one-sided, subjects",
+  "p": 0.015625,
+  "p_holm": 0.046875,
+  "criterion_met": true,
+  "note": "diameter error, pp"
+ },
+ {
+  "id": "S1",
+  "timing": "R",
+  "data": "IRE test, scaled",
+  "comparison": "overestimate grows on occluded but not clean frames",
+  "effect": null,
+  "ci": null,
+  "consistency": "s = 0.65: +3.6 vs +2.6%; s = 0.5: +19.4 vs +33.4%",
+  "test": "criterion only",
+  "p": null,
+  "p_holm": null,
+  "criterion_met": false,
+  "note": "signed bias, %"
+ }
+]

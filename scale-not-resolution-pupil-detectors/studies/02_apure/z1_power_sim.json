@@ -1,0 +1,60 @@
+{
+ "spec": {
+  "date": "2026-11-11",
+  "reps": 400,
+  "seed": 20261112,
+  "note": "development curve + frozen C3 prediction only; no APURE content read",
+  "code_sha256": {
+   "z1_power_sim.py": "d294ca6197bf89deb4f504c6a8994fef7fcdb71d82cfab324a2abe60d65c2bd0",
+   "acommon.py": "2bc3018335d992020adf55d321d99f76159f58a2206783d1438943693498288d"
+  }
+ },
+ "annotated": {
+  "curve x1.0, within-ID span 1.1": {
+   "power": 0.068,
+   "mean_accuracy": 0.883
+  },
+  "curve x1.0, within-ID span 1.25": {
+   "power": 0.117,
+   "mean_accuracy": 0.883
+  },
+  "curve x1.0, within-ID span 1.4": {
+   "power": 0.212,
+   "mean_accuracy": 0.879
+  },
+  "curve x0.3, within-ID span 1.1": {
+   "power": 0.065,
+   "mean_accuracy": 0.882
+  },
+  "curve x0.3, within-ID span 1.25": {
+   "power": 0.08,
+   "mean_accuracy": 0.884
+  },
+  "curve x0.3, within-ID span 1.4": {
+   "power": 0.085,
+   "mean_accuracy": 0.883
+  }
+ },
+ "dense": {
+  "curve x1.0, within-ID span 1.1": {
+   "power": 1.0,
+   "frames_per_ID": 4000,
+   "reps": 60
+  },
+  "curve x1.0, within-ID span 1.25": {
+   "power": 1.0,
+   "frames_per_ID": 4000,
+   "reps": 60
+  },
+  "curve x0.3, within-ID span 1.1": {
+   "power": 0.267,
+   "frames_per_ID": 4000,
+   "reps": 60
+  },
+  "curve x0.3, within-ID span 1.25": {
+   "power": 0.9,
+   "frames_per_ID": 4000,
+   "reps": 60
+  }
+ }
+}

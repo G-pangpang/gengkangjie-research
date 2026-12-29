@@ -1,0 +1,330 @@
+[
+ {
+  "section": "A. External tests",
+  "step": "Annotation set frozen",
+  "prefix": "4ea4852e",
+  "sha256": "4ea4852ee95cd9d743c4afdc6cebc0a972ea44660cbfb701e26317943fb03d51",
+  "file": "pkg/project/research/v2_external_20261105/pupilext/annotation_set.json",
+  "source": "recomputed"
+ },
+ {
+  "section": "A. External tests",
+  "step": "Annotation set frozen",
+  "prefix": "62881faa",
+  "sha256": "62881faac94be3534aa73880d739812753d13593275c99af2f767dc1bc76cb4a",
+  "file": "pkg/direction_a/research/apure_protocol/annotation_freeze.json",
+  "source": "packaging record",
+  "archived_file_sha256": "cace4aa53f4a19bcf23239df5bbb561340673037faffb226efa37ec0b69edb3d",
+  "change": "editorial normalization or updated digest reference; numeric evidence unchanged"
+ },
+ {
+  "section": "A. External tests",
+  "step": "Annotation set frozen",
+  "prefix": "a620c604",
+  "sha256": "a620c604de35535e1c211191c685609e5f0c4849d6ec2b4fe4530378853767b1",
+  "file": "pkg/direction_a/research/apure_protocol/annotation_set_core.json",
+  "source": "recomputed"
+ },
+ {
+  "section": "A. External tests",
+  "step": "Annotation set frozen",
+  "prefix": "696744c5",
+  "sha256": "696744c5bc83bcf7b3b94ec8c0c7cc370819e3044f1ca4b86164138395b5b6ad",
+  "file": "pkg/project/research/v2_external3_spectrosense_20261111/annotation/annotation_set.json",
+  "source": "recomputed"
+ },
+ {
+  "section": "A. External tests",
+  "step": "Annotation set frozen",
+  "prefix": "91541bb7",
+  "sha256": "91541bb7010916d13261a55bce3adec1f2b6af2ebe3de44450e06c323f6c4463",
+  "file": "pkg/project/research/v2_external4_aria_20261112/annotation/annotation_set.json",
+  "source": "recomputed"
+ },
+ {
+  "section": "A. External tests",
+  "step": "Protocol frozen",
+  "prefix": "2b85969a",
+  "sha256": "2b85969ad673d44daea9950e92f91e9f599ab365ad6fee794116f0baee9ad763",
+  "file": "pkg/project/research/v2_external_20261105/pupilext/protocol.json",
+  "source": "packaging record",
+  "archived_file_sha256": "fa4c27dfcd480fba73ffd4266272e3c7b2646a0b6cbb47177ce78bc70dbef577",
+  "change": "editorial normalization or updated digest reference; numeric evidence unchanged"
+ },
+ {
+  "section": "A. External tests",
+  "step": "Protocol frozen",
+  "prefix": "cca05cfd",
+  "sha256": "cca05cfdcfdc88c5920fc9a23cbb38f517b1add427e126e42981c4b8dd0e30ca",
+  "file": "pkg/direction_a/research/apure_protocol/protocol.json",
+  "source": "packaging record",
+  "archived_file_sha256": "fdd34dec2e305196ad6a4f993c05dccce25d1c4b3bf297a6f681b7047a15ab94",
+  "change": "editorial normalization or updated digest reference; numeric evidence unchanged"
+ },
+ {
+  "section": "A. External tests",
+  "step": "Protocol frozen",
+  "prefix": "148507e2",
+  "sha256": "148507e2c7f9feba9f042e899efd7f3cfb9b4c91f5c1c4c2a65ea18f7c3f509b",
+  "file": "pkg/project/research/v2_external3_spectrosense_20261111/协议_冻结.md",
+  "source": "packaging record",
+  "archived_file_sha256": "3bf8bb96a0c5e5c930d83a30d5437d2cc698d6860dcb243120c54f0876e0b0a6",
+  "change": "editorial normalization or updated digest reference; numeric evidence unchanged"
+ },
+ {
+  "section": "A. External tests",
+  "step": "Protocol frozen",
+  "prefix": "70112dca",
+  "sha256": "70112dca2264ddb6dc029cf7e583dd83f6c7602666c1ce00dfdef0d1434a917b",
+  "file": "pkg/project/research/v2_external4_aria_20261112/协议_冻结.md",
+  "source": "recomputed"
+ },
+ {
+  "section": "A2. Second Aria test (second wave)",
+  "step": "Protocol frozen",
+  "prefix": "f1955ae5",
+  "sha256": "f1955ae522db52a9629a0702b90da34d7cadac38e74c4bf527978937ff2cf1fc",
+  "file": "pkg/project/research/v2_external6_aria2_20261129/协议_冻结.md",
+  "source": "recomputed"
+ },
+ {
+  "section": "A2. Second Aria test (second wave)",
+  "step": "Annotation set frozen",
+  "prefix": "d3f6fb6b",
+  "sha256": "d3f6fb6b59a48a9374105f864194cfc523ac5ca740a4dffcc7368c75c8805944",
+  "file": "repro_20261203/aria2_repeat_B/annotation/annotation_set.json",
+  "source": "recomputed"
+ },
+ {
+  "section": "A2. Second Aria test (second wave)",
+  "step": "Single scoring run",
+  "prefix": "7aab9d8b",
+  "sha256": "7aab9d8b0cf36737606af97942c916711ee07b0be8ffc23de30e5c4989bf767e",
+  "file": "pkg/project/research/v2_external6_aria2_20261129/results_B.json",
+  "source": "recomputed"
+ },
+ {
+  "section": "A3. Lower-end test (public in-car camera, MR-NIRP Car)",
+  "step": "Protocol frozen",
+  "prefix": "cd6fbf0f",
+  "sha256": "cd6fbf0fcabcfa196870922a7d1221c086c6e13599ac4e8a699f1d6f1e707df5",
+  "file": "external_mrnirp_20261208/协议_冻结.md",
+  "source": "recomputed"
+ },
+ {
+  "section": "A3. Lower-end test (public in-car camera, MR-NIRP Car)",
+  "step": "Data manifest (sizes and hashes only)",
+  "prefix": "3d44f643",
+  "sha256": "3d44f643160921f275dc481d6eb42442d5c53b69a8b07d836a1126fdf20fa5ee",
+  "file": "external_mrnirp_20261208/data_manifest.json",
+  "source": "recomputed"
+ },
+ {
+  "section": "A3. Lower-end test (public in-car camera, MR-NIRP Car)",
+  "step": "Annotation set frozen",
+  "prefix": "d0a5b99d",
+  "sha256": "d0a5b99d9013164c6ac9dc6206f607b1a09f04e65d5415858fcbedd52e0f8e2a",
+  "file": "external_mrnirp_20261208/test/annotation/annotation_set.json",
+  "source": "recomputed"
+ },
+ {
+  "section": "A3. Lower-end test (public in-car camera, MR-NIRP Car)",
+  "step": "Prediction files written",
+  "prefix": "526ac45f",
+  "sha256": "526ac45fea72ee2e899ed081dcbcd46f65e3843f3a7f7f5f5b336283e1a48091",
+  "file": "external_mrnirp_20261208/test/pred/predictions.npz",
+  "source": "recomputed"
+ },
+ {
+  "section": "A3. Lower-end test (public in-car camera, MR-NIRP Car)",
+  "step": "Single scoring run",
+  "prefix": "e466479a",
+  "sha256": "e466479a1768bf23df38a04aace022fe5bc912b476f821d2f1673fc5e0062bc5",
+  "file": "external_mrnirp_20261208/test/results/results.json",
+  "source": "recomputed"
+ },
+ {
+  "section": "A4. Second face camera (public, IMVIA-NIR)",
+  "step": "Data manifest (sizes and hashes only; no eye region viewed)",
+  "prefix": "47985602",
+  "sha256": "47985602eea689066df6448aebceea5fe5cb8f8a87bc4970adf9557af07f06dc",
+  "file": "external_imvia_20261209/imvia_manifest.json",
+  "source": "recomputed"
+ },
+ {
+  "section": "A4. Second face camera (public, IMVIA-NIR)",
+  "step": "Protocol frozen",
+  "prefix": "5f0f0343",
+  "sha256": "5f0f03436a8478d3345cad84092c578753c3bebfbbf728253aa41b1328bb5cff",
+  "file": "external_imvia_20261209/协议_冻结.md",
+  "source": "recomputed"
+ },
+ {
+  "section": "A4. Second face camera (public, IMVIA-NIR)",
+  "step": "Annotation set frozen",
+  "prefix": "7c565705",
+  "sha256": "7c56570558e780de13657e5a9f04abfbaa2e9006e26d70f663dc8b686384af43",
+  "file": "external_imvia_20261209/test/annotation/annotation_set.json",
+  "source": "recomputed"
+ },
+ {
+  "section": "A4. Second face camera (public, IMVIA-NIR)",
+  "step": "Annotation set frozen",
+  "prefix": "d4a974b8",
+  "sha256": "d4a974b84c09b29dd55163189a702887060795d724cfbb88651e3dbf78189a27",
+  "file": "external_imvia_20261209/test/frames.npz",
+  "source": "recomputed"
+ },
+ {
+  "section": "A4. Second face camera (public, IMVIA-NIR)",
+  "step": "Prediction file written",
+  "prefix": "8f1a334d",
+  "sha256": "8f1a334d42ca95da145ffd5d19824bca923673adb69d4c20d08c37adff49d45d",
+  "file": "external_imvia_20261209/test/pred/predictions.npz",
+  "source": "recomputed"
+ },
+ {
+  "section": "A4. Second face camera (public, IMVIA-NIR)",
+  "step": "Single scoring run",
+  "prefix": "91737149",
+  "sha256": "9173714991b161eea91ee0050c32a5c164a47f02a7cb922ac1c73aa1bf5481f4",
+  "file": "external_imvia_20261209/test/results/results.json",
+  "source": "recomputed"
+ },
+ {
+  "section": "A4. Second face camera (public, IMVIA-NIR)",
+  "step": "noindentfootnotesize fThe annotation files are named textttE_pass1 and texttt",
+  "prefix": "435cebbc",
+  "sha256": "435cebbc8bf845c7eac0572d6a6935ab17d9d8416fda63452f4c7fc7986e222b",
+  "file": "external_imvia_20261209/test/annotation/annotations/E_pass1.jsonl",
+  "source": "recomputed"
+ },
+ {
+  "section": "A4. Second face camera (public, IMVIA-NIR)",
+  "step": "noindentfootnotesize fThe annotation files are named textttE_pass1 and texttt",
+  "prefix": "2c0e2f3c",
+  "sha256": "2c0e2f3ce71b2437b73f04c28598921ab487cd2de66e245fdbd96212c44b1847",
+  "file": "external_imvia_20261209/test/annotation/annotations/E_pass2.jsonl",
+  "source": "recomputed"
+ },
+ {
+  "section": "A5. Near-eye camera (public, EV-Eye)",
+  "step": "Protocol frozen",
+  "prefix": "2e6490dd",
+  "sha256": "2e6490dddea4ea92ce98401c15681718a30136a69bbd6d8258ea8b290e74781e",
+  "file": "external_evye_20261211/协议_冻结.md",
+  "source": "recomputed"
+ },
+ {
+  "section": "A5. Near-eye camera (public, EV-Eye)",
+  "step": "Prediction files written",
+  "prefix": "ab3d0735",
+  "sha256": "ab3d0735d3ec6f0c28bee758d527690db1f19d3d5b1a4f2f97b2884b94676463",
+  "file": "external_evye_20261211/test_run/predictions.npz",
+  "source": "recomputed"
+ },
+ {
+  "section": "A5. Near-eye camera (public, EV-Eye)",
+  "step": "Label-check set drawn",
+  "prefix": "641ddfea",
+  "sha256": "641ddfea6ac350f1a4ddc202f3f2770be7a2874dc2e1ae63d7e57077a110505d",
+  "file": "external_evye_20261211/check/annotation/annotation_set.json",
+  "source": "recomputed"
+ },
+ {
+  "section": "A5. Near-eye camera (public, EV-Eye)",
+  "step": "Label check (50 frames)",
+  "prefix": "eec821eb",
+  "sha256": "eec821eb9ac12d3b7631cdde2c045ffd354f4e642095d7c67c8ebc193cdaab02",
+  "file": "external_evye_20261211/check/annotation/annotations/D_pass1.jsonl",
+  "source": "recomputed"
+ },
+ {
+  "section": "A5. Near-eye camera (public, EV-Eye)",
+  "step": "Single scoring run",
+  "prefix": "388fc5ee",
+  "sha256": "388fc5ee44a265c467cc7c4c76c69320d2f76c05434f990a8299badf12b63578",
+  "file": "external_evye_20261211/test_run/results.json",
+  "source": "recomputed"
+ },
+ {
+  "section": "A5. Near-eye camera (public, EV-Eye)",
+  "step": "noindentfootnotesize gScored on the project's compute server (Python 3.11, NumPy 2.",
+  "prefix": "080bf02c",
+  "sha256": "080bf02cabc1d6d86a3aff9fb9c21a3a16d87e64d65524845144de2adb720385",
+  "file": "external_evye_20261211/evye_eval.py",
+  "source": "recomputed"
+ },
+ {
+  "section": "A5. Near-eye camera (public, EV-Eye)",
+  "step": "noindentfootnotesize gScored on the project's compute server (Python 3.11, NumPy 2.",
+  "prefix": "781320fe",
+  "sha256": "781320feee55fa62627588284d4deea0310e5814ece96c0e85d40efbe0d06764",
+  "file": "elevation_20261207/A1_real_curve/real_curve.json",
+  "source": "recomputed"
+ },
+ {
+  "section": "A6. Real-context windows on the public cameras (analysis W)",
+  "step": "Protocol frozen",
+  "prefix": "ea890aaa",
+  "sha256": "ea890aaa8546b3d7a34b480d3dd931cc80d039efcf053994383f6ccb61229179",
+  "file": "footprint_public_20261211/协议_W.md",
+  "source": "recomputed"
+ },
+ {
+  "section": "A6. Real-context windows on the public cameras (analysis W)",
+  "step": "Single scoring run",
+  "prefix": "985d95da",
+  "sha256": "985d95da8ce3af8f53d5d61c70da02fdf1548592a9d0793d44d462b8d15ecf3e",
+  "file": "footprint_public_20261211/results_W.json",
+  "source": "recomputed"
+ },
+ {
+  "section": "B. Method development records",
+  "step": "MH-Canon v1.0 freeze record",
+  "prefix": "4efc9dbf",
+  "sha256": "4efc9dbffb80a0e5bf499140e05c93b43176257f41f5cd8e8a00200bda8232a5",
+  "file": "pkg/project/research/v2_phase1_20261104/mh_canon_freeze.json",
+  "source": "recomputed"
+ },
+ {
+  "section": "B. Method development records",
+  "step": "Controlled scale sweep protocol, 3DeepVOG",
+  "prefix": "898f4c8a",
+  "sha256": "898f4c8a8c09f80022ba66d9923e6cd54b54bcee5fdfc73b0900194b579ad312",
+  "file": "pkg/project/research/v2_phase1_20261104/scale_sweep/scale_sweep_protocol.json",
+  "source": "recomputed"
+ },
+ {
+  "section": "B. Method development records",
+  "step": "Controlled scale sweep protocol, RITnet",
+  "prefix": "839e86f3",
+  "sha256": "839e86f34bd4038b7993c5656be7ae31fcffe027ed1a44f3ca9713cc55c0c7ee",
+  "file": "pkg/project/research/v2_phase1_20261104/scale_sweep/ritnet/protocol.json",
+  "source": "recomputed"
+ },
+ {
+  "section": "B. Method development records",
+  "step": "Rule-based baseline protocol (PuRe, ElSe, ExCuSe)",
+  "prefix": "b8512596",
+  "sha256": "b851259671220bd52ac233dd077469e25a6f56e96efb81366b23380142cb78a3",
+  "file": "pkg/project/research/v2_phase1_20261104/pure_baseline/pure_protocol.json",
+  "source": "recomputed"
+ },
+ {
+  "section": "B. Method development records",
+  "step": "MH-Canon v1.1 development protocol (written before any v1.1 result)",
+  "prefix": "fba45061",
+  "sha256": "fba4506114115c97b41437ff3d9f15b4903b0b1dea4ec4ce3a114f8141ffd4a8",
+  "file": "pkg/project/research/v11_dev_20261111/v11_开发协议.md",
+  "source": "recomputed"
+ },
+ {
+  "section": "B. Method development records",
+  "step": "MH-Canon v1.1 freeze record",
+  "prefix": "c7b13502",
+  "sha256": "c7b13502417c9646cc0bcac6434518b13035d5a7de11c333399b57d1c6a56d60",
+  "file": "pkg/project/research/v11_dev_20261111/mh_canon_v11_freeze.json",
+  "source": "recomputed"
+ }
+]

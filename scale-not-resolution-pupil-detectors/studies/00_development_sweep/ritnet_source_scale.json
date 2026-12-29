@@ -1,0 +1,7 @@
+{
+ "rule": "median predicted pupil major axis (native px) of author RITnet on every 8th OpenEDS-2019 validation image at native resolution 400x640; label-free; RITnet source domain",
+ "n": 301,
+ "median": 56.17012023925781,
+ "q25": 50.49272918701172,
+ "q75": 61.23810958862305
+}

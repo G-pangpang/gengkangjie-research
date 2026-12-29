@@ -1,0 +1,6 @@
+﻿{
+    "killed":  "first EllSeg smoke (FP32) stopped: GPU memory 11.7GB spill, no result used",
+    "smoke":  "synth_s0_smoke, ellseg_tts_s0_smoke 500 steps: pipeline OK",
+    "wave2b":  "synth, tts_synth x3 @30k steps (UNet, same cfg as wave1); ellseg_clean, ellseg_tts x3 @6k steps (EllSeg DenseNet2D from author all weights, fine-tune; full-res FP32 OOM/slow -\u003e bf16; equal budget between the two EllSeg arms)",
+    "at":  "2026-11-05T10:28:01"
+}

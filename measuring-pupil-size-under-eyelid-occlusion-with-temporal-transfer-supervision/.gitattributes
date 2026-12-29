@@ -1,0 +1,2 @@
+# Keep every file byte-identical to the copy hashed in reproducibility/MANIFEST.json (no line-ending conversion)
+* -text

@@ -1,0 +1,668 @@
+{
+ "note": "POST HOC (v5, self-recorded cameras removed). POST HOC; frozen predictions and pass-1 annotations; unchanged pipeline (H0, whole image); cluster bootstrap over subjects/sequences/time blocks. MR-NIRP and IMVIA units are frames with >= 1 visible eye (footprint = letterbox factor x mean visible major axis; M1 within 0.1 x major of either visible eye; cluster = participant). Aria and Aria-2 are two tests of the same device model.",
+ "detectors": {
+  "3DeepVOG": {
+   "n": 1794,
+   "per_device": {
+    "apure": {
+     "n": 360,
+     "footprint_median": 43.3,
+     "observed": 100.0,
+     "sweep_predicted": 94.4
+    },
+    "aria": {
+     "n": 264,
+     "footprint_median": 36.3,
+     "observed": 90.9,
+     "sweep_predicted": 95.0
+    },
+    "aria2": {
+     "n": 243,
+     "footprint_median": 32.9,
+     "observed": 90.9,
+     "sweep_predicted": 95.2
+    },
+    "imvia": {
+     "n": 122,
+     "footprint_median": 3.6,
+     "observed": 0.0,
+     "sweep_predicted": 1.9
+    },
+    "mrnirp": {
+     "n": 264,
+     "footprint_median": 5.3,
+     "observed": 0.0,
+     "sweep_predicted": 1.9
+    },
+    "pupilext": {
+     "n": 256,
+     "footprint_median": 9.8,
+     "observed": 0.8,
+     "sweep_predicted": 18.4
+    },
+    "spectrosense": {
+     "n": 285,
+     "footprint_median": 41.4,
+     "observed": 97.5,
+     "sweep_predicted": 94.4
+    }
+   },
+   "bins": [
+    {
+     "px": "0-6",
+     "n": 347,
+     "clusters": 23,
+     "devices": {
+      "imvia": 122,
+      "mrnirp": 225
+     },
+     "observed": 0.0,
+     "ci95": [
+      0.0,
+      0.0
+     ],
+     "sweep_predicted": 1.9
+    },
+    {
+     "px": "6-8",
+     "n": 39,
+     "clusters": 8,
+     "devices": {
+      "mrnirp": 39
+     },
+     "observed": 0.0,
+     "ci95": [
+      0.0,
+      0.0
+     ],
+     "sweep_predicted": 2.0
+    },
+    {
+     "px": "8-10",
+     "n": 176,
+     "clusters": 12,
+     "devices": {
+      "pupilext": 176
+     },
+     "observed": 0.0,
+     "ci95": [
+      0.0,
+      0.0
+     ],
+     "sweep_predicted": 9.6
+    },
+    {
+     "px": "10-13",
+     "n": 54,
+     "clusters": 9,
+     "devices": {
+      "pupilext": 54
+     },
+     "observed": 0.0,
+     "ci95": [
+      0.0,
+      0.0
+     ],
+     "sweep_predicted": 12.0
+    },
+    {
+     "px": "16-20",
+     "n": 33,
+     "clusters": 19,
+     "devices": {
+      "aria": 5,
+      "aria2": 8,
+      "pupilext": 9,
+      "spectrosense": 11
+     },
+     "observed": 57.6,
+     "ci95": [
+      34.1,
+      84.6
+     ],
+     "sweep_predicted": 85.6
+    },
+    {
+     "px": "20-26",
+     "n": 140,
+     "clusters": 59,
+     "devices": {
+      "apure": 4,
+      "aria": 49,
+      "aria2": 39,
+      "pupilext": 17,
+      "spectrosense": 31
+     },
+     "observed": 80.7,
+     "ci95": [
+      64.5,
+      93.1
+     ],
+     "sweep_predicted": 96.2
+    },
+    {
+     "px": "26-34",
+     "n": 254,
+     "clusters": 88,
+     "devices": {
+      "apure": 54,
+      "aria": 65,
+      "aria2": 78,
+      "spectrosense": 57
+     },
+     "observed": 94.9,
+     "ci95": [
+      91.3,
+      98.0
+     ],
+     "sweep_predicted": 97.6
+    },
+    {
+     "px": "34-44",
+     "n": 303,
+     "clusters": 94,
+     "devices": {
+      "apure": 131,
+      "aria": 69,
+      "aria2": 43,
+      "spectrosense": 60
+     },
+     "observed": 96.4,
+     "ci95": [
+      93.5,
+      98.6
+     ],
+     "sweep_predicted": 94.3
+    },
+    {
+     "px": "44-60",
+     "n": 264,
+     "clusters": 90,
+     "devices": {
+      "apure": 97,
+      "aria": 47,
+      "aria2": 54,
+      "spectrosense": 66
+     },
+     "observed": 97.0,
+     "ci95": [
+      94.5,
+      98.8
+     ],
+     "sweep_predicted": 93.4
+    },
+    {
+     "px": "60-200",
+     "n": 183,
+     "clusters": 59,
+     "devices": {
+      "apure": 74,
+      "aria": 29,
+      "aria2": 21,
+      "spectrosense": 59
+     },
+     "observed": 97.8,
+     "ci95": [
+      94.9,
+      99.5
+     ],
+     "sweep_predicted": 93.4
+    }
+   ]
+  },
+  "RITnet": {
+   "n": 1434,
+   "per_device": {
+    "aria": {
+     "n": 264,
+     "footprint_median": 36.3,
+     "observed": 92.4,
+     "sweep_predicted": 96.4
+    },
+    "aria2": {
+     "n": 243,
+     "footprint_median": 32.9,
+     "observed": 92.6,
+     "sweep_predicted": 96.5
+    },
+    "imvia": {
+     "n": 122,
+     "footprint_median": 3.6,
+     "observed": 0.0,
+     "sweep_predicted": 4.5
+    },
+    "mrnirp": {
+     "n": 264,
+     "footprint_median": 5.3,
+     "observed": 0.0,
+     "sweep_predicted": 4.6
+    },
+    "pupilext": {
+     "n": 256,
+     "footprint_median": 9.8,
+     "observed": 5.9,
+     "sweep_predicted": 21.6
+    },
+    "spectrosense": {
+     "n": 285,
+     "footprint_median": 41.4,
+     "observed": 82.5,
+     "sweep_predicted": 95.6
+    }
+   },
+   "bins": [
+    {
+     "px": "0-6",
+     "n": 347,
+     "clusters": 23,
+     "devices": {
+      "imvia": 122,
+      "mrnirp": 225
+     },
+     "observed": 0.0,
+     "ci95": [
+      0.0,
+      0.0
+     ],
+     "sweep_predicted": 4.5
+    },
+    {
+     "px": "6-8",
+     "n": 39,
+     "clusters": 8,
+     "devices": {
+      "mrnirp": 39
+     },
+     "observed": 0.0,
+     "ci95": [
+      0.0,
+      0.0
+     ],
+     "sweep_predicted": 4.6
+    },
+    {
+     "px": "8-10",
+     "n": 176,
+     "clusters": 12,
+     "devices": {
+      "pupilext": 176
+     },
+     "observed": 0.0,
+     "ci95": [
+      0.0,
+      0.0
+     ],
+     "sweep_predicted": 12.8
+    },
+    {
+     "px": "10-13",
+     "n": 54,
+     "clusters": 9,
+     "devices": {
+      "pupilext": 54
+     },
+     "observed": 0.0,
+     "ci95": [
+      0.0,
+      0.0
+     ],
+     "sweep_predicted": 15.1
+    },
+    {
+     "px": "16-20",
+     "n": 33,
+     "clusters": 19,
+     "devices": {
+      "aria": 5,
+      "aria2": 8,
+      "pupilext": 9,
+      "spectrosense": 11
+     },
+     "observed": 69.7,
+     "ci95": [
+      53.1,
+      88.9
+     ],
+     "sweep_predicted": 85.6
+    },
+    {
+     "px": "20-26",
+     "n": 136,
+     "clusters": 58,
+     "devices": {
+      "aria": 49,
+      "aria2": 39,
+      "pupilext": 17,
+      "spectrosense": 31
+     },
+     "observed": 89.0,
+     "ci95": [
+      82.8,
+      94.8
+     ],
+     "sweep_predicted": 99.4
+    },
+    {
+     "px": "26-34",
+     "n": 200,
+     "clusters": 80,
+     "devices": {
+      "aria": 65,
+      "aria2": 78,
+      "spectrosense": 57
+     },
+     "observed": 93.0,
+     "ci95": [
+      89.0,
+      96.2
+     ],
+     "sweep_predicted": 98.9
+    },
+    {
+     "px": "34-44",
+     "n": 172,
+     "clusters": 80,
+     "devices": {
+      "aria": 69,
+      "aria2": 43,
+      "spectrosense": 60
+     },
+     "observed": 93.6,
+     "ci95": [
+      89.8,
+      96.9
+     ],
+     "sweep_predicted": 95.2
+    },
+    {
+     "px": "44-60",
+     "n": 167,
+     "clusters": 75,
+     "devices": {
+      "aria": 47,
+      "aria2": 54,
+      "spectrosense": 66
+     },
+     "observed": 88.6,
+     "ci95": [
+      83.1,
+      93.5
+     ],
+     "sweep_predicted": 94.3
+    },
+    {
+     "px": "60-200",
+     "n": 109,
+     "clusters": 49,
+     "devices": {
+      "aria": 29,
+      "aria2": 21,
+      "spectrosense": 59
+     },
+     "observed": 72.5,
+     "ci95": [
+      57.0,
+      84.2
+     ],
+     "sweep_predicted": 94.3
+    }
+   ]
+  },
+  "PuRe": {
+   "n": 1434,
+   "per_device": {
+    "aria": {
+     "n": 264,
+     "footprint_median": 36.3,
+     "observed": 75.8,
+     "sweep_predicted": 93.4
+    },
+    "aria2": {
+     "n": 243,
+     "footprint_median": 32.9,
+     "observed": 75.7,
+     "sweep_predicted": 93.2
+    },
+    "imvia": {
+     "n": 122,
+     "footprint_median": 3.6,
+     "observed": 0.0,
+     "sweep_predicted": 1.7
+    },
+    "mrnirp": {
+     "n": 264,
+     "footprint_median": 5.3,
+     "observed": 0.4,
+     "sweep_predicted": 1.7
+    },
+    "pupilext": {
+     "n": 256,
+     "footprint_median": 9.8,
+     "observed": 32.4,
+     "sweep_predicted": 21.8
+    },
+    "spectrosense": {
+     "n": 285,
+     "footprint_median": 41.4,
+     "observed": 90.2,
+     "sweep_predicted": 93.5
+    }
+   },
+   "bins": [
+    {
+     "px": "0-6",
+     "n": 347,
+     "clusters": 23,
+     "devices": {
+      "imvia": 122,
+      "mrnirp": 225
+     },
+     "observed": 0.3,
+     "ci95": [
+      0.0,
+      1.0
+     ],
+     "sweep_predicted": 1.7
+    },
+    {
+     "px": "6-8",
+     "n": 39,
+     "clusters": 8,
+     "devices": {
+      "mrnirp": 39
+     },
+     "observed": 0.0,
+     "ci95": [
+      0.0,
+      0.0
+     ],
+     "sweep_predicted": 1.8
+    },
+    {
+     "px": "8-10",
+     "n": 176,
+     "clusters": 12,
+     "devices": {
+      "pupilext": 176
+     },
+     "observed": 22.2,
+     "ci95": [
+      14.1,
+      30.6
+     ],
+     "sweep_predicted": 13.6
+    },
+    {
+     "px": "10-13",
+     "n": 54,
+     "clusters": 9,
+     "devices": {
+      "pupilext": 54
+     },
+     "observed": 35.2,
+     "ci95": [
+      20.7,
+      56.5
+     ],
+     "sweep_predicted": 16.9
+    },
+    {
+     "px": "16-20",
+     "n": 33,
+     "clusters": 19,
+     "devices": {
+      "aria": 5,
+      "aria2": 8,
+      "pupilext": 9,
+      "spectrosense": 11
+     },
+     "observed": 48.5,
+     "ci95": [
+      19.5,
+      73.5
+     ],
+     "sweep_predicted": 83.7
+    },
+    {
+     "px": "20-26",
+     "n": 136,
+     "clusters": 58,
+     "devices": {
+      "aria": 49,
+      "aria2": 39,
+      "pupilext": 17,
+      "spectrosense": 31
+     },
+     "observed": 77.9,
+     "ci95": [
+      69.0,
+      85.3
+     ],
+     "sweep_predicted": 90.3
+    },
+    {
+     "px": "26-34",
+     "n": 200,
+     "clusters": 80,
+     "devices": {
+      "aria": 65,
+      "aria2": 78,
+      "spectrosense": 57
+     },
+     "observed": 83.5,
+     "ci95": [
+      77.8,
+      89.1
+     ],
+     "sweep_predicted": 93.2
+    },
+    {
+     "px": "34-44",
+     "n": 172,
+     "clusters": 80,
+     "devices": {
+      "aria": 69,
+      "aria2": 43,
+      "spectrosense": 60
+     },
+     "observed": 82.6,
+     "ci95": [
+      75.1,
+      89.3
+     ],
+     "sweep_predicted": 94.6
+    },
+    {
+     "px": "44-60",
+     "n": 167,
+     "clusters": 75,
+     "devices": {
+      "aria": 47,
+      "aria2": 54,
+      "spectrosense": 66
+     },
+     "observed": 82.6,
+     "ci95": [
+      75.0,
+      88.9
+     ],
+     "sweep_predicted": 94.9
+    },
+    {
+     "px": "60-200",
+     "n": 109,
+     "clusters": 49,
+     "devices": {
+      "aria": 29,
+      "aria2": 21,
+      "spectrosense": 59
+     },
+     "observed": 89.0,
+     "ci95": [
+      83.8,
+      94.2
+     ],
+     "sweep_predicted": 94.9
+    }
+   ]
+  }
+ },
+ "totals": {
+  "3DeepVOG": {
+   "n": 1794,
+   "test_sets": [
+    "apure",
+    "aria",
+    "aria2",
+    "imvia",
+    "mrnirp",
+    "pupilext",
+    "spectrosense"
+   ],
+   "n_test_sets": 7,
+   "n_devices": 6,
+   "n_frames_public_lowend": 386,
+   "n_single_pupil_images": 1408
+  },
+  "RITnet": {
+   "n": 1434,
+   "test_sets": [
+    "aria",
+    "aria2",
+    "imvia",
+    "mrnirp",
+    "pupilext",
+    "spectrosense"
+   ],
+   "n_test_sets": 6,
+   "n_devices": 5,
+   "n_frames_public_lowend": 386,
+   "n_single_pupil_images": 1048
+  },
+  "PuRe": {
+   "n": 1434,
+   "test_sets": [
+    "aria",
+    "aria2",
+    "imvia",
+    "mrnirp",
+    "pupilext",
+    "spectrosense"
+   ],
+   "n_test_sets": 6,
+   "n_devices": 5,
+   "n_frames_public_lowend": 386,
+   "n_single_pupil_images": 1048
+  }
+ },
+ "inputs_pooled": [
+  "elevation_20261207/A1_real_curve/pooled_apure.npz",
+  "elevation_20261207/A1_real_curve/pooled_aria.npz",
+  "elevation_20261207/A1_real_curve/pooled_aria2.npz",
+  "elevation_20261207/A1_real_curve/pooled_pupilext.npz",
+  "elevation_20261207/A1_real_curve/pooled_spectrosense.npz",
+  "posthoc_v5_20261211/out/pooled_mrnirp.npz",
+  "posthoc_v5_20261211/out/pooled_imvia.npz"
+ ],
+ "extra": []
+}

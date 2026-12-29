@@ -1,0 +1,33 @@
+{
+ "arm": "synth_deep",
+ "seed": 0,
+ "cfg": {
+  "steps": 30000,
+  "batch": 16,
+  "lr": 0.0002,
+  "wd": 0.0001,
+  "warmup": 1000,
+  "eval_every": 3000,
+  "tau": 2.0,
+  "workers": 6
+ },
+ "spec": {
+  "base": "cond_clean",
+  "synth": 1,
+  "model": "unet"
+ },
+ "f_range": [
+  0.3,
+  0.95
+ ],
+ "best_score": 63.001990265064144,
+ "best_step": 15000,
+ "seconds": 6571.383393764496,
+ "synthetic_fraction": 0.150875,
+ "code_sha256": "cc0cf60c71ce6cf345d3040bb449b96b2aa10a2d42320223d41371cda545dfe3",
+ "base_code_sha256": [
+  "1d7c98fd918790e060959d93c817cfc71f639a1ad2a7460449f677917cddfec9",
+  "9cc12460ae8b08948c3a0df251353a163a75652ad174edcddb6d5c17d3eca458"
+ ],
+ "best_sha256": "31fc6031c4ab862f7c3b1a8d2c422795739db7939eaab6f6c570a71ae32fd1ff"
+}

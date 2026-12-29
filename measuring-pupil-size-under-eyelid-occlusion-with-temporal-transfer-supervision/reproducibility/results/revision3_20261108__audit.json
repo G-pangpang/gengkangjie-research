@@ -1,0 +1,35 @@
+{
+ "se_identical_axes": {
+  "heavy_frames": 800,
+  "heavy_with_open_frame_in_sequence": 787,
+  "identical_to_any_open_frame": 383,
+  "identical_to_nearest_open_frame_first": 295,
+  "identical_to_a_nearest_open_frame_ties_either": 296,
+  "note": "any = definition registered in swifteye_hypotheses.json and used for the sensitivity subset; nearest = provenance audit"
+ },
+ "se_flow": {
+  "sequences": 643,
+  "images": 3215,
+  "annotated": 2375,
+  "users": 48,
+  "heavy": 800,
+  "heavy80": 279,
+  "partial": 352,
+  "open": 1223,
+  "paper_described": 2400
+ },
+ "s8_frames": {
+  "in_task_types": 3796,
+  "outside_task_blocks": 2172,
+  "total": 5968,
+  "other_share_by_subject": {
+   "3": 20.023350846468183,
+   "6": 16.990920881971462,
+   "9": 20.771144278606965,
+   "12": 16.700201207243463,
+   "16": 16.58653846153846,
+   "19": 17.17791411042945
+  },
+  "other_share_mean": 18.041678297709662
+ }
+}

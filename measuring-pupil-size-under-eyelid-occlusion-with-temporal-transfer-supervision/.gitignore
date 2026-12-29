@@ -1,0 +1,8 @@
+# Large files of this project are listed in reproducibility/MANIFEST.json and distributed separately
+*.pt
+*.pth
+*.npy
+*.npz
+*.zip
+__pycache__/
+*.pyc

@@ -1,0 +1,20 @@
+{
+ "arm": "tts_only",
+ "seed": 2,
+ "cfg": {
+  "steps": 30000,
+  "batch": 16,
+  "lr": 0.0002,
+  "wd": 0.0001,
+  "warmup": 1000,
+  "eval_every": 3000,
+  "tau": 2.0,
+  "workers": 6
+ },
+ "best_score": 67.65604256133265,
+ "best_step": 27000,
+ "seconds": 1505.7970299720764,
+ "code_sha256": "1d7c98fd918790e060959d93c817cfc71f639a1ad2a7460449f677917cddfec9",
+ "best_sha256": "a9d6f7682f05bf9e65f48675b3015272c16afa039400de7570ee7ba9db152af2",
+ "last_sha256": "1c4355718e9d29d3836b5f7d87164418d6dbaa5950f4c8eb46c1ecd5810951b4"
+}

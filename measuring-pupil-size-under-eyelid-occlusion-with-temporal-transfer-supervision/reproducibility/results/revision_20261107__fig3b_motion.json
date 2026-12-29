@@ -1,0 +1,38 @@
+{
+ "clean_vs_neighbour": {
+  "n": 1191,
+  "iou_median": 0.9621915327145121,
+  "iou_lt_0_7": 2.770780856423174,
+  "iou_bottom_aligned_median": 0.917818940777459,
+  "iou_bottom_aligned_lt_0_7": 1.4273719563392109,
+  "bottom_shift_median_px": 2.8144062154431007,
+  "iou_oracle_shift_median": 0.973807803468208,
+  "iou_oracle_shift_lt_0_7": 1.0075566750629723,
+  "oracle_shift_median_px": 1.0,
+  "oracle_shift_at_bound_pct": 5.961376994122586
+ },
+ "touch": {
+  "n": 1200,
+  "iou_median": 0.8760235272841381,
+  "iou_lt_0_7": 14.583333333333334,
+  "iou_bottom_aligned_median": 0.8713489388414016,
+  "iou_bottom_aligned_lt_0_7": 5.5,
+  "bottom_shift_median_px": 6.379627456450583,
+  "iou_oracle_shift_median": 0.9272942589567259,
+  "iou_oracle_shift_lt_0_7": 7.583333333333334,
+  "oracle_shift_median_px": 4.0,
+  "oracle_shift_at_bound_pct": 32.5
+ },
+ "state5": {
+  "n": 556,
+  "iou_median": 0.6880900338270063,
+  "iou_lt_0_7": 51.798561151079134,
+  "iou_bottom_aligned_median": 0.7872859827036842,
+  "iou_bottom_aligned_lt_0_7": 20.14388489208633,
+  "bottom_shift_median_px": 10.203787364565905,
+  "iou_oracle_shift_median": 0.814037376883576,
+  "iou_oracle_shift_lt_0_7": 27.87769784172662,
+  "oracle_shift_median_px": 6.324555320336759,
+  "oracle_shift_at_bound_pct": 57.9136690647482
+ }
+}

@@ -1,0 +1,22 @@
+{
+ "date": "2026-11-04",
+ "status": "fixed before scoring; development data (PopEYE, MRL seen in Phase 0)",
+ "rules": [
+  "U-otsu",
+  "U-q5",
+  "U-gap"
+ ],
+ "score": "MH-Canon arbitrated confidence (0 if no pupil)",
+ "flags": [
+  "found",
+  "found_pupil"
+ ],
+ "models": [
+  "original",
+  "replay_s0",
+  "replay_s1",
+  "replay_s2"
+ ],
+ "success": "a rule counts as useful on a device if closed FA falls by >=30% relative to the default flag while open missing rises by <=2pp; the claim needs >=3 of 4 devices for both models groups; otherwise report as limitation",
+ "code_sha256": "78314de6b172e4b14e2b1af91fc300910d0955202039f4bc91d27473f46f62f7"
+}

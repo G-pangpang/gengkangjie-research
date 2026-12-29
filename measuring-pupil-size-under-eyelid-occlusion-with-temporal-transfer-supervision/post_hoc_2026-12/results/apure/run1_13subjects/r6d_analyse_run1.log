@@ -1,0 +1,283 @@
+cache done 1/40
+cache done 2/40
+cache done 3/40
+cache done 4/40
+cache done 5/40
+cache done 6/40
+cache done 7/40
+cache done 8/40
+cache done 9/40
+cache done 10/40
+cache done 11/40
+cache done 12/40
+cache done 13/40
+cache done 14/40
+cache done 15/40
+cache done 16/40
+cache done 17/40
+cache done 18/40
+cache done 19/40
+cache done 20/40
+cache done 21/40
+cache done 22/40
+cache done 23/40
+cache done 24/40
+cache done 25/40
+cache done 26/40
+cache done 27/40
+cache done 28/40
+cache done 29/40
+cache done 30/40
+cache done 31/40
+cache done 32/40
+cache done 33/40
+cache done 34/40
+cache done 35/40
+cache done 36/40
+cache done 37/40
+cache done 38/40
+cache done 39/40
+cache done 40/40
+excluded (video not decodable to the end): 10M_audio_left
+excluded (video not decodable to the end): 10M_audio_right
+excluded (video not decodable to the end): 10M_baseline_left
+excluded (video not decodable to the end): 10M_baseline_right
+excluded (video not decodable to the end): 1F_audio_left
+excluded (video not decodable to the end): 1M_baseline_left
+excluded (video not decodable to the end): 2M_baseline_left
+excluded (video not decodable to the end): 4F_baseline_left
+excluded (video not decodable to the end): 6F_audio_left
+excluded (video not decodable to the end): 6F_audio_right
+excluded (video not decodable to the end): 6F_baseline_left
+excluded (video not decodable to the end): 6F_baseline_right
+excluded (video not decodable to the end): 7F_audio_left
+excluded (video not decodable to the end): 7F_audio_right
+excluded (video not decodable to the end): 7F_baseline_left
+excluded (video not decodable to the end): 7F_baseline_right
+excluded (video not decodable to the end): 7M_audio_left
+excluded (video not decodable to the end): 7M_audio_right
+excluded (video not decodable to the end): 7M_baseline_left
+excluded (video not decodable to the end): 7M_baseline_right
+excluded (video not decodable to the end): 8F_audio_left
+excluded (video not decodable to the end): 8F_audio_right
+excluded (video not decodable to the end): 8F_baseline_left
+excluded (video not decodable to the end): 8F_baseline_right
+excluded (video not decodable to the end): 8M_audio_left
+excluded (video not decodable to the end): 8M_audio_right
+excluded (video not decodable to the end): 8M_baseline_left
+excluded (video not decodable to the end): 8M_baseline_right
+excluded (video not decodable to the end): 9F_audio_left
+excluded (video not decodable to the end): 9F_audio_right
+excluded (video not decodable to the end): 9F_baseline_left
+excluded (video not decodable to the end): 9F_baseline_right
+10F_audio_left P1 f=60.002 delta=-4 rho=0.991  P2 f=60.004 delta=-4 rho=0.986  done 1/48
+10F_audio_right P1 f=60.004 delta=-16 rho=0.995  P2 f=60.002 delta=-8 rho=0.990  done 2/48
+10F_baseline_left P1 f=59.994 delta=32 rho=0.981  P2 f=59.992 delta=32 rho=0.969  done 3/48
+10F_baseline_right P1 f=60.002 delta=4 rho=0.992  P2 f=60.006 delta=-8 rho=0.986  done 4/48
+1F_audio_right P1 f=60.002 delta=-8 rho=0.991  P2 f=60.004 delta=-16 rho=0.991  done 5/48
+1F_baseline_left P1 f=60.004 delta=0 rho=0.980  P2 f=59.994 delta=20 rho=0.981  done 6/48
+1F_baseline_right P1 f=59.994 delta=24 rho=0.973  P2 f=59.996 delta=16 rho=0.976  done 7/48
+1M_audio_left P1 f=59.992 delta=4 rho=0.997  P2 f=59.986 delta=28 rho=0.996  done 8/48
+1M_audio_right P1 f=59.994 delta=24 rho=0.996  P2 f=59.992 delta=20 rho=0.996  done 9/48
+1M_baseline_right P1 f=60.016 delta=-28 rho=0.996  P2 f=60.012 delta=-28 rho=0.995  done 10/48
+2F_audio_left P1 f=59.998 delta=-4 rho=0.996  P2 f=59.998 delta=-4 rho=0.996  done 11/48
+2F_audio_right P1 f=60.000 delta=-8 rho=0.997  P2 f=60.000 delta=-8 rho=0.997  done 12/48
+2F_baseline_left P1 f=60.002 delta=8 rho=0.995  P2 f=60.002 delta=8 rho=0.995  done 13/48
+2F_baseline_right P1 f=59.998 delta=16 rho=0.996  P2 f=60.000 delta=12 rho=0.996  done 14/48
+2M_audio_left P1 f=60.004 delta=22 rho=0.994  P2 f=60.002 delta=18 rho=0.995  done 15/48
+2M_audio_right P1 f=59.998 delta=34 rho=0.999  P2 f=59.998 delta=30 rho=0.999  done 16/48
+2M_baseline_right P1 f=59.998 delta=46 rho=0.994  P2 f=59.994 delta=46 rho=0.996  done 17/48
+3F_audio_left P1 f=60.002 delta=8 rho=0.998  P2 f=60.002 delta=8 rho=0.997  done 18/48
+3F_audio_right P1 f=60.000 delta=8 rho=0.995  P2 f=60.000 delta=12 rho=0.995  done 19/48
+3F_baseline_left P1 f=59.996 delta=20 rho=0.998  P2 f=60.002 delta=4 rho=0.997  done 20/48
+3F_baseline_right P1 f=59.998 delta=16 rho=0.994  P2 f=59.992 delta=32 rho=0.994  done 21/48
+3M_audio_left P1 f=60.002 delta=18 rho=0.992  P2 f=60.006 delta=14 rho=0.991  done 22/48
+3M_audio_right P1 f=59.998 delta=34 rho=0.984  P2 f=59.998 delta=46 rho=0.949  done 23/48
+3M_baseline_left P1 f=59.998 delta=-18 rho=0.986  P2 f=59.998 delta=-20 rho=0.985  done 24/48
+3M_baseline_right P1 f=59.998 delta=4 rho=0.986  P2 f=59.998 delta=16 rho=0.928  done 25/48
+4F_audio_left P1 f=60.020 delta=-36 rho=0.988  P2 f=60.010 delta=-12 rho=0.988  done 26/48
+4F_audio_right P1 f=59.998 delta=20 rho=0.994  P2 f=59.998 delta=20 rho=0.996  done 27/48
+4F_baseline_right P1 f=59.998 delta=0 rho=0.991  P2 f=59.998 delta=0 rho=0.992  done 28/48
+4M_audio_left P1 f=59.998 delta=38 rho=0.982  P2 f=59.998 delta=38 rho=0.982  done 29/48
+4M_audio_right P1 f=60.002 delta=8 rho=0.982  P2 f=60.000 delta=16 rho=0.976  done 30/48
+4M_baseline_left P1 f=60.000 delta=-20 rho=0.993  P2 f=59.996 delta=-20 rho=0.991  done 31/48
+4M_baseline_right P1 f=60.000 delta=-12 rho=0.996  P2 f=60.000 delta=-8 rho=0.996  done 32/48
+5F_audio_left P1 f=59.996 delta=36 rho=0.999  P2 f=59.998 delta=32 rho=0.999  done 33/48
+5F_audio_right P1 f=60.000 delta=12 rho=0.999  P2 f=60.002 delta=8 rho=0.999  done 34/48
+5F_baseline_left P1 f=60.000 delta=12 rho=1.000  P2 f=60.000 delta=12 rho=1.000  done 35/48
+5F_baseline_right P1 f=60.002 delta=8 rho=1.000  P2 f=60.002 delta=8 rho=1.000  done 36/48
+5M_audio_left P1 f=60.000 delta=8 rho=0.997  P2 f=60.000 delta=8 rho=0.997  done 37/48
+5M_audio_right P1 f=59.996 delta=32 rho=0.997  P2 f=59.998 delta=32 rho=0.995  done 38/48
+5M_baseline_left P1 f=59.998 delta=28 rho=0.993  P2 f=60.000 delta=24 rho=0.992  done 39/48
+5M_baseline_right P1 f=59.996 delta=16 rho=0.984  P2 f=59.998 delta=20 rho=0.985  done 40/48
+6M_audio_left P1 f=60.000 delta=12 rho=0.998  P2 f=60.002 delta=4 rho=0.997  done 41/48
+6M_audio_right P1 f=60.000 delta=8 rho=0.998  P2 f=60.000 delta=12 rho=0.998  done 42/48
+6M_baseline_left P1 f=60.000 delta=26 rho=0.999  P2 f=60.000 delta=26 rho=0.997  done 43/48
+6M_baseline_right P1 f=60.000 delta=26 rho=0.997  P2 f=60.000 delta=26 rho=0.997  done 44/48
+9M_audio_left P1 f=60.000 delta=-4 rho=0.998  P2 f=60.000 delta=-4 rho=0.997  done 45/48
+9M_audio_right P1 f=60.000 delta=12 rho=0.998  P2 f=60.002 delta=8 rho=0.992  done 46/48
+9M_baseline_left P1 f=60.000 delta=-20 rho=0.999  P2 f=60.000 delta=-20 rho=0.999  done 47/48
+9M_baseline_right P1 f=60.000 delta=-20 rho=0.998  P2 f=60.000 delta=-20 rho=0.994  done 48/48
+{"chosen": "P1", "status": "confirmatory", "D0": {"P1": 0.9958408535927394, "P2": 0.9954441160695315}}
+done 1/1
+excluded (video not decodable to the end): 10M_audio_left
+excluded (video not decodable to the end): 10M_audio_right
+excluded (video not decodable to the end): 10M_baseline_left
+excluded (video not decodable to the end): 10M_baseline_right
+excluded (video not decodable to the end): 1F_audio_left
+excluded (video not decodable to the end): 1M_baseline_left
+excluded (video not decodable to the end): 2M_baseline_left
+excluded (video not decodable to the end): 4F_baseline_left
+excluded (video not decodable to the end): 6F_audio_left
+excluded (video not decodable to the end): 6F_audio_right
+excluded (video not decodable to the end): 6F_baseline_left
+excluded (video not decodable to the end): 6F_baseline_right
+excluded (video not decodable to the end): 7F_audio_left
+excluded (video not decodable to the end): 7F_audio_right
+excluded (video not decodable to the end): 7F_baseline_left
+excluded (video not decodable to the end): 7F_baseline_right
+excluded (video not decodable to the end): 7M_audio_left
+excluded (video not decodable to the end): 7M_audio_right
+excluded (video not decodable to the end): 7M_baseline_left
+excluded (video not decodable to the end): 7M_baseline_right
+excluded (video not decodable to the end): 8F_audio_left
+excluded (video not decodable to the end): 8F_audio_right
+excluded (video not decodable to the end): 8F_baseline_left
+excluded (video not decodable to the end): 8F_baseline_right
+excluded (video not decodable to the end): 8M_audio_left
+excluded (video not decodable to the end): 8M_audio_right
+excluded (video not decodable to the end): 8M_baseline_left
+excluded (video not decodable to the end): 8M_baseline_right
+excluded (video not decodable to the end): 9F_audio_left
+excluded (video not decodable to the end): 9F_audio_right
+excluded (video not decodable to the end): 9F_baseline_left
+excluded (video not decodable to the end): 9F_baseline_right
+10F_audio_left episodes 19  done 1/48
+10F_audio_right episodes 19  done 2/48
+10F_baseline_left episodes 5  done 3/48
+10F_baseline_right episodes 6  done 4/48
+1F_audio_right episodes 14  done 5/48
+1F_baseline_left episodes 9  done 6/48
+1F_baseline_right episodes 8  done 7/48
+1M_audio_left episodes 21  done 8/48
+1M_audio_right episodes 23  done 9/48
+1M_baseline_right episodes 28  done 10/48
+2F_audio_left episodes 54  done 11/48
+2F_audio_right episodes 54  done 12/48
+2F_baseline_left episodes 42  done 13/48
+2F_baseline_right episodes 43  done 14/48
+2M_audio_left episodes 1  done 15/48
+2M_audio_right episodes 4  done 16/48
+2M_baseline_right episodes 4  done 17/48
+3F_audio_left episodes 28  done 18/48
+3F_audio_right episodes 28  done 19/48
+3F_baseline_left episodes 25  done 20/48
+3F_baseline_right episodes 24  done 21/48
+3M_audio_left episodes 2  done 22/48
+3M_audio_right episodes 2  done 23/48
+3M_baseline_left episodes 5  done 24/48
+3M_baseline_right episodes 5  done 25/48
+4F_audio_left episodes 4  done 26/48
+4F_audio_right episodes 4  done 27/48
+4F_baseline_right episodes 20  done 28/48
+4M_audio_left episodes 15  done 29/48
+4M_audio_right episodes 15  done 30/48
+4M_baseline_left episodes 25  done 31/48
+4M_baseline_right episodes 25  done 32/48
+5F_audio_left episodes 24  done 33/48
+5F_audio_right episodes 24  done 34/48
+5F_baseline_left episodes 16  done 35/48
+5F_baseline_right episodes 16  done 36/48
+5M_audio_left episodes 9  done 37/48
+5M_audio_right episodes 8  done 38/48
+5M_baseline_left episodes 21  done 39/48
+5M_baseline_right episodes 21  done 40/48
+6M_audio_left episodes 20  done 41/48
+6M_audio_right episodes 18  done 42/48
+6M_baseline_left episodes 8  done 43/48
+6M_baseline_right episodes 8  done 44/48
+9M_audio_left episodes 2  done 45/48
+9M_audio_right episodes 2  done 46/48
+9M_baseline_left episodes 7  done 47/48
+9M_baseline_right episodes 7  done 48/48
+<local path removed> RuntimeWarning: All-NaN slice encountered
+  def signed(side): return lambda A: np.array([np.nanmedian(A[(A[:, 1] == d) & (A[:, 0] == side), 2]) * 100 if ((A[:, 1] == d) & (A[:, 0] == side)).any() else np.nan for d in range(1, 11)])
+preprocessing P1 (confirmatory); episodes 792
+shipped  |err| d=1..10:   1.0   0.9   0.8   0.7   0.6   0.6   0.5   0.4   0.3   0.2   padding 0
+tts      |err| d=1..10:   1.0   0.9   0.7   0.7   0.6   0.5   0.4   0.4   0.3   0.2   padding 0
+shipped  signed before:  -0.5  -0.3  -0.2  -0.1  -0.1  after:  -0.7  -0.6  -0.6  -0.5  -0.5
+tts      signed before:  -0.6  -0.3  -0.1  -0.0  +0.0  after:  -0.9  -0.8  -0.7  -0.6  -0.5
+TTS lower than shipped (subjects): {"d1": "5/13", "d2": "6/13", "d3": "5/13"}
+shipped_100  missing 5.91%  valid trials 56.3  response +0.417 [-0.09547460726322715, 0.9294498911789584]  SE 0.693
+shipped_50   missing 5.20%  valid trials 57.1  response +0.438 [-0.07339034636044356, 0.9494731111729482]  SE 0.685
+tts_100      missing 3.98%  valid trials 58.0  response +0.282 [-0.13296237305895175, 0.6977583545135844]  SE 0.569
+tts_17       missing 2.77%  valid trials 59.1  response +0.298 [-0.10913772811573924, 0.7047082752727081]  SE 0.562
+{
+"lowest_missing_is_tts_17": "13/13",
+"more_valid_trials_tts_17_vs_shipped_100": "10/13",
+"response_shipped_50_minus_shipped_100": {
+"mean": 0.02105374044838672,
+"ci": [
+-0.0038095587597650644,
+0.04591703965653851
+],
+"n": 13
+},
+"se_shipped_50_minus_shipped_100": {
+"mean": -0.007836142442849943,
+"ci": [
+-0.013195701860726626,
+-0.0024765830249732605
+],
+"n": 13
+},
+"response_tts_17_minus_tts_100": {
+"mean": 0.015387282851168249,
+"ci": [
+-0.009804675592299965,
+0.04057924129463646
+],
+"n": 13
+},
+"se_tts_17_minus_tts_100": {
+"mean": -0.006717320690911111,
+"ci": [
+-0.012237960026346952,
+-0.0011966813554752705
+],
+"n": 13
+},
+"response_tts_17_minus_shipped_100": {
+"mean": -0.11920236837938115,
+"ci": [
+-0.3814998754346355,
+0.1430951386758732
+],
+"n": 13
+},
+"se_tts_17_minus_shipped_100": {
+"mean": -0.13094051070797869,
+"ci": [
+-0.3594834099005571,
+0.09760238848459973
+],
+"n": 13
+},
+"response_tts_100_minus_shipped_100": {
+"mean": -0.13458965123054936,
+"ci": [
+-0.4099246515154854,
+0.14074534905438665
+],
+"n": 13
+},
+"se_tts_100_minus_shipped_100": {
+"mean": -0.12422319001706754,
+"ci": [
+-0.35169224525130965,
+0.10324586521717456
+],
+"n": 13
+}
+}
+done 1/1

@@ -1,0 +1,35 @@
+{
+ "tts_s0": {
+  "n": 2375,
+  "max_abs_centre_px": 0.1954345703125,
+  "max_abs_logr": 0.005868434906005859,
+  "median_abs_logr": 0.0,
+  "share_logr_within_0p01": 1.0
+ },
+ "modal_s0": {
+  "n": 2375,
+  "max_abs_centre_px": 0.762939453125,
+  "max_abs_logr": 0.002938508987426758,
+  "median_abs_logr": 0.0,
+  "share_logr_within_0p01": 1.0
+ },
+ "ellseg_tts_s0": {
+  "n": 2375,
+  "max_abs_centre_px": 0.674407958984375,
+  "max_abs_logr": 0.04260361194610596,
+  "median_abs_logr": 0.0,
+  "share_logr_within_0p01": 0.9970526315789474
+ },
+ "ellseg_zs": {
+  "n": 2375,
+  "max_abs_centre_px": 1262.988525390625,
+  "max_abs_logr": 0.7724591493606567,
+  "median_abs_logr": 0.0,
+  "share_logr_within_0p01": 0.9957894736842106
+ },
+ "env": {
+  "torch": "2.11.0+cu128",
+  "gpu": "NVIDIA GeForce RTX 5070",
+  "written": "2026-12-07 19:27:27"
+ }
+}

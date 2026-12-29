@@ -1,0 +1,112 @@
+[
+ {
+  "file": "code/method/apure_annotate_b.py",
+  "original_sha256": "5c8e3da699bf09f1c52e6795401d4c7e9030c1e7892b2bf9a37fd828d85357a8",
+  "change": "local absolute paths and/or tool names replaced"
+ },
+ {
+  "file": "code/method/common.py",
+  "original_sha256": "e15e8de12c6d6b43d992060a4d3a8963ea1e903a86f9edc1b8df3ef49c4cb9d2",
+  "change": "local absolute paths and/or tool names replaced"
+ },
+ {
+  "file": "code/method/geo_adapt.py",
+  "original_sha256": "c2fbec1e0132d994d3ef66c925fbcf8ba75f45d9967975a6a6515bdd843061b8",
+  "change": "local absolute paths and/or tool names replaced"
+ },
+ {
+  "file": "code/method/phase0_predict.py",
+  "original_sha256": "04d7d1195d2888e2d3857c1e60b9490bd3a279f7a93ecbf37be77f0e6fcf7d05",
+  "change": "local absolute paths and/or tool names replaced"
+ },
+ {
+  "file": "code/method/scale_baselines_ritnet_diag.py",
+  "original_sha256": "262ca5f21c8ed28bb181d57bc289956c7b5e487c517b38515631de6df5df8b2b",
+  "change": "local absolute paths and/or tool names replaced"
+ },
+ {
+  "file": "code/method/size_dependence_dev.py",
+  "original_sha256": "668c6bdde2e4f8197a13f738f81bed01877a5fe1abc0769017b1cb867b1a923b",
+  "change": "local absolute paths and/or tool names replaced"
+ },
+ {
+  "file": "code/apure/apure_annotate.py",
+  "original_sha256": "307fd045838f35a6e277abb67f9974be942cab80ced72ca1846ad57228b8ad48",
+  "change": "local absolute paths and/or tool names replaced"
+ },
+ {
+  "file": "code/apure/apure_protocol.py",
+  "original_sha256": "5a403008d93e29c5e80db8bde7948c23247946b6f5869e22d9329d0206e8c3eb",
+  "change": "local absolute paths and/or tool names replaced"
+ },
+ {
+  "file": "code/apure/apure_run_smoketest.py",
+  "original_sha256": "a9f4cc008b96d3fdd7b18c564fe4e9e60a03fe92c687b44377bb51491da9432b",
+  "change": "local absolute paths and/or tool names replaced"
+ },
+ {
+  "file": "studies/00_development_sweep/pure_baseline/protocol_time_code_sha256.json",
+  "original_sha256": "93be803013009059e1a1c1af12e103fa96dd4b0b9f881c6443aff269e7dafc8a",
+  "change": "local absolute paths and/or tool names replaced"
+ },
+ {
+  "file": "studies/00_development_pure/run_time_code_sha256.json",
+  "original_sha256": "a48ded43eb1b6b6fb49ccdb3cd9beecc01c93dfdb3ccb843a851accf90ce139e",
+  "change": "local absolute paths and/or tool names replaced"
+ },
+ {
+  "file": "studies/02_apure/protocol.json",
+  "original_sha256": "fdd34dec2e305196ad6a4f993c05dccce25d1c4b3bf297a6f681b7047a15ab94",
+  "change": "local absolute paths and/or tool names replaced"
+ },
+ {
+  "file": "studies/07_mrnirp_car/mrnirp_build.py",
+  "original_sha256": "0da9fd577325b247a667293307335fdc71237f06ebf63c7ccba2e8c518f0a948",
+  "change": "local absolute paths and/or tool names replaced"
+ },
+ {
+  "file": "studies/07_mrnirp_car/mrnirp_manifest.py",
+  "original_sha256": "89d5cb8c165f005ca5c6444b1003164c9a92dd2c223bc0118abe3adff7181b9d",
+  "change": "local absolute paths and/or tool names replaced"
+ },
+ {
+  "file": "studies/07_mrnirp_car/pilot/pilot_frames.py",
+  "original_sha256": "39914b6607e854594b58f720561227a3800d901025abb3c723434eb60a796fc0",
+  "change": "local absolute paths and/or tool names replaced"
+ },
+ {
+  "file": "studies/08_imvia_nir/协议_冻结.md",
+  "original_sha256": "5f0f03436a8478d3345cad84092c578753c3bebfbbf728253aa41b1328bb5cff",
+  "change": "local absolute paths and/or tool names replaced"
+ },
+ {
+  "file": "studies/08_imvia_nir/协议草案.md",
+  "original_sha256": "198b849ce23b232919bef1a0330d60ab39d5dd263233eb34612beb99731f3f6e",
+  "change": "local absolute paths and/or tool names replaced"
+ },
+ {
+  "file": "studies/09_evye/协议_冻结.sha256.txt",
+  "original_sha256": "3e53a9c5c6119a3a482b0cd26d50d61a14e55505c7c0abee2b074a2853eb4407",
+  "change": "local absolute paths and/or tool names replaced"
+ },
+ {
+  "file": "studies/11_posthoc_v5/scripts/s6_hashes.py",
+  "original_sha256": "c767a1e5da7db17a530de3fc4988f532cf7d981c7a0b1fb5f893b2acae206f64",
+  "change": "local absolute paths and/or tool names replaced"
+ },
+ {
+  "file": "studies/11_posthoc_v5/out/audit_check_v5.json",
+  "original_sha256": "638f37a84de568931570e0eefd0b4dfd6aea074689331b36a0788b6ccf3750a7",
+  "change": "local absolute paths and/or tool names replaced"
+ },
+ {
+  "file": "studies/12_precision/precision/ritnet_repro.py",
+  "original_sha256": "681e15b6466f4667e181c0c98be59a34df08baf8812398edbe4c484fe5193a5d",
+  "change": "local absolute paths and/or tool names replaced"
+ },
+ {
+  "file": "studies/11_posthoc_v5/out/results_P_v5.json",
+  "original_sha256": "32d31be6679fe3f7df8e315bfaaf6c06ae396ad44d2af6823fe2681d0de42f87",
+  "change": "counts of withdrawn cameras removed"
+ }
+]

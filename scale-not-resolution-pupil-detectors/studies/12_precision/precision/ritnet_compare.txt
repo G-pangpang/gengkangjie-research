@@ -1,0 +1,57 @@
+pairs: images with identical / >0.01 px / >1 px different centre (H0, v10, v11); identical raw H0 logits
+p1_bench1     p1_bench2     360/0/0 360/0/0 360/0/0 | logits 360
+p1_bench1     p1_det1       170/115/1 153/122/19 151/169/13 | logits 0
+p1_bench1     p1_det2       170/115/1 153/122/19 151/169/13 | logits 0
+p1_bench1     p2_det1       170/115/1 153/122/19 151/169/13 | logits 0
+p1_bench1     p2_strict     170/115/1 153/122/19 151/169/13 | logits 0
+p1_bench1     p3_plain1     170/115/1 153/122/19 151/169/13 | logits 0
+p1_bench1     p3_plain2     170/115/1 153/122/19 151/169/13 | logits 0
+p1_bench1     frozen_1111   256/45/0 241/51/7 234/93/10 | logits -
+p1_bench1     compare_1124  170/115/1 153/122/19 151/169/13 | logits -
+p1_bench2     p1_det1       170/115/1 153/122/19 151/169/13 | logits 0
+p1_bench2     p1_det2       170/115/1 153/122/19 151/169/13 | logits 0
+p1_bench2     p2_det1       170/115/1 153/122/19 151/169/13 | logits 0
+p1_bench2     p2_strict     170/115/1 153/122/19 151/169/13 | logits 0
+p1_bench2     p3_plain1     170/115/1 153/122/19 151/169/13 | logits 0
+p1_bench2     p3_plain2     170/115/1 153/122/19 151/169/13 | logits 0
+p1_bench2     frozen_1111   256/45/0 241/51/7 234/93/10 | logits -
+p1_bench2     compare_1124  170/115/1 153/122/19 151/169/13 | logits -
+p1_det1       p1_det2       360/0/0 360/0/0 360/0/0 | logits 360
+p1_det1       p2_det1       360/0/0 360/0/0 360/0/0 | logits 360
+p1_det1       p2_strict     360/0/0 360/0/0 360/0/0 | logits 360
+p1_det1       p3_plain1     360/0/0 360/0/0 360/0/0 | logits 360
+p1_det1       p3_plain2     360/0/0 360/0/0 360/0/0 | logits 360
+p1_det1       frozen_1111   180/105/1 168/115/19 157/173/15 | logits -
+p1_det1       compare_1124  360/0/0 360/0/0 360/0/0 | logits -
+p1_det2       p2_det1       360/0/0 360/0/0 360/0/0 | logits 360
+p1_det2       p2_strict     360/0/0 360/0/0 360/0/0 | logits 360
+p1_det2       p3_plain1     360/0/0 360/0/0 360/0/0 | logits 360
+p1_det2       p3_plain2     360/0/0 360/0/0 360/0/0 | logits 360
+p1_det2       frozen_1111   180/105/1 168/115/19 157/173/15 | logits -
+p1_det2       compare_1124  360/0/0 360/0/0 360/0/0 | logits -
+p2_det1       p2_strict     360/0/0 360/0/0 360/0/0 | logits 360
+p2_det1       p3_plain1     360/0/0 360/0/0 360/0/0 | logits 360
+p2_det1       p3_plain2     360/0/0 360/0/0 360/0/0 | logits 360
+p2_det1       frozen_1111   180/105/1 168/115/19 157/173/15 | logits -
+p2_det1       compare_1124  360/0/0 360/0/0 360/0/0 | logits -
+p2_strict     p3_plain1     360/0/0 360/0/0 360/0/0 | logits 360
+p2_strict     p3_plain2     360/0/0 360/0/0 360/0/0 | logits 360
+p2_strict     frozen_1111   180/105/1 168/115/19 157/173/15 | logits -
+p2_strict     compare_1124  360/0/0 360/0/0 360/0/0 | logits -
+p3_plain1     p3_plain2     360/0/0 360/0/0 360/0/0 | logits 360
+p3_plain1     frozen_1111   180/105/1 168/115/19 157/173/15 | logits -
+p3_plain1     compare_1124  360/0/0 360/0/0 360/0/0 | logits -
+p3_plain2     frozen_1111   180/105/1 168/115/19 157/173/15 | logits -
+p3_plain2     compare_1124  360/0/0 360/0/0 360/0/0 | logits -
+frozen_1111   compare_1124  180/105/1 168/115/19 157/173/15 | logits -
+M1 (centre within 10% of the annotated major axis), visible n = 360 ; the found flags are not applied, NaN centre = miss
+p1_bench1     H0 262/360 v10 251/360 v11 309/360
+p1_bench2     H0 262/360 v10 251/360 v11 309/360
+p1_det1       H0 261/360 v10 254/360 v11 310/360
+p1_det2       H0 261/360 v10 254/360 v11 310/360
+p2_det1       H0 261/360 v10 254/360 v11 310/360
+p2_strict     H0 261/360 v10 254/360 v11 310/360
+p3_plain1     H0 261/360 v10 254/360 v11 310/360
+p3_plain2     H0 261/360 v10 254/360 v11 310/360
+frozen_1111   H0 262/360 v10 253/360 v11 308/360
+compare_1124  H0 261/360 v10 254/360 v11 310/360

@@ -1,0 +1,10 @@
+Copyright (c) 2026 the authors of "Measuring the Pupil, Not Its Visible Part: Eyelid-Occlusion Bias in Pupillometry
+and Temporal-Transfer Supervision". All rights reserved.
+
+The manuscript is under review. Until it is published, this copy may be read, run and checked, including for peer review, but not
+redistributed, modified for release or used commercially. A licence for reuse will be added on publication. The material is
+provided as is, without warranty of any kind, and is not a medical device.
+
+Parts adapted from EllSeg remain under the MIT License: see THIRD_PARTY_LICENSES.txt.
+The weights were trained on IREye4Task (Chen & Epps, 2023; https://doi.org/10.21227/qe5t-d517), which its authors
+distribute under a Creative Commons Attribution licence for research use.

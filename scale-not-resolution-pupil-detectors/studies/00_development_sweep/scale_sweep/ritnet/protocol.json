@@ -1,0 +1,51 @@
+{
+ "date": "2026-11-05",
+ "status": "extension of scale_sweep_protocol.json to backbone RITnet; written before any RITnet sweep output; development data",
+ "backbone": "author RITnet (OpenEDS-2019 trained); OpenEDS appearance in-domain, ExCuSe cross-domain",
+ "d_src": "ritnet_source_scale.json",
+ "conditions": [
+  [
+   "fov",
+   0.35
+  ],
+  [
+   "fov",
+   0.5
+  ],
+  [
+   "fov",
+   0.7
+  ],
+  [
+   "fov",
+   1.0
+  ],
+  [
+   "fov",
+   1.4
+  ],
+  [
+   "fov",
+   2.0
+  ],
+  [
+   "res",
+   0.25
+  ],
+  [
+   "res",
+   0.35
+  ],
+  [
+   "res",
+   0.5
+  ]
+ ],
+ "hypotheses": "Ha, Hb, Hc exactly as in scale_sweep_protocol.json",
+ "code_sha256": {
+  "scale_sweep_rit.py": "45da35c9d5b176ae7ccc0c3e18b184305d1edcd9d7231ec5a5d6291473fdd7a1",
+  "scale_sweep.py": "7c34e15d8e873309892a426cbc0d50ceed2f9b42b9cd7568b90f5e12eb5bfdd5",
+  "backbone_ritnet.py": "47ed2b7f1280373cada811121a299f36ba66d7fd608b5a0b7983ace76111077f",
+  "mh_canon.py": "0f42c3b2912ffc104350fb0cdb41a98245fa07dac6ec8f5bfd6a9e83fe98cd72"
+ }
+}

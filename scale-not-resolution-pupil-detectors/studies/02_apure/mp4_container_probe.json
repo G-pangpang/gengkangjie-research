@@ -1,0 +1,4322 @@
+{
+ "10F/audio/eye_left.mp4": {
+  "top": [
+   [
+    "ftyp",
+    32
+   ],
+   [
+    "free",
+    8
+   ],
+   [
+    "mdat",
+    19770575
+   ],
+   [
+    "moov",
+    207898
+   ]
+  ],
+  "tracks": [
+   {
+    "elst_entries": 1,
+    "mdhd_timescale": 90000,
+    "handler": "vide",
+    "codec": "avc1",
+    "stts_entries": 1,
+    "stts_head": [
+     [
+      15936,
+      1500
+     ]
+    ],
+    "stts_tail": [
+     [
+      15936,
+      1500
+     ]
+    ],
+    "stts_distinct_deltas": [
+     1500
+    ],
+    "samples": 15936
+   }
+  ],
+  "mvhd": {
+   "creation": 3783341378,
+   "modification": 3783341378,
+   "timescale": 1000,
+   "duration": 265600
+  },
+  "udta_types": [
+   "meta"
+  ]
+ },
+ "10F/audio/eye_right.mp4": {
+  "top": [
+   [
+    "ftyp",
+    32
+   ],
+   [
+    "free",
+    8
+   ],
+   [
+    "mdat",
+    21724748
+   ],
+   [
+    "moov",
+    208046
+   ]
+  ],
+  "tracks": [
+   {
+    "elst_entries": 1,
+    "mdhd_timescale": 90000,
+    "handler": "vide",
+    "codec": "avc1",
+    "stts_entries": 1,
+    "stts_head": [
+     [
+      15936,
+      1500
+     ]
+    ],
+    "stts_tail": [
+     [
+      15936,
+      1500
+     ]
+    ],
+    "stts_distinct_deltas": [
+     1500
+    ],
+    "samples": 15936
+   }
+  ],
+  "mvhd": {
+   "creation": 3783341273,
+   "modification": 3783341273,
+   "timescale": 1000,
+   "duration": 265600
+  },
+  "udta_types": [
+   "meta"
+  ]
+ },
+ "10F/baseline/eye_left.mp4": {
+  "top": [
+   [
+    "ftyp",
+    32
+   ],
+   [
+    "free",
+    8
+   ],
+   [
+    "mdat",
+    18255526
+   ],
+   [
+    "moov",
+    212020
+   ]
+  ],
+  "tracks": [
+   {
+    "elst_entries": 1,
+    "mdhd_timescale": 90000,
+    "handler": "vide",
+    "codec": "avc1",
+    "stts_entries": 1,
+    "stts_head": [
+     [
+      16238,
+      1500
+     ]
+    ],
+    "stts_tail": [
+     [
+      16238,
+      1500
+     ]
+    ],
+    "stts_distinct_deltas": [
+     1500
+    ],
+    "samples": 16238
+   }
+  ],
+  "mvhd": {
+   "creation": 3783341598,
+   "modification": 3783341598,
+   "timescale": 1000,
+   "duration": 270634
+  },
+  "udta_types": [
+   "meta"
+  ]
+ },
+ "10F/baseline/eye_right.mp4": {
+  "top": [
+   [
+    "ftyp",
+    32
+   ],
+   [
+    "free",
+    8
+   ],
+   [
+    "mdat",
+    19052906
+   ],
+   [
+    "moov",
+    212063
+   ]
+  ],
+  "tracks": [
+   {
+    "elst_entries": 1,
+    "mdhd_timescale": 90000,
+    "handler": "vide",
+    "codec": "avc1",
+    "stts_entries": 1,
+    "stts_head": [
+     [
+      16237,
+      1500
+     ]
+    ],
+    "stts_tail": [
+     [
+      16237,
+      1500
+     ]
+    ],
+    "stts_distinct_deltas": [
+     1500
+    ],
+    "samples": 16237
+   }
+  ],
+  "mvhd": {
+   "creation": 3783341478,
+   "modification": 3783341478,
+   "timescale": 1000,
+   "duration": 270617
+  },
+  "udta_types": [
+   "meta"
+  ]
+ },
+ "10M/audio/eye_left.mp4": {
+  "top": [
+   [
+    "ftyp",
+    32
+   ],
+   [
+    "free",
+    8
+   ],
+   [
+    "mdat",
+    21684333
+   ],
+   [
+    "moov",
+    205205
+   ]
+  ],
+  "tracks": [
+   {
+    "elst_entries": 1,
+    "mdhd_timescale": 90000,
+    "handler": "vide",
+    "codec": "avc1",
+    "stts_entries": 1,
+    "stts_head": [
+     [
+      15699,
+      1500
+     ]
+    ],
+    "stts_tail": [
+     [
+      15699,
+      1500
+     ]
+    ],
+    "stts_distinct_deltas": [
+     1500
+    ],
+    "samples": 15699
+   }
+  ],
+  "mvhd": {
+   "creation": 3783346824,
+   "modification": 3783346824,
+   "timescale": 1000,
+   "duration": 261650
+  },
+  "udta_types": [
+   "meta"
+  ]
+ },
+ "10M/audio/eye_right.mp4": {
+  "top": [
+   [
+    "ftyp",
+    32
+   ],
+   [
+    "free",
+    8
+   ],
+   [
+    "mdat",
+    23596441
+   ],
+   [
+    "moov",
+    205080
+   ]
+  ],
+  "tracks": [
+   {
+    "elst_entries": 1,
+    "mdhd_timescale": 90000,
+    "handler": "vide",
+    "codec": "avc1",
+    "stts_entries": 1,
+    "stts_head": [
+     [
+      15698,
+      1500
+     ]
+    ],
+    "stts_tail": [
+     [
+      15698,
+      1500
+     ]
+    ],
+    "stts_distinct_deltas": [
+     1500
+    ],
+    "samples": 15698
+   }
+  ],
+  "mvhd": {
+   "creation": 3783346702,
+   "modification": 3783346702,
+   "timescale": 1000,
+   "duration": 261634
+  },
+  "udta_types": [
+   "meta"
+  ]
+ },
+ "10M/baseline/eye_left.mp4": {
+  "top": [
+   [
+    "ftyp",
+    32
+   ],
+   [
+    "free",
+    8
+   ],
+   [
+    "mdat",
+    24693656
+   ],
+   [
+    "moov",
+    203959
+   ]
+  ],
+  "tracks": [
+   {
+    "elst_entries": 1,
+    "mdhd_timescale": 90000,
+    "handler": "vide",
+    "codec": "avc1",
+    "stts_entries": 1,
+    "stts_head": [
+     [
+      15633,
+      1500
+     ]
+    ],
+    "stts_tail": [
+     [
+      15633,
+      1500
+     ]
+    ],
+    "stts_distinct_deltas": [
+     1500
+    ],
+    "samples": 15633
+   }
+  ],
+  "mvhd": {
+   "creation": 3783347079,
+   "modification": 3783347079,
+   "timescale": 1000,
+   "duration": 260550
+  },
+  "udta_types": [
+   "meta"
+  ]
+ },
+ "10M/baseline/eye_right.mp4": {
+  "top": [
+   [
+    "ftyp",
+    32
+   ],
+   [
+    "free",
+    8
+   ],
+   [
+    "mdat",
+    24062306
+   ],
+   [
+    "moov",
+    204119
+   ]
+  ],
+  "tracks": [
+   {
+    "elst_entries": 1,
+    "mdhd_timescale": 90000,
+    "handler": "vide",
+    "codec": "avc1",
+    "stts_entries": 1,
+    "stts_head": [
+     [
+      15633,
+      1500
+     ]
+    ],
+    "stts_tail": [
+     [
+      15633,
+      1500
+     ]
+    ],
+    "stts_distinct_deltas": [
+     1500
+    ],
+    "samples": 15633
+   }
+  ],
+  "mvhd": {
+   "creation": 3783346946,
+   "modification": 3783346946,
+   "timescale": 1000,
+   "duration": 260550
+  },
+  "udta_types": [
+   "meta"
+  ]
+ },
+ "1F/video with stimuli/eye_left.mp4": {
+  "top": [
+   [
+    "ftyp",
+    32
+   ],
+   [
+    "free",
+    8
+   ],
+   [
+    "mdat",
+    22005691
+   ],
+   [
+    "moov",
+    211562
+   ]
+  ],
+  "tracks": [
+   {
+    "elst_entries": 1,
+    "mdhd_timescale": 90000,
+    "handler": "vide",
+    "codec": "avc1",
+    "stts_entries": 1,
+    "stts_head": [
+     [
+      16252,
+      1500
+     ]
+    ],
+    "stts_tail": [
+     [
+      16252,
+      1500
+     ]
+    ],
+    "stts_distinct_deltas": [
+     1500
+    ],
+    "samples": 16252
+   }
+  ],
+  "mvhd": {
+   "creation": 3782999801,
+   "modification": 3782999801,
+   "timescale": 1000,
+   "duration": 270867
+  },
+  "udta_types": [
+   "meta"
+  ]
+ },
+ "1F/video with stimuli/eye_right.mp4": {
+  "top": [
+   [
+    "ftyp",
+    32
+   ],
+   [
+    "free",
+    8
+   ],
+   [
+    "mdat",
+    26562261
+   ],
+   [
+    "moov",
+    211582
+   ]
+  ],
+  "tracks": [
+   {
+    "elst_entries": 1,
+    "mdhd_timescale": 90000,
+    "handler": "vide",
+    "codec": "avc1",
+    "stts_entries": 1,
+    "stts_head": [
+     [
+      16252,
+      1500
+     ]
+    ],
+    "stts_tail": [
+     [
+      16252,
+      1500
+     ]
+    ],
+    "stts_distinct_deltas": [
+     1500
+    ],
+    "samples": 16252
+   }
+  ],
+  "mvhd": {
+   "creation": 3782999665,
+   "modification": 3782999665,
+   "timescale": 1000,
+   "duration": 270867
+  },
+  "udta_types": [
+   "meta"
+  ]
+ },
+ "1F/video without stimuli - baseline/eye_left.mp4": {
+  "top": [
+   [
+    "ftyp",
+    32
+   ],
+   [
+    "free",
+    8
+   ],
+   [
+    "mdat",
+    23138192
+   ],
+   [
+    "moov",
+    211714
+   ]
+  ],
+  "tracks": [
+   {
+    "elst_entries": 1,
+    "mdhd_timescale": 90000,
+    "handler": "vide",
+    "codec": "avc1",
+    "stts_entries": 1,
+    "stts_head": [
+     [
+      16240,
+      1500
+     ]
+    ],
+    "stts_tail": [
+     [
+      16240,
+      1500
+     ]
+    ],
+    "stts_distinct_deltas": [
+     1500
+    ],
+    "samples": 16240
+   }
+  ],
+  "mvhd": {
+   "creation": 3783000069,
+   "modification": 3783000069,
+   "timescale": 1000,
+   "duration": 270667
+  },
+  "udta_types": [
+   "meta"
+  ]
+ },
+ "1F/video without stimuli - baseline/eye_right.mp4": {
+  "top": [
+   [
+    "ftyp",
+    32
+   ],
+   [
+    "free",
+    8
+   ],
+   [
+    "mdat",
+    20528947
+   ],
+   [
+    "moov",
+    211754
+   ]
+  ],
+  "tracks": [
+   {
+    "elst_entries": 1,
+    "mdhd_timescale": 90000,
+    "handler": "vide",
+    "codec": "avc1",
+    "stts_entries": 1,
+    "stts_head": [
+     [
+      16240,
+      1500
+     ]
+    ],
+    "stts_tail": [
+     [
+      16240,
+      1500
+     ]
+    ],
+    "stts_distinct_deltas": [
+     1500
+    ],
+    "samples": 16240
+   }
+  ],
+  "mvhd": {
+   "creation": 3782999942,
+   "modification": 3782999942,
+   "timescale": 1000,
+   "duration": 270667
+  },
+  "udta_types": [
+   "meta"
+  ]
+ },
+ "1M/audio/eye_left.mp4": {
+  "top": [
+   [
+    "ftyp",
+    32
+   ],
+   [
+    "free",
+    8
+   ],
+   [
+    "mdat",
+    18658076
+   ],
+   [
+    "moov",
+    211435
+   ]
+  ],
+  "tracks": [
+   {
+    "elst_entries": 1,
+    "mdhd_timescale": 90000,
+    "handler": "vide",
+    "codec": "avc1",
+    "stts_entries": 1,
+    "stts_head": [
+     [
+      16249,
+      1500
+     ]
+    ],
+    "stts_tail": [
+     [
+      16249,
+      1500
+     ]
+    ],
+    "stts_distinct_deltas": [
+     1500
+    ],
+    "samples": 16249
+   }
+  ],
+  "mvhd": {
+   "creation": 3783001482,
+   "modification": 3783001482,
+   "timescale": 1000,
+   "duration": 270817
+  },
+  "udta_types": [
+   "meta"
+  ]
+ },
+ "1M/audio/eye_right.mp4": {
+  "top": [
+   [
+    "ftyp",
+    32
+   ],
+   [
+    "free",
+    8
+   ],
+   [
+    "mdat",
+    21627287
+   ],
+   [
+    "moov",
+    211651
+   ]
+  ],
+  "tracks": [
+   {
+    "elst_entries": 1,
+    "mdhd_timescale": 90000,
+    "handler": "vide",
+    "codec": "avc1",
+    "stts_entries": 1,
+    "stts_head": [
+     [
+      16249,
+      1500
+     ]
+    ],
+    "stts_tail": [
+     [
+      16249,
+      1500
+     ]
+    ],
+    "stts_distinct_deltas": [
+     1500
+    ],
+    "samples": 16249
+   }
+  ],
+  "mvhd": {
+   "creation": 3783001362,
+   "modification": 3783001362,
+   "timescale": 1000,
+   "duration": 270817
+  },
+  "udta_types": [
+   "meta"
+  ]
+ },
+ "1M/baseline/eye_left.mp4": {
+  "top": [
+   [
+    "ftyp",
+    32
+   ],
+   [
+    "free",
+    8
+   ],
+   [
+    "mdat",
+    17939346
+   ],
+   [
+    "moov",
+    211647
+   ]
+  ],
+  "tracks": [
+   {
+    "elst_entries": 1,
+    "mdhd_timescale": 90000,
+    "handler": "vide",
+    "codec": "avc1",
+    "stts_entries": 1,
+    "stts_head": [
+     [
+      16261,
+      1500
+     ]
+    ],
+    "stts_tail": [
+     [
+      16261,
+      1500
+     ]
+    ],
+    "stts_distinct_deltas": [
+     1500
+    ],
+    "samples": 16261
+   }
+  ],
+  "mvhd": {
+   "creation": 3783001766,
+   "modification": 3783001766,
+   "timescale": 1000,
+   "duration": 271017
+  },
+  "udta_types": [
+   "meta"
+  ]
+ },
+ "1M/baseline/eye_right.mp4": {
+  "top": [
+   [
+    "ftyp",
+    32
+   ],
+   [
+    "free",
+    8
+   ],
+   [
+    "mdat",
+    21412588
+   ],
+   [
+    "moov",
+    211330
+   ]
+  ],
+  "tracks": [
+   {
+    "elst_entries": 1,
+    "mdhd_timescale": 90000,
+    "handler": "vide",
+    "codec": "avc1",
+    "stts_entries": 1,
+    "stts_head": [
+     [
+      16260,
+      1500
+     ]
+    ],
+    "stts_tail": [
+     [
+      16260,
+      1500
+     ]
+    ],
+    "stts_distinct_deltas": [
+     1500
+    ],
+    "samples": 16260
+   }
+  ],
+  "mvhd": {
+   "creation": 3783001623,
+   "modification": 3783001623,
+   "timescale": 1000,
+   "duration": 271000
+  },
+  "udta_types": [
+   "meta"
+  ]
+ },
+ "2F/audio/eye_left.mp4": {
+  "top": [
+   [
+    "ftyp",
+    32
+   ],
+   [
+    "free",
+    8
+   ],
+   [
+    "mdat",
+    25554708
+   ],
+   [
+    "moov",
+    211059
+   ]
+  ],
+  "tracks": [
+   {
+    "elst_entries": 1,
+    "mdhd_timescale": 90000,
+    "handler": "vide",
+    "codec": "avc1",
+    "stts_entries": 1,
+    "stts_head": [
+     [
+      16249,
+      1500
+     ]
+    ],
+    "stts_tail": [
+     [
+      16249,
+      1500
+     ]
+    ],
+    "stts_distinct_deltas": [
+     1500
+    ],
+    "samples": 16249
+   }
+  ],
+  "mvhd": {
+   "creation": 3783334163,
+   "modification": 3783334163,
+   "timescale": 1000,
+   "duration": 270817
+  },
+  "udta_types": [
+   "meta"
+  ]
+ },
+ "2F/audio/eye_right.mp4": {
+  "top": [
+   [
+    "ftyp",
+    32
+   ],
+   [
+    "free",
+    8
+   ],
+   [
+    "mdat",
+    26728022
+   ],
+   [
+    "moov",
+    211079
+   ]
+  ],
+  "tracks": [
+   {
+    "elst_entries": 1,
+    "mdhd_timescale": 90000,
+    "handler": "vide",
+    "codec": "avc1",
+    "stts_entries": 1,
+    "stts_head": [
+     [
+      16249,
+      1500
+     ]
+    ],
+    "stts_tail": [
+     [
+      16249,
+      1500
+     ]
+    ],
+    "stts_distinct_deltas": [
+     1500
+    ],
+    "samples": 16249
+   }
+  ],
+  "mvhd": {
+   "creation": 3783334076,
+   "modification": 3783334076,
+   "timescale": 1000,
+   "duration": 270817
+  },
+  "udta_types": [
+   "meta"
+  ]
+ },
+ "2F/baseline/eye_left.mp4": {
+  "top": [
+   [
+    "ftyp",
+    32
+   ],
+   [
+    "free",
+    8
+   ],
+   [
+    "mdat",
+    24409236
+   ],
+   [
+    "moov",
+    211284
+   ]
+  ],
+  "tracks": [
+   {
+    "elst_entries": 1,
+    "mdhd_timescale": 90000,
+    "handler": "vide",
+    "codec": "avc1",
+    "stts_entries": 1,
+    "stts_head": [
+     [
+      16258,
+      1500
+     ]
+    ],
+    "stts_tail": [
+     [
+      16258,
+      1500
+     ]
+    ],
+    "stts_distinct_deltas": [
+     1500
+    ],
+    "samples": 16258
+   }
+  ],
+  "mvhd": {
+   "creation": 3783334319,
+   "modification": 3783334319,
+   "timescale": 1000,
+   "duration": 270967
+  },
+  "udta_types": [
+   "meta"
+  ]
+ },
+ "2F/baseline/eye_right.mp4": {
+  "top": [
+   [
+    "ftyp",
+    32
+   ],
+   [
+    "free",
+    8
+   ],
+   [
+    "mdat",
+    27045108
+   ],
+   [
+    "moov",
+    211126
+   ]
+  ],
+  "tracks": [
+   {
+    "elst_entries": 1,
+    "mdhd_timescale": 90000,
+    "handler": "vide",
+    "codec": "avc1",
+    "stts_entries": 1,
+    "stts_head": [
+     [
+      16260,
+      1500
+     ]
+    ],
+    "stts_tail": [
+     [
+      16260,
+      1500
+     ]
+    ],
+    "stts_distinct_deltas": [
+     1500
+    ],
+    "samples": 16260
+   }
+  ],
+  "mvhd": {
+   "creation": 3783334239,
+   "modification": 3783334239,
+   "timescale": 1000,
+   "duration": 271000
+  },
+  "udta_types": [
+   "meta"
+  ]
+ },
+ "2M/audio/eye_left.mp4": {
+  "top": [
+   [
+    "ftyp",
+    32
+   ],
+   [
+    "free",
+    8
+   ],
+   [
+    "mdat",
+    16478533
+   ],
+   [
+    "moov",
+    236147
+   ]
+  ],
+  "tracks": [
+   {
+    "elst_entries": 1,
+    "mdhd_timescale": 90000,
+    "handler": "vide",
+    "codec": "avc1",
+    "stts_entries": 1,
+    "stts_head": [
+     [
+      18149,
+      1500
+     ]
+    ],
+    "stts_tail": [
+     [
+      18149,
+      1500
+     ]
+    ],
+    "stts_distinct_deltas": [
+     1500
+    ],
+    "samples": 18149
+   }
+  ],
+  "mvhd": {
+   "creation": 3782992919,
+   "modification": 3782992919,
+   "timescale": 1000,
+   "duration": 302484
+  },
+  "udta_types": [
+   "meta"
+  ]
+ },
+ "2M/audio/eye_right.mp4": {
+  "top": [
+   [
+    "ftyp",
+    32
+   ],
+   [
+    "free",
+    8
+   ],
+   [
+    "mdat",
+    23084545
+   ],
+   [
+    "moov",
+    236557
+   ]
+  ],
+  "tracks": [
+   {
+    "elst_entries": 1,
+    "mdhd_timescale": 90000,
+    "handler": "vide",
+    "codec": "avc1",
+    "stts_entries": 1,
+    "stts_head": [
+     [
+      18151,
+      1500
+     ]
+    ],
+    "stts_tail": [
+     [
+      18151,
+      1500
+     ]
+    ],
+    "stts_distinct_deltas": [
+     1500
+    ],
+    "samples": 18151
+   }
+  ],
+  "mvhd": {
+   "creation": 3782992689,
+   "modification": 3782992689,
+   "timescale": 1000,
+   "duration": 302517
+  },
+  "udta_types": [
+   "meta"
+  ]
+ },
+ "2M/baseline/eye_left.mp4": {
+  "top": [
+   [
+    "ftyp",
+    32
+   ],
+   [
+    "free",
+    8
+   ],
+   [
+    "mdat",
+    17532792
+   ],
+   [
+    "moov",
+    237915
+   ]
+  ],
+  "tracks": [
+   {
+    "elst_entries": 1,
+    "mdhd_timescale": 90000,
+    "handler": "vide",
+    "codec": "avc1",
+    "stts_entries": 1,
+    "stts_head": [
+     [
+      18249,
+      1500
+     ]
+    ],
+    "stts_tail": [
+     [
+      18249,
+      1500
+     ]
+    ],
+    "stts_distinct_deltas": [
+     1500
+    ],
+    "samples": 18249
+   }
+  ],
+  "mvhd": {
+   "creation": 3782994654,
+   "modification": 3782994654,
+   "timescale": 1000,
+   "duration": 304150
+  },
+  "udta_types": [
+   "meta"
+  ]
+ },
+ "2M/baseline/eye_right.mp4": {
+  "top": [
+   [
+    "ftyp",
+    32
+   ],
+   [
+    "free",
+    8
+   ],
+   [
+    "mdat",
+    20688706
+   ],
+   [
+    "moov",
+    238103
+   ]
+  ],
+  "tracks": [
+   {
+    "elst_entries": 1,
+    "mdhd_timescale": 90000,
+    "handler": "vide",
+    "codec": "avc1",
+    "stts_entries": 1,
+    "stts_head": [
+     [
+      18249,
+      1500
+     ]
+    ],
+    "stts_tail": [
+     [
+      18249,
+      1500
+     ]
+    ],
+    "stts_distinct_deltas": [
+     1500
+    ],
+    "samples": 18249
+   }
+  ],
+  "mvhd": {
+   "creation": 3782993462,
+   "modification": 3782993462,
+   "timescale": 1000,
+   "duration": 304150
+  },
+  "udta_types": [
+   "meta"
+  ]
+ },
+ "3F/audio/eye_left.mp4": {
+  "top": [
+   [
+    "ftyp",
+    32
+   ],
+   [
+    "free",
+    8
+   ],
+   [
+    "mdat",
+    27070453
+   ],
+   [
+    "moov",
+    210610
+   ]
+  ],
+  "tracks": [
+   {
+    "elst_entries": 1,
+    "mdhd_timescale": 90000,
+    "handler": "vide",
+    "codec": "avc1",
+    "stts_entries": 1,
+    "stts_head": [
+     [
+      16264,
+      1500
+     ]
+    ],
+    "stts_tail": [
+     [
+      16264,
+      1500
+     ]
+    ],
+    "stts_distinct_deltas": [
+     1500
+    ],
+    "samples": 16264
+   }
+  ],
+  "mvhd": {
+   "creation": 3783334684,
+   "modification": 3783334684,
+   "timescale": 1000,
+   "duration": 271067
+  },
+  "udta_types": [
+   "meta"
+  ]
+ },
+ "3F/audio/eye_right.mp4": {
+  "top": [
+   [
+    "ftyp",
+    32
+   ],
+   [
+    "free",
+    8
+   ],
+   [
+    "mdat",
+    23478322
+   ],
+   [
+    "moov",
+    211393
+   ]
+  ],
+  "tracks": [
+   {
+    "elst_entries": 1,
+    "mdhd_timescale": 90000,
+    "handler": "vide",
+    "codec": "avc1",
+    "stts_entries": 1,
+    "stts_head": [
+     [
+      16263,
+      1500
+     ]
+    ],
+    "stts_tail": [
+     [
+      16263,
+      1500
+     ]
+    ],
+    "stts_distinct_deltas": [
+     1500
+    ],
+    "samples": 16263
+   }
+  ],
+  "mvhd": {
+   "creation": 3783334560,
+   "modification": 3783334560,
+   "timescale": 1000,
+   "duration": 271050
+  },
+  "udta_types": [
+   "meta"
+  ]
+ },
+ "3F/baseline/eye_left.mp4": {
+  "top": [
+   [
+    "ftyp",
+    32
+   ],
+   [
+    "free",
+    8
+   ],
+   [
+    "mdat",
+    23848418
+   ],
+   [
+    "moov",
+    212269
+   ]
+  ],
+  "tracks": [
+   {
+    "elst_entries": 1,
+    "mdhd_timescale": 90000,
+    "handler": "vide",
+    "codec": "avc1",
+    "stts_entries": 1,
+    "stts_head": [
+     [
+      16299,
+      1500
+     ]
+    ],
+    "stts_tail": [
+     [
+      16299,
+      1500
+     ]
+    ],
+    "stts_distinct_deltas": [
+     1500
+    ],
+    "samples": 16299
+   }
+  ],
+  "mvhd": {
+   "creation": 3783334963,
+   "modification": 3783334963,
+   "timescale": 1000,
+   "duration": 271650
+  },
+  "udta_types": [
+   "meta"
+  ]
+ },
+ "3F/baseline/eye_right.mp4": {
+  "top": [
+   [
+    "ftyp",
+    32
+   ],
+   [
+    "free",
+    8
+   ],
+   [
+    "mdat",
+    14365077
+   ],
+   [
+    "moov",
+    212059
+   ]
+  ],
+  "tracks": [
+   {
+    "elst_entries": 1,
+    "mdhd_timescale": 90000,
+    "handler": "vide",
+    "codec": "avc1",
+    "stts_entries": 1,
+    "stts_head": [
+     [
+      16297,
+      1500
+     ]
+    ],
+    "stts_tail": [
+     [
+      16297,
+      1500
+     ]
+    ],
+    "stts_distinct_deltas": [
+     1500
+    ],
+    "samples": 16297
+   }
+  ],
+  "mvhd": {
+   "creation": 3783334821,
+   "modification": 3783334821,
+   "timescale": 1000,
+   "duration": 271617
+  },
+  "udta_types": [
+   "meta"
+  ]
+ },
+ "3M/audio/eye_left.mp4": {
+  "top": [
+   [
+    "ftyp",
+    32
+   ],
+   [
+    "free",
+    8
+   ],
+   [
+    "mdat",
+    16257703
+   ],
+   [
+    "moov",
+    212832
+   ]
+  ],
+  "tracks": [
+   {
+    "elst_entries": 1,
+    "mdhd_timescale": 90000,
+    "handler": "vide",
+    "codec": "avc1",
+    "stts_entries": 1,
+    "stts_head": [
+     [
+      16302,
+      1500
+     ]
+    ],
+    "stts_tail": [
+     [
+      16302,
+      1500
+     ]
+    ],
+    "stts_distinct_deltas": [
+     1500
+    ],
+    "samples": 16302
+   }
+  ],
+  "mvhd": {
+   "creation": 3783335612,
+   "modification": 3783335612,
+   "timescale": 1000,
+   "duration": 271700
+  },
+  "udta_types": [
+   "meta"
+  ]
+ },
+ "3M/audio/eye_right.mp4": {
+  "top": [
+   [
+    "ftyp",
+    32
+   ],
+   [
+    "free",
+    8
+   ],
+   [
+    "mdat",
+    22991791
+   ],
+   [
+    "moov",
+    212864
+   ]
+  ],
+  "tracks": [
+   {
+    "elst_entries": 1,
+    "mdhd_timescale": 90000,
+    "handler": "vide",
+    "codec": "avc1",
+    "stts_entries": 1,
+    "stts_head": [
+     [
+      16302,
+      1500
+     ]
+    ],
+    "stts_tail": [
+     [
+      16302,
+      1500
+     ]
+    ],
+    "stts_distinct_deltas": [
+     1500
+    ],
+    "samples": 16302
+   }
+  ],
+  "mvhd": {
+   "creation": 3783335515,
+   "modification": 3783335515,
+   "timescale": 1000,
+   "duration": 271700
+  },
+  "udta_types": [
+   "meta"
+  ]
+ },
+ "3M/baseline/eye_left.mp4": {
+  "top": [
+   [
+    "ftyp",
+    32
+   ],
+   [
+    "free",
+    8
+   ],
+   [
+    "mdat",
+    17913245
+   ],
+   [
+    "moov",
+    211802
+   ]
+  ],
+  "tracks": [
+   {
+    "elst_entries": 1,
+    "mdhd_timescale": 90000,
+    "handler": "vide",
+    "codec": "avc1",
+    "stts_entries": 1,
+    "stts_head": [
+     [
+      16248,
+      1500
+     ]
+    ],
+    "stts_tail": [
+     [
+      16248,
+      1500
+     ]
+    ],
+    "stts_distinct_deltas": [
+     1500
+    ],
+    "samples": 16248
+   }
+  ],
+  "mvhd": {
+   "creation": 3783335848,
+   "modification": 3783335848,
+   "timescale": 1000,
+   "duration": 270800
+  },
+  "udta_types": [
+   "meta"
+  ]
+ },
+ "3M/baseline/eye_right.mp4": {
+  "top": [
+   [
+    "ftyp",
+    32
+   ],
+   [
+    "free",
+    8
+   ],
+   [
+    "mdat",
+    23736148
+   ],
+   [
+    "moov",
+    212119
+   ]
+  ],
+  "tracks": [
+   {
+    "elst_entries": 1,
+    "mdhd_timescale": 90000,
+    "handler": "vide",
+    "codec": "avc1",
+    "stts_entries": 1,
+    "stts_head": [
+     [
+      16249,
+      1500
+     ]
+    ],
+    "stts_tail": [
+     [
+      16249,
+      1500
+     ]
+    ],
+    "stts_distinct_deltas": [
+     1500
+    ],
+    "samples": 16249
+   }
+  ],
+  "mvhd": {
+   "creation": 3783335724,
+   "modification": 3783335724,
+   "timescale": 1000,
+   "duration": 270817
+  },
+  "udta_types": [
+   "meta"
+  ]
+ },
+ "4F/audio/eye_left.mp4": {
+  "top": [
+   [
+    "ftyp",
+    32
+   ],
+   [
+    "free",
+    8
+   ],
+   [
+    "mdat",
+    18425117
+   ],
+   [
+    "moov",
+    236132
+   ]
+  ],
+  "tracks": [
+   {
+    "elst_entries": 1,
+    "mdhd_timescale": 90000,
+    "handler": "vide",
+    "codec": "avc1",
+    "stts_entries": 1,
+    "stts_head": [
+     [
+      18090,
+      1500
+     ]
+    ],
+    "stts_tail": [
+     [
+      18090,
+      1500
+     ]
+    ],
+    "stts_distinct_deltas": [
+     1500
+    ],
+    "samples": 18090
+   }
+  ],
+  "mvhd": {
+   "creation": 3782999215,
+   "modification": 3782999215,
+   "timescale": 1000,
+   "duration": 301500
+  },
+  "udta_types": [
+   "meta"
+  ]
+ },
+ "4F/audio/eye_right.mp4": {
+  "top": [
+   [
+    "ftyp",
+    32
+   ],
+   [
+    "free",
+    8
+   ],
+   [
+    "mdat",
+    31375883
+   ],
+   [
+    "moov",
+    236357
+   ]
+  ],
+  "tracks": [
+   {
+    "elst_entries": 1,
+    "mdhd_timescale": 90000,
+    "handler": "vide",
+    "codec": "avc1",
+    "stts_entries": 1,
+    "stts_head": [
+     [
+      18091,
+      1500
+     ]
+    ],
+    "stts_tail": [
+     [
+      18091,
+      1500
+     ]
+    ],
+    "stts_distinct_deltas": [
+     1500
+    ],
+    "samples": 18091
+   }
+  ],
+  "mvhd": {
+   "creation": 3782999136,
+   "modification": 3782999136,
+   "timescale": 1000,
+   "duration": 301517
+  },
+  "udta_types": [
+   "meta"
+  ]
+ },
+ "4F/baseline/eye_left.mp4": {
+  "top": [
+   [
+    "ftyp",
+    32
+   ],
+   [
+    "free",
+    8
+   ],
+   [
+    "mdat",
+    27832499
+   ],
+   [
+    "moov",
+    234843
+   ]
+  ],
+  "tracks": [
+   {
+    "elst_entries": 1,
+    "mdhd_timescale": 90000,
+    "handler": "vide",
+    "codec": "avc1",
+    "stts_entries": 1,
+    "stts_head": [
+     [
+      18037,
+      1500
+     ]
+    ],
+    "stts_tail": [
+     [
+      18037,
+      1500
+     ]
+    ],
+    "stts_distinct_deltas": [
+     1500
+    ],
+    "samples": 18037
+   }
+  ],
+  "mvhd": {
+   "creation": 3782999429,
+   "modification": 3782999429,
+   "timescale": 1000,
+   "duration": 300617
+  },
+  "udta_types": [
+   "meta"
+  ]
+ },
+ "4F/baseline/eye_right.mp4": {
+  "top": [
+   [
+    "ftyp",
+    32
+   ],
+   [
+    "free",
+    8
+   ],
+   [
+    "mdat",
+    23969195
+   ],
+   [
+    "moov",
+    234886
+   ]
+  ],
+  "tracks": [
+   {
+    "elst_entries": 1,
+    "mdhd_timescale": 90000,
+    "handler": "vide",
+    "codec": "avc1",
+    "stts_entries": 1,
+    "stts_head": [
+     [
+      18036,
+      1500
+     ]
+    ],
+    "stts_tail": [
+     [
+      18036,
+      1500
+     ]
+    ],
+    "stts_distinct_deltas": [
+     1500
+    ],
+    "samples": 18036
+   }
+  ],
+  "mvhd": {
+   "creation": 3782999312,
+   "modification": 3782999312,
+   "timescale": 1000,
+   "duration": 300600
+  },
+  "udta_types": [
+   "meta"
+  ]
+ },
+ "4M/audio/eye_left.mp4": {
+  "top": [
+   [
+    "ftyp",
+    32
+   ],
+   [
+    "free",
+    8
+   ],
+   [
+    "mdat",
+    18394176
+   ],
+   [
+    "moov",
+    234835
+   ]
+  ],
+  "tracks": [
+   {
+    "elst_entries": 1,
+    "mdhd_timescale": 90000,
+    "handler": "vide",
+    "codec": "avc1",
+    "stts_entries": 1,
+    "stts_head": [
+     [
+      18089,
+      1500
+     ]
+    ],
+    "stts_tail": [
+     [
+      18089,
+      1500
+     ]
+    ],
+    "stts_distinct_deltas": [
+     1500
+    ],
+    "samples": 18089
+   }
+  ],
+  "mvhd": {
+   "creation": 3782997885,
+   "modification": 3782997885,
+   "timescale": 1000,
+   "duration": 301484
+  },
+  "udta_types": [
+   "meta"
+  ]
+ },
+ "4M/audio/eye_right.mp4": {
+  "top": [
+   [
+    "ftyp",
+    32
+   ],
+   [
+    "free",
+    8
+   ],
+   [
+    "mdat",
+    15222477
+   ],
+   [
+    "moov",
+    235461
+   ]
+  ],
+  "tracks": [
+   {
+    "elst_entries": 1,
+    "mdhd_timescale": 90000,
+    "handler": "vide",
+    "codec": "avc1",
+    "stts_entries": 1,
+    "stts_head": [
+     [
+      18087,
+      1500
+     ]
+    ],
+    "stts_tail": [
+     [
+      18087,
+      1500
+     ]
+    ],
+    "stts_distinct_deltas": [
+     1500
+    ],
+    "samples": 18087
+   }
+  ],
+  "mvhd": {
+   "creation": 3782995715,
+   "modification": 3782995715,
+   "timescale": 1000,
+   "duration": 301450
+  },
+  "udta_types": [
+   "meta"
+  ]
+ },
+ "4M/baseline/eye_left.mp4": {
+  "top": [
+   [
+    "ftyp",
+    32
+   ],
+   [
+    "free",
+    8
+   ],
+   [
+    "mdat",
+    19352919
+   ],
+   [
+    "moov",
+    237058
+   ]
+  ],
+  "tracks": [
+   {
+    "elst_entries": 1,
+    "mdhd_timescale": 90000,
+    "handler": "vide",
+    "codec": "avc1",
+    "stts_entries": 1,
+    "stts_head": [
+     [
+      18276,
+      1500
+     ]
+    ],
+    "stts_tail": [
+     [
+      18276,
+      1500
+     ]
+    ],
+    "stts_distinct_deltas": [
+     1500
+    ],
+    "samples": 18276
+   }
+  ],
+  "mvhd": {
+   "creation": 3782998727,
+   "modification": 3782998727,
+   "timescale": 1000,
+   "duration": 304600
+  },
+  "udta_types": [
+   "meta"
+  ]
+ },
+ "4M/baseline/eye_right.mp4": {
+  "top": [
+   [
+    "ftyp",
+    32
+   ],
+   [
+    "free",
+    8
+   ],
+   [
+    "mdat",
+    18608844
+   ],
+   [
+    "moov",
+    237962
+   ]
+  ],
+  "tracks": [
+   {
+    "elst_entries": 1,
+    "mdhd_timescale": 90000,
+    "handler": "vide",
+    "codec": "avc1",
+    "stts_entries": 1,
+    "stts_head": [
+     [
+      18276,
+      1500
+     ]
+    ],
+    "stts_tail": [
+     [
+      18276,
+      1500
+     ]
+    ],
+    "stts_distinct_deltas": [
+     1500
+    ],
+    "samples": 18276
+   }
+  ],
+  "mvhd": {
+   "creation": 3782998266,
+   "modification": 3782998266,
+   "timescale": 1000,
+   "duration": 304600
+  },
+  "udta_types": [
+   "meta"
+  ]
+ },
+ "5F/audio/eye_left.mp4": {
+  "top": [
+   [
+    "ftyp",
+    32
+   ],
+   [
+    "free",
+    8
+   ],
+   [
+    "mdat",
+    22288312
+   ],
+   [
+    "moov",
+    211835
+   ]
+  ],
+  "tracks": [
+   {
+    "elst_entries": 1,
+    "mdhd_timescale": 90000,
+    "handler": "vide",
+    "codec": "avc1",
+    "stts_entries": 1,
+    "stts_head": [
+     [
+      16285,
+      1500
+     ]
+    ],
+    "stts_tail": [
+     [
+      16285,
+      1500
+     ]
+    ],
+    "stts_distinct_deltas": [
+     1500
+    ],
+    "samples": 16285
+   }
+  ],
+  "mvhd": {
+   "creation": 3783338216,
+   "modification": 3783338216,
+   "timescale": 1000,
+   "duration": 271417
+  },
+  "udta_types": [
+   "meta"
+  ]
+ },
+ "5F/audio/eye_right.mp4": {
+  "top": [
+   [
+    "ftyp",
+    32
+   ],
+   [
+    "free",
+    8
+   ],
+   [
+    "mdat",
+    30693136
+   ],
+   [
+    "moov",
+    212511
+   ]
+  ],
+  "tracks": [
+   {
+    "elst_entries": 1,
+    "mdhd_timescale": 90000,
+    "handler": "vide",
+    "codec": "avc1",
+    "stts_entries": 1,
+    "stts_head": [
+     [
+      16285,
+      1500
+     ]
+    ],
+    "stts_tail": [
+     [
+      16285,
+      1500
+     ]
+    ],
+    "stts_distinct_deltas": [
+     1500
+    ],
+    "samples": 16285
+   }
+  ],
+  "mvhd": {
+   "creation": 3783338070,
+   "modification": 3783338070,
+   "timescale": 1000,
+   "duration": 271417
+  },
+  "udta_types": [
+   "meta"
+  ]
+ },
+ "5F/baseline/eye_left.mp4": {
+  "top": [
+   [
+    "ftyp",
+    32
+   ],
+   [
+    "free",
+    8
+   ],
+   [
+    "mdat",
+    25659249
+   ],
+   [
+    "moov",
+    211553
+   ]
+  ],
+  "tracks": [
+   {
+    "elst_entries": 1,
+    "mdhd_timescale": 90000,
+    "handler": "vide",
+    "codec": "avc1",
+    "stts_entries": 1,
+    "stts_head": [
+     [
+      16239,
+      1500
+     ]
+    ],
+    "stts_tail": [
+     [
+      16239,
+      1500
+     ]
+    ],
+    "stts_distinct_deltas": [
+     1500
+    ],
+    "samples": 16239
+   }
+  ],
+  "mvhd": {
+   "creation": 3783338576,
+   "modification": 3783338576,
+   "timescale": 1000,
+   "duration": 270650
+  },
+  "udta_types": [
+   "meta"
+  ]
+ },
+ "5F/baseline/eye_right.mp4": {
+  "top": [
+   [
+    "ftyp",
+    32
+   ],
+   [
+    "free",
+    8
+   ],
+   [
+    "mdat",
+    33500325
+   ],
+   [
+    "moov",
+    212128
+   ]
+  ],
+  "tracks": [
+   {
+    "elst_entries": 1,
+    "mdhd_timescale": 90000,
+    "handler": "vide",
+    "codec": "avc1",
+    "stts_entries": 1,
+    "stts_head": [
+     [
+      16238,
+      1500
+     ]
+    ],
+    "stts_tail": [
+     [
+      16238,
+      1500
+     ]
+    ],
+    "stts_distinct_deltas": [
+     1500
+    ],
+    "samples": 16238
+   }
+  ],
+  "mvhd": {
+   "creation": 3783338438,
+   "modification": 3783338438,
+   "timescale": 1000,
+   "duration": 270634
+  },
+  "udta_types": [
+   "meta"
+  ]
+ },
+ "5M/audio/eye_left.mp4": {
+  "top": [
+   [
+    "ftyp",
+    32
+   ],
+   [
+    "free",
+    8
+   ],
+   [
+    "mdat",
+    21709298
+   ],
+   [
+    "moov",
+    212063
+   ]
+  ],
+  "tracks": [
+   {
+    "elst_entries": 1,
+    "mdhd_timescale": 90000,
+    "handler": "vide",
+    "codec": "avc1",
+    "stts_entries": 1,
+    "stts_head": [
+     [
+      16281,
+      1500
+     ]
+    ],
+    "stts_tail": [
+     [
+      16281,
+      1500
+     ]
+    ],
+    "stts_distinct_deltas": [
+     1500
+    ],
+    "samples": 16281
+   }
+  ],
+  "mvhd": {
+   "creation": 3783337480,
+   "modification": 3783337480,
+   "timescale": 1000,
+   "duration": 271350
+  },
+  "udta_types": [
+   "meta"
+  ]
+ },
+ "5M/audio/eye_right.mp4": {
+  "top": [
+   [
+    "ftyp",
+    32
+   ],
+   [
+    "free",
+    8
+   ],
+   [
+    "mdat",
+    26237012
+   ],
+   [
+    "moov",
+    212064
+   ]
+  ],
+  "tracks": [
+   {
+    "elst_entries": 1,
+    "mdhd_timescale": 90000,
+    "handler": "vide",
+    "codec": "avc1",
+    "stts_entries": 1,
+    "stts_head": [
+     [
+      16282,
+      1500
+     ]
+    ],
+    "stts_tail": [
+     [
+      16282,
+      1500
+     ]
+    ],
+    "stts_distinct_deltas": [
+     1500
+    ],
+    "samples": 16282
+   }
+  ],
+  "mvhd": {
+   "creation": 3783336301,
+   "modification": 3783336301,
+   "timescale": 1000,
+   "duration": 271367
+  },
+  "udta_types": [
+   "meta"
+  ]
+ },
+ "5M/baseline/eye_left.mp4": {
+  "top": [
+   [
+    "ftyp",
+    32
+   ],
+   [
+    "free",
+    8
+   ],
+   [
+    "mdat",
+    16564304
+   ],
+   [
+    "moov",
+    210843
+   ]
+  ],
+  "tracks": [
+   {
+    "elst_entries": 1,
+    "mdhd_timescale": 90000,
+    "handler": "vide",
+    "codec": "avc1",
+    "stts_entries": 1,
+    "stts_head": [
+     [
+      16245,
+      1500
+     ]
+    ],
+    "stts_tail": [
+     [
+      16245,
+      1500
+     ]
+    ],
+    "stts_distinct_deltas": [
+     1500
+    ],
+    "samples": 16245
+   }
+  ],
+  "mvhd": {
+   "creation": 3783337725,
+   "modification": 3783337725,
+   "timescale": 1000,
+   "duration": 270750
+  },
+  "udta_types": [
+   "meta"
+  ]
+ },
+ "5M/baseline/eye_right.mp4": {
+  "top": [
+   [
+    "ftyp",
+    32
+   ],
+   [
+    "free",
+    8
+   ],
+   [
+    "mdat",
+    25050297
+   ],
+   [
+    "moov",
+    209990
+   ]
+  ],
+  "tracks": [
+   {
+    "elst_entries": 1,
+    "mdhd_timescale": 90000,
+    "handler": "vide",
+    "codec": "avc1",
+    "stts_entries": 1,
+    "stts_head": [
+     [
+      16244,
+      1500
+     ]
+    ],
+    "stts_tail": [
+     [
+      16244,
+      1500
+     ]
+    ],
+    "stts_distinct_deltas": [
+     1500
+    ],
+    "samples": 16244
+   }
+  ],
+  "mvhd": {
+   "creation": 3783337560,
+   "modification": 3783337560,
+   "timescale": 1000,
+   "duration": 270734
+  },
+  "udta_types": [
+   "meta"
+  ]
+ },
+ "6F/audio/eye_left.mp4": {
+  "top": [
+   [
+    "ftyp",
+    32
+   ],
+   [
+    "free",
+    8
+   ],
+   [
+    "mdat",
+    12755649
+   ],
+   [
+    "moov",
+    204670
+   ]
+  ],
+  "tracks": [
+   {
+    "elst_entries": 1,
+    "mdhd_timescale": 90000,
+    "handler": "vide",
+    "codec": "avc1",
+    "stts_entries": 1,
+    "stts_head": [
+     [
+      15680,
+      1500
+     ]
+    ],
+    "stts_tail": [
+     [
+      15680,
+      1500
+     ]
+    ],
+    "stts_distinct_deltas": [
+     1500
+    ],
+    "samples": 15680
+   }
+  ],
+  "mvhd": {
+   "creation": 3783342285,
+   "modification": 3783342285,
+   "timescale": 1000,
+   "duration": 261334
+  },
+  "udta_types": [
+   "meta"
+  ]
+ },
+ "6F/audio/eye_right.mp4": {
+  "top": [
+   [
+    "ftyp",
+    32
+   ],
+   [
+    "free",
+    8
+   ],
+   [
+    "mdat",
+    12594554
+   ],
+   [
+    "moov",
+    204806
+   ]
+  ],
+  "tracks": [
+   {
+    "elst_entries": 1,
+    "mdhd_timescale": 90000,
+    "handler": "vide",
+    "codec": "avc1",
+    "stts_entries": 1,
+    "stts_head": [
+     [
+      15680,
+      1500
+     ]
+    ],
+    "stts_tail": [
+     [
+      15680,
+      1500
+     ]
+    ],
+    "stts_distinct_deltas": [
+     1500
+    ],
+    "samples": 15680
+   }
+  ],
+  "mvhd": {
+   "creation": 3783341765,
+   "modification": 3783341765,
+   "timescale": 1000,
+   "duration": 261334
+  },
+  "udta_types": [
+   "meta"
+  ]
+ },
+ "6F/baseline/eye_left.mp4": {
+  "top": [
+   [
+    "ftyp",
+    32
+   ],
+   [
+    "free",
+    8
+   ],
+   [
+    "mdat",
+    13528885
+   ],
+   [
+    "moov",
+    204096
+   ]
+  ],
+  "tracks": [
+   {
+    "elst_entries": 1,
+    "mdhd_timescale": 90000,
+    "handler": "vide",
+    "codec": "avc1",
+    "stts_entries": 1,
+    "stts_head": [
+     [
+      15630,
+      1500
+     ]
+    ],
+    "stts_tail": [
+     [
+      15630,
+      1500
+     ]
+    ],
+    "stts_distinct_deltas": [
+     1500
+    ],
+    "samples": 15630
+   }
+  ],
+  "mvhd": {
+   "creation": 3783342497,
+   "modification": 3783342497,
+   "timescale": 1000,
+   "duration": 260500
+  },
+  "udta_types": [
+   "meta"
+  ]
+ },
+ "6F/baseline/eye_right.mp4": {
+  "top": [
+   [
+    "ftyp",
+    32
+   ],
+   [
+    "free",
+    8
+   ],
+   [
+    "mdat",
+    13458189
+   ],
+   [
+    "moov",
+    204060
+   ]
+  ],
+  "tracks": [
+   {
+    "elst_entries": 1,
+    "mdhd_timescale": 90000,
+    "handler": "vide",
+    "codec": "avc1",
+    "stts_entries": 1,
+    "stts_head": [
+     [
+      15630,
+      1500
+     ]
+    ],
+    "stts_tail": [
+     [
+      15630,
+      1500
+     ]
+    ],
+    "stts_distinct_deltas": [
+     1500
+    ],
+    "samples": 15630
+   }
+  ],
+  "mvhd": {
+   "creation": 3783342389,
+   "modification": 3783342389,
+   "timescale": 1000,
+   "duration": 260500
+  },
+  "udta_types": [
+   "meta"
+  ]
+ },
+ "6M/audio/eye_left.mp4": {
+  "top": [
+   [
+    "ftyp",
+    32
+   ],
+   [
+    "free",
+    8
+   ],
+   [
+    "mdat",
+    13972351
+   ],
+   [
+    "moov",
+    206739
+   ]
+  ],
+  "tracks": [
+   {
+    "elst_entries": 1,
+    "mdhd_timescale": 90000,
+    "handler": "vide",
+    "codec": "avc1",
+    "stts_entries": 1,
+    "stts_head": [
+     [
+      15937,
+      1500
+     ]
+    ],
+    "stts_tail": [
+     [
+      15937,
+      1500
+     ]
+    ],
+    "stts_distinct_deltas": [
+     1500
+    ],
+    "samples": 15937
+   }
+  ],
+  "mvhd": {
+   "creation": 3783339708,
+   "modification": 3783339708,
+   "timescale": 1000,
+   "duration": 265617
+  },
+  "udta_types": [
+   "meta"
+  ]
+ },
+ "6M/audio/eye_right.mp4": {
+  "top": [
+   [
+    "ftyp",
+    32
+   ],
+   [
+    "free",
+    8
+   ],
+   [
+    "mdat",
+    13113774
+   ],
+   [
+    "moov",
+    207166
+   ]
+  ],
+  "tracks": [
+   {
+    "elst_entries": 1,
+    "mdhd_timescale": 90000,
+    "handler": "vide",
+    "codec": "avc1",
+    "stts_entries": 1,
+    "stts_head": [
+     [
+      15936,
+      1500
+     ]
+    ],
+    "stts_tail": [
+     [
+      15936,
+      1500
+     ]
+    ],
+    "stts_distinct_deltas": [
+     1500
+    ],
+    "samples": 15936
+   }
+  ],
+  "mvhd": {
+   "creation": 3783339625,
+   "modification": 3783339625,
+   "timescale": 1000,
+   "duration": 265600
+  },
+  "udta_types": [
+   "meta"
+  ]
+ },
+ "6M/baseline/eye_left.mp4": {
+  "top": [
+   [
+    "ftyp",
+    32
+   ],
+   [
+    "free",
+    8
+   ],
+   [
+    "mdat",
+    13874792
+   ],
+   [
+    "moov",
+    204907
+   ]
+  ],
+  "tracks": [
+   {
+    "elst_entries": 1,
+    "mdhd_timescale": 90000,
+    "handler": "vide",
+    "codec": "avc1",
+    "stts_entries": 1,
+    "stts_head": [
+     [
+      15737,
+      1500
+     ]
+    ],
+    "stts_tail": [
+     [
+      15737,
+      1500
+     ]
+    ],
+    "stts_distinct_deltas": [
+     1500
+    ],
+    "samples": 15737
+   }
+  ],
+  "mvhd": {
+   "creation": 3783339843,
+   "modification": 3783339843,
+   "timescale": 1000,
+   "duration": 262284
+  },
+  "udta_types": [
+   "meta"
+  ]
+ },
+ "6M/baseline/eye_right.mp4": {
+  "top": [
+   [
+    "ftyp",
+    32
+   ],
+   [
+    "free",
+    8
+   ],
+   [
+    "mdat",
+    14386212
+   ],
+   [
+    "moov",
+    205107
+   ]
+  ],
+  "tracks": [
+   {
+    "elst_entries": 1,
+    "mdhd_timescale": 90000,
+    "handler": "vide",
+    "codec": "avc1",
+    "stts_entries": 1,
+    "stts_head": [
+     [
+      15737,
+      1500
+     ]
+    ],
+    "stts_tail": [
+     [
+      15737,
+      1500
+     ]
+    ],
+    "stts_distinct_deltas": [
+     1500
+    ],
+    "samples": 15737
+   }
+  ],
+  "mvhd": {
+   "creation": 3783339779,
+   "modification": 3783339779,
+   "timescale": 1000,
+   "duration": 262284
+  },
+  "udta_types": [
+   "meta"
+  ]
+ },
+ "7F/audio/eye_left.mp4": {
+  "top": [
+   [
+    "ftyp",
+    32
+   ],
+   [
+    "free",
+    8
+   ],
+   [
+    "mdat",
+    17077125
+   ],
+   [
+    "moov",
+    205050
+   ]
+  ],
+  "tracks": [
+   {
+    "elst_entries": 1,
+    "mdhd_timescale": 90000,
+    "handler": "vide",
+    "codec": "avc1",
+    "stts_entries": 1,
+    "stts_head": [
+     [
+      15696,
+      1500
+     ]
+    ],
+    "stts_tail": [
+     [
+      15696,
+      1500
+     ]
+    ],
+    "stts_distinct_deltas": [
+     1500
+    ],
+    "samples": 15696
+   }
+  ],
+  "mvhd": {
+   "creation": 3783342849,
+   "modification": 3783342849,
+   "timescale": 1000,
+   "duration": 261600
+  },
+  "udta_types": [
+   "meta"
+  ]
+ },
+ "7F/audio/eye_right.mp4": {
+  "top": [
+   [
+    "ftyp",
+    32
+   ],
+   [
+    "free",
+    8
+   ],
+   [
+    "mdat",
+    29052952
+   ],
+   [
+    "moov",
+    205214
+   ]
+  ],
+  "tracks": [
+   {
+    "elst_entries": 1,
+    "mdhd_timescale": 90000,
+    "handler": "vide",
+    "codec": "avc1",
+    "stts_entries": 1,
+    "stts_head": [
+     [
+      15696,
+      1500
+     ]
+    ],
+    "stts_tail": [
+     [
+      15696,
+      1500
+     ]
+    ],
+    "stts_distinct_deltas": [
+     1500
+    ],
+    "samples": 15696
+   }
+  ],
+  "mvhd": {
+   "creation": 3783342645,
+   "modification": 3783342645,
+   "timescale": 1000,
+   "duration": 261600
+  },
+  "udta_types": [
+   "meta"
+  ]
+ },
+ "7F/baseline/eye_left.mp4": {
+  "top": [
+   [
+    "ftyp",
+    32
+   ],
+   [
+    "free",
+    8
+   ],
+   [
+    "mdat",
+    13783952
+   ],
+   [
+    "moov",
+    203968
+   ]
+  ],
+  "tracks": [
+   {
+    "elst_entries": 1,
+    "mdhd_timescale": 90000,
+    "handler": "vide",
+    "codec": "avc1",
+    "stts_entries": 1,
+    "stts_head": [
+     [
+      15618,
+      1500
+     ]
+    ],
+    "stts_tail": [
+     [
+      15618,
+      1500
+     ]
+    ],
+    "stts_distinct_deltas": [
+     1500
+    ],
+    "samples": 15618
+   }
+  ],
+  "mvhd": {
+   "creation": 3783343258,
+   "modification": 3783343258,
+   "timescale": 1000,
+   "duration": 260300
+  },
+  "udta_types": [
+   "meta"
+  ]
+ },
+ "7F/baseline/eye_right.mp4": {
+  "top": [
+   [
+    "ftyp",
+    32
+   ],
+   [
+    "free",
+    8
+   ],
+   [
+    "mdat",
+    25864168
+   ],
+   [
+    "moov",
+    204121
+   ]
+  ],
+  "tracks": [
+   {
+    "elst_entries": 1,
+    "mdhd_timescale": 90000,
+    "handler": "vide",
+    "codec": "avc1",
+    "stts_entries": 1,
+    "stts_head": [
+     [
+      15619,
+      1500
+     ]
+    ],
+    "stts_tail": [
+     [
+      15619,
+      1500
+     ]
+    ],
+    "stts_distinct_deltas": [
+     1500
+    ],
+    "samples": 15619
+   }
+  ],
+  "mvhd": {
+   "creation": 3783343060,
+   "modification": 3783343060,
+   "timescale": 1000,
+   "duration": 260317
+  },
+  "udta_types": [
+   "meta"
+  ]
+ },
+ "7M/audio/eye_left.mp4": {
+  "top": [
+   [
+    "ftyp",
+    32
+   ],
+   [
+    "free",
+    8
+   ],
+   [
+    "mdat",
+    11381740
+   ],
+   [
+    "moov",
+    207982
+   ]
+  ],
+  "tracks": [
+   {
+    "elst_entries": 1,
+    "mdhd_timescale": 90000,
+    "handler": "vide",
+    "codec": "avc1",
+    "stts_entries": 1,
+    "stts_head": [
+     [
+      15944,
+      1500
+     ]
+    ],
+    "stts_tail": [
+     [
+      15944,
+      1500
+     ]
+    ],
+    "stts_distinct_deltas": [
+     1500
+    ],
+    "samples": 15944
+   }
+  ],
+  "mvhd": {
+   "creation": 3783343852,
+   "modification": 3783343852,
+   "timescale": 1000,
+   "duration": 265734
+  },
+  "udta_types": [
+   "meta"
+  ]
+ },
+ "7M/audio/eye_right.mp4": {
+  "top": [
+   [
+    "ftyp",
+    32
+   ],
+   [
+    "free",
+    8
+   ],
+   [
+    "mdat",
+    9964897
+   ],
+   [
+    "moov",
+    208142
+   ]
+  ],
+  "tracks": [
+   {
+    "elst_entries": 1,
+    "mdhd_timescale": 90000,
+    "handler": "vide",
+    "codec": "avc1",
+    "stts_entries": 1,
+    "stts_head": [
+     [
+      15944,
+      1500
+     ]
+    ],
+    "stts_tail": [
+     [
+      15944,
+      1500
+     ]
+    ],
+    "stts_distinct_deltas": [
+     1500
+    ],
+    "samples": 15944
+   }
+  ],
+  "mvhd": {
+   "creation": 3783343370,
+   "modification": 3783343370,
+   "timescale": 1000,
+   "duration": 265734
+  },
+  "udta_types": [
+   "meta"
+  ]
+ },
+ "7M/baseline/eye_left.mp4": {
+  "top": [
+   [
+    "ftyp",
+    32
+   ],
+   [
+    "free",
+    8
+   ],
+   [
+    "mdat",
+    11798486
+   ],
+   [
+    "moov",
+    203720
+   ]
+  ],
+  "tracks": [
+   {
+    "elst_entries": 1,
+    "mdhd_timescale": 90000,
+    "handler": "vide",
+    "codec": "avc1",
+    "stts_entries": 1,
+    "stts_head": [
+     [
+      15622,
+      1500
+     ]
+    ],
+    "stts_tail": [
+     [
+      15622,
+      1500
+     ]
+    ],
+    "stts_distinct_deltas": [
+     1500
+    ],
+    "samples": 15622
+   }
+  ],
+  "mvhd": {
+   "creation": 3783343738,
+   "modification": 3783343738,
+   "timescale": 1000,
+   "duration": 260367
+  },
+  "udta_types": [
+   "meta"
+  ]
+ },
+ "7M/baseline/eye_right.mp4": {
+  "top": [
+   [
+    "ftyp",
+    32
+   ],
+   [
+    "free",
+    8
+   ],
+   [
+    "mdat",
+    10848205
+   ],
+   [
+    "moov",
+    203812
+   ]
+  ],
+  "tracks": [
+   {
+    "elst_entries": 1,
+    "mdhd_timescale": 90000,
+    "handler": "vide",
+    "codec": "avc1",
+    "stts_entries": 1,
+    "stts_head": [
+     [
+      15622,
+      1500
+     ]
+    ],
+    "stts_tail": [
+     [
+      15622,
+      1500
+     ]
+    ],
+    "stts_distinct_deltas": [
+     1500
+    ],
+    "samples": 15622
+   }
+  ],
+  "mvhd": {
+   "creation": 3783343554,
+   "modification": 3783343554,
+   "timescale": 1000,
+   "duration": 260367
+  },
+  "udta_types": [
+   "meta"
+  ]
+ },
+ "8F/audio/eye_left.mp4": {
+  "top": [
+   [
+    "ftyp",
+    32
+   ],
+   [
+    "free",
+    8
+   ],
+   [
+    "mdat",
+    14452581
+   ],
+   [
+    "moov",
+    203952
+   ]
+  ],
+  "tracks": [
+   {
+    "elst_entries": 1,
+    "mdhd_timescale": 90000,
+    "handler": "vide",
+    "codec": "avc1",
+    "stts_entries": 1,
+    "stts_head": [
+     [
+      15694,
+      1500
+     ]
+    ],
+    "stts_tail": [
+     [
+      15694,
+      1500
+     ]
+    ],
+    "stts_distinct_deltas": [
+     1500
+    ],
+    "samples": 15694
+   }
+  ],
+  "mvhd": {
+   "creation": 3783345335,
+   "modification": 3783345335,
+   "timescale": 1000,
+   "duration": 261567
+  },
+  "udta_types": [
+   "meta"
+  ]
+ },
+ "8F/audio/eye_right.mp4": {
+  "top": [
+   [
+    "ftyp",
+    32
+   ],
+   [
+    "free",
+    8
+   ],
+   [
+    "mdat",
+    18191749
+   ],
+   [
+    "moov",
+    204684
+   ]
+  ],
+  "tracks": [
+   {
+    "elst_entries": 1,
+    "mdhd_timescale": 90000,
+    "handler": "vide",
+    "codec": "avc1",
+    "stts_entries": 1,
+    "stts_head": [
+     [
+      15694,
+      1500
+     ]
+    ],
+    "stts_tail": [
+     [
+      15694,
+      1500
+     ]
+    ],
+    "stts_distinct_deltas": [
+     1500
+    ],
+    "samples": 15694
+   }
+  ],
+  "mvhd": {
+   "creation": 3783345133,
+   "modification": 3783345133,
+   "timescale": 1000,
+   "duration": 261567
+  },
+  "udta_types": [
+   "meta"
+  ]
+ },
+ "8F/baseline/eye_left.mp4": {
+  "top": [
+   [
+    "ftyp",
+    32
+   ],
+   [
+    "free",
+    8
+   ],
+   [
+    "mdat",
+    14218484
+   ],
+   [
+    "moov",
+    203309
+   ]
+  ],
+  "tracks": [
+   {
+    "elst_entries": 1,
+    "mdhd_timescale": 90000,
+    "handler": "vide",
+    "codec": "avc1",
+    "stts_entries": 1,
+    "stts_head": [
+     [
+      15627,
+      1500
+     ]
+    ],
+    "stts_tail": [
+     [
+      15627,
+      1500
+     ]
+    ],
+    "stts_distinct_deltas": [
+     1500
+    ],
+    "samples": 15627
+   }
+  ],
+  "mvhd": {
+   "creation": 3783345779,
+   "modification": 3783345779,
+   "timescale": 1000,
+   "duration": 260450
+  },
+  "udta_types": [
+   "meta"
+  ]
+ },
+ "8F/baseline/eye_right.mp4": {
+  "top": [
+   [
+    "ftyp",
+    32
+   ],
+   [
+    "free",
+    8
+   ],
+   [
+    "mdat",
+    19205728
+   ],
+   [
+    "moov",
+    203180
+   ]
+  ],
+  "tracks": [
+   {
+    "elst_entries": 1,
+    "mdhd_timescale": 90000,
+    "handler": "vide",
+    "codec": "avc1",
+    "stts_entries": 1,
+    "stts_head": [
+     [
+      15626,
+      1500
+     ]
+    ],
+    "stts_tail": [
+     [
+      15626,
+      1500
+     ]
+    ],
+    "stts_distinct_deltas": [
+     1500
+    ],
+    "samples": 15626
+   }
+  ],
+  "mvhd": {
+   "creation": 3783345552,
+   "modification": 3783345552,
+   "timescale": 1000,
+   "duration": 260434
+  },
+  "udta_types": [
+   "meta"
+  ]
+ },
+ "8M/audio/eye_left.mp4": {
+  "top": [
+   [
+    "ftyp",
+    32
+   ],
+   [
+    "free",
+    8
+   ],
+   [
+    "mdat",
+    20392937
+   ],
+   [
+    "moov",
+    205431
+   ]
+  ],
+  "tracks": [
+   {
+    "elst_entries": 1,
+    "mdhd_timescale": 90000,
+    "handler": "vide",
+    "codec": "avc1",
+    "stts_entries": 1,
+    "stts_head": [
+     [
+      15721,
+      1500
+     ]
+    ],
+    "stts_tail": [
+     [
+      15721,
+      1500
+     ]
+    ],
+    "stts_distinct_deltas": [
+     1500
+    ],
+    "samples": 15721
+   }
+  ],
+  "mvhd": {
+   "creation": 3783344390,
+   "modification": 3783344390,
+   "timescale": 1000,
+   "duration": 262017
+  },
+  "udta_types": [
+   "meta"
+  ]
+ },
+ "8M/audio/eye_right.mp4": {
+  "top": [
+   [
+    "ftyp",
+    32
+   ],
+   [
+    "free",
+    8
+   ],
+   [
+    "mdat",
+    17597306
+   ],
+   [
+    "moov",
+    205391
+   ]
+  ],
+  "tracks": [
+   {
+    "elst_entries": 1,
+    "mdhd_timescale": 90000,
+    "handler": "vide",
+    "codec": "avc1",
+    "stts_entries": 1,
+    "stts_head": [
+     [
+      15721,
+      1500
+     ]
+    ],
+    "stts_tail": [
+     [
+      15721,
+      1500
+     ]
+    ],
+    "stts_distinct_deltas": [
+     1500
+    ],
+    "samples": 15721
+   }
+  ],
+  "mvhd": {
+   "creation": 3783344096,
+   "modification": 3783344096,
+   "timescale": 1000,
+   "duration": 262017
+  },
+  "udta_types": [
+   "meta"
+  ]
+ },
+ "8M/baseline/eye_left.mp4": {
+  "top": [
+   [
+    "ftyp",
+    32
+   ],
+   [
+    "free",
+    8
+   ],
+   [
+    "mdat",
+    19541873
+   ],
+   [
+    "moov",
+    199301
+   ]
+  ],
+  "tracks": [
+   {
+    "elst_entries": 1,
+    "mdhd_timescale": 90000,
+    "handler": "vide",
+    "codec": "avc1",
+    "stts_entries": 1,
+    "stts_head": [
+     [
+      15251,
+      1500
+     ]
+    ],
+    "stts_tail": [
+     [
+      15251,
+      1500
+     ]
+    ],
+    "stts_distinct_deltas": [
+     1500
+    ],
+    "samples": 15251
+   }
+  ],
+  "mvhd": {
+   "creation": 3783344844,
+   "modification": 3783344844,
+   "timescale": 1000,
+   "duration": 254184
+  },
+  "udta_types": [
+   "meta"
+  ]
+ },
+ "8M/baseline/eye_right.mp4": {
+  "top": [
+   [
+    "ftyp",
+    32
+   ],
+   [
+    "free",
+    8
+   ],
+   [
+    "mdat",
+    17015011
+   ],
+   [
+    "moov",
+    199240
+   ]
+  ],
+  "tracks": [
+   {
+    "elst_entries": 1,
+    "mdhd_timescale": 90000,
+    "handler": "vide",
+    "codec": "avc1",
+    "stts_entries": 1,
+    "stts_head": [
+     [
+      15250,
+      1500
+     ]
+    ],
+    "stts_tail": [
+     [
+      15250,
+      1500
+     ]
+    ],
+    "stts_distinct_deltas": [
+     1500
+    ],
+    "samples": 15250
+   }
+  ],
+  "mvhd": {
+   "creation": 3783344619,
+   "modification": 3783344619,
+   "timescale": 1000,
+   "duration": 254167
+  },
+  "udta_types": [
+   "meta"
+  ]
+ },
+ "9F/audio/eye_left.mp4": {
+  "top": [
+   [
+    "ftyp",
+    32
+   ],
+   [
+    "free",
+    8
+   ],
+   [
+    "mdat",
+    13990843
+   ],
+   [
+    "moov",
+    204401
+   ]
+  ],
+  "tracks": [
+   {
+    "elst_entries": 1,
+    "mdhd_timescale": 90000,
+    "handler": "vide",
+    "codec": "avc1",
+    "stts_entries": 1,
+    "stts_head": [
+     [
+      15715,
+      1500
+     ]
+    ],
+    "stts_tail": [
+     [
+      15715,
+      1500
+     ]
+    ],
+    "stts_distinct_deltas": [
+     1500
+    ],
+    "samples": 15715
+   }
+  ],
+  "mvhd": {
+   "creation": 3783346348,
+   "modification": 3783346348,
+   "timescale": 1000,
+   "duration": 261917
+  },
+  "udta_types": [
+   "meta"
+  ]
+ },
+ "9F/audio/eye_right.mp4": {
+  "top": [
+   [
+    "ftyp",
+    32
+   ],
+   [
+    "free",
+    8
+   ],
+   [
+    "mdat",
+    15846705
+   ],
+   [
+    "moov",
+    204770
+   ]
+  ],
+  "tracks": [
+   {
+    "elst_entries": 1,
+    "mdhd_timescale": 90000,
+    "handler": "vide",
+    "codec": "avc1",
+    "stts_entries": 1,
+    "stts_head": [
+     [
+      15716,
+      1500
+     ]
+    ],
+    "stts_tail": [
+     [
+      15716,
+      1500
+     ]
+    ],
+    "stts_distinct_deltas": [
+     1500
+    ],
+    "samples": 15716
+   }
+  ],
+  "mvhd": {
+   "creation": 3783346064,
+   "modification": 3783346064,
+   "timescale": 1000,
+   "duration": 261934
+  },
+  "udta_types": [
+   "meta"
+  ]
+ },
+ "9F/baseline/eye_left.mp4": {
+  "top": [
+   [
+    "ftyp",
+    32
+   ],
+   [
+    "free",
+    8
+   ],
+   [
+    "mdat",
+    15463174
+   ],
+   [
+    "moov",
+    203731
+   ]
+  ],
+  "tracks": [
+   {
+    "elst_entries": 1,
+    "mdhd_timescale": 90000,
+    "handler": "vide",
+    "codec": "avc1",
+    "stts_entries": 1,
+    "stts_head": [
+     [
+      15653,
+      1500
+     ]
+    ],
+    "stts_tail": [
+     [
+      15653,
+      1500
+     ]
+    ],
+    "stts_distinct_deltas": [
+     1500
+    ],
+    "samples": 15653
+   }
+  ],
+  "mvhd": {
+   "creation": 3783346588,
+   "modification": 3783346588,
+   "timescale": 1000,
+   "duration": 260884
+  },
+  "udta_types": [
+   "meta"
+  ]
+ },
+ "9F/baseline/eye_right.mp4": {
+  "top": [
+   [
+    "ftyp",
+    32
+   ],
+   [
+    "free",
+    8
+   ],
+   [
+    "mdat",
+    17574345
+   ],
+   [
+    "moov",
+    203779
+   ]
+  ],
+  "tracks": [
+   {
+    "elst_entries": 1,
+    "mdhd_timescale": 90000,
+    "handler": "vide",
+    "codec": "avc1",
+    "stts_entries": 1,
+    "stts_head": [
+     [
+      15653,
+      1500
+     ]
+    ],
+    "stts_tail": [
+     [
+      15653,
+      1500
+     ]
+    ],
+    "stts_distinct_deltas": [
+     1500
+    ],
+    "samples": 15653
+   }
+  ],
+  "mvhd": {
+   "creation": 3783346461,
+   "modification": 3783346461,
+   "timescale": 1000,
+   "duration": 260884
+  },
+  "udta_types": [
+   "meta"
+  ]
+ },
+ "9M/audio/eye_left.mp4": {
+  "top": [
+   [
+    "ftyp",
+    32
+   ],
+   [
+    "free",
+    8
+   ],
+   [
+    "mdat",
+    11708473
+   ],
+   [
+    "moov",
+    213432
+   ]
+  ],
+  "tracks": [
+   {
+    "elst_entries": 1,
+    "mdhd_timescale": 90000,
+    "handler": "vide",
+    "codec": "avc1",
+    "stts_entries": 1,
+    "stts_head": [
+     [
+      16350,
+      1500
+     ]
+    ],
+    "stts_tail": [
+     [
+      16350,
+      1500
+     ]
+    ],
+    "stts_distinct_deltas": [
+     1500
+    ],
+    "samples": 16350
+   }
+  ],
+  "mvhd": {
+   "creation": 3783341031,
+   "modification": 3783341031,
+   "timescale": 1000,
+   "duration": 272500
+  },
+  "udta_types": [
+   "meta"
+  ]
+ },
+ "9M/audio/eye_right.mp4": {
+  "top": [
+   [
+    "ftyp",
+    32
+   ],
+   [
+    "free",
+    8
+   ],
+   [
+    "mdat",
+    20001975
+   ],
+   [
+    "moov",
+    213529
+   ]
+  ],
+  "tracks": [
+   {
+    "elst_entries": 1,
+    "mdhd_timescale": 90000,
+    "handler": "vide",
+    "codec": "avc1",
+    "stts_entries": 1,
+    "stts_head": [
+     [
+      16351,
+      1500
+     ]
+    ],
+    "stts_tail": [
+     [
+      16351,
+      1500
+     ]
+    ],
+    "stts_distinct_deltas": [
+     1500
+    ],
+    "samples": 16351
+   }
+  ],
+  "mvhd": {
+   "creation": 3783340942,
+   "modification": 3783340942,
+   "timescale": 1000,
+   "duration": 272517
+  },
+  "udta_types": [
+   "meta"
+  ]
+ },
+ "9M/baseline/eye_left.mp4": {
+  "top": [
+   [
+    "ftyp",
+    32
+   ],
+   [
+    "free",
+    8
+   ],
+   [
+    "mdat",
+    14108305
+   ],
+   [
+    "moov",
+    211598
+   ]
+  ],
+  "tracks": [
+   {
+    "elst_entries": 1,
+    "mdhd_timescale": 90000,
+    "handler": "vide",
+    "codec": "avc1",
+    "stts_entries": 1,
+    "stts_head": [
+     [
+      16232,
+      1500
+     ]
+    ],
+    "stts_tail": [
+     [
+      16232,
+      1500
+     ]
+    ],
+    "stts_distinct_deltas": [
+     1500
+    ],
+    "samples": 16232
+   }
+  ],
+  "mvhd": {
+   "creation": 3783341179,
+   "modification": 3783341179,
+   "timescale": 1000,
+   "duration": 270534
+  },
+  "udta_types": [
+   "meta"
+  ]
+ },
+ "9M/baseline/eye_right.mp4": {
+  "top": [
+   [
+    "ftyp",
+    32
+   ],
+   [
+    "free",
+    8
+   ],
+   [
+    "mdat",
+    20567947
+   ],
+   [
+    "moov",
+    211946
+   ]
+  ],
+  "tracks": [
+   {
+    "elst_entries": 1,
+    "mdhd_timescale": 90000,
+    "handler": "vide",
+    "codec": "avc1",
+    "stts_entries": 1,
+    "stts_head": [
+     [
+      16232,
+      1500
+     ]
+    ],
+    "stts_tail": [
+     [
+      16232,
+      1500
+     ]
+    ],
+    "stts_distinct_deltas": [
+     1500
+    ],
+    "samples": 16232
+   }
+  ],
+  "mvhd": {
+   "creation": 3783341100,
+   "modification": 3783341100,
+   "timescale": 1000,
+   "duration": 270534
+  },
+  "udta_types": [
+   "meta"
+  ]
+ }
+}

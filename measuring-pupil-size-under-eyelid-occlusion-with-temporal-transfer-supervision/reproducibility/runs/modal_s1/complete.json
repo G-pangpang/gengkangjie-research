@@ -1,0 +1,20 @@
+{
+ "arm": "modal",
+ "seed": 1,
+ "cfg": {
+  "steps": 30000,
+  "batch": 16,
+  "lr": 0.0002,
+  "wd": 0.0001,
+  "warmup": 1000,
+  "eval_every": 3000,
+  "tau": 2.0,
+  "workers": 6
+ },
+ "best_score": 52.83581699061167,
+ "best_step": 9000,
+ "seconds": 1488.327335357666,
+ "code_sha256": "1d7c98fd918790e060959d93c817cfc71f639a1ad2a7460449f677917cddfec9",
+ "best_sha256": "93ff77ac29bf4bd519be289a83488966c58e68cbfb94c37e7e6458071824887c",
+ "last_sha256": "e2a468e938b27ced5742d5e5c75142ed39f3585d2a3596f05bed37f8cc6a4418"
+}

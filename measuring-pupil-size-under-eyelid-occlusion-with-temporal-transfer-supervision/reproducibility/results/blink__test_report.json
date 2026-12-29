@@ -1,0 +1,32 @@
+{
+ "D1": {
+  "pass_": true,
+  "p_req": {
+   "label": 2,
+   "pure": 10,
+   "modal": 3,
+   "cond": 10,
+   "synth": 1,
+   "ellseg_zeroshot": 1,
+   "ellseg_clean": 2,
+   "ellseg_tts": 1,
+   "tts": 1,
+   "tts_only": 1
+  }
+ },
+ "D2_vs_pure": {
+  "pass_": true,
+  "tts": 3.8860966629452176,
+  "other": 20.655482292175293,
+  "subjects_lower": "6/6"
+ },
+ "D2_vs_label": {
+  "pass_": true,
+  "tts": 3.8860966629452176,
+  "other": 18.695249557495117,
+  "subjects_lower": "6/6"
+ },
+ "D2": {
+  "pass_": true
+ }
+}

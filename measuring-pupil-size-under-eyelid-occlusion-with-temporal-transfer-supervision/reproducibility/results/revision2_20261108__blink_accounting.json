@@ -1,0 +1,77 @@
+{
+ "per_subject": {
+  "3": {
+   "rows": 53580,
+   "nonclosed": 52224,
+   "closed_runs": 199,
+   "qualifying_episodes": 190,
+   "rows_kept": 1969,
+   "pct_of_nonclosed": 3.770297181372549,
+   "ms_per_closed_run": 164.9078726968174,
+   "ms_per_qualifying_episode_old": 172.71929824561403
+  },
+  "6": {
+   "rows": 48652,
+   "nonclosed": 47546,
+   "closed_runs": 168,
+   "qualifying_episodes": 150,
+   "rows_kept": 1667,
+   "pct_of_nonclosed": 3.506078324149245,
+   "ms_per_closed_run": 165.37698412698413,
+   "ms_per_qualifying_episode_old": 185.22222222222223
+  },
+  "9": {
+   "rows": 22625,
+   "nonclosed": 22205,
+   "closed_runs": 64,
+   "qualifying_episodes": 57,
+   "rows_kept": 592,
+   "pct_of_nonclosed": 2.666066201306012,
+   "ms_per_closed_run": 154.16666666666666,
+   "ms_per_qualifying_episode_old": 173.09941520467837
+  },
+  "12": {
+   "rows": 51750,
+   "nonclosed": 48842,
+   "closed_runs": 402,
+   "qualifying_episodes": 385,
+   "rows_kept": 3986,
+   "pct_of_nonclosed": 8.16100896769174,
+   "ms_per_closed_run": 165.25704809286898,
+   "ms_per_qualifying_episode_old": 172.55411255411255
+  },
+  "16": {
+   "rows": 44107,
+   "nonclosed": 42268,
+   "closed_runs": 499,
+   "qualifying_episodes": 438,
+   "rows_kept": 4956,
+   "pct_of_nonclosed": 11.725182170909434,
+   "ms_per_closed_run": 165.5310621242485,
+   "ms_per_qualifying_episode_old": 188.58447488584477
+  },
+  "19": {
+   "rows": 53910,
+   "nonclosed": 52568,
+   "closed_runs": 234,
+   "qualifying_episodes": 210,
+   "rows_kept": 2191,
+   "pct_of_nonclosed": 4.167934865317304,
+   "ms_per_closed_run": 156.05413105413106,
+   "ms_per_qualifying_episode_old": 173.88888888888889
+  }
+ },
+ "summary": {
+  "pct_of_nonclosed": 5.666094618457714,
+  "ms_per_closed_run": 161.8822941269528,
+  "ms_per_qualifying_episode_old": 177.67806866689344,
+  "closed_runs": 1566,
+  "qualifying_episodes": 1430,
+  "max_ms_per_closed_run": 166.66666666666666,
+  "inside_episodes_registered": {
+   "pct": 2.0358186728621708,
+   "ms_per_episode": 64.81479001918801
+  },
+  "rule": "each non-closed row counted once, by its distance to the nearest closed row; kept by 17 ms padding but removed by 100 ms padding: 2 <= d <= 6"
+ }
+}

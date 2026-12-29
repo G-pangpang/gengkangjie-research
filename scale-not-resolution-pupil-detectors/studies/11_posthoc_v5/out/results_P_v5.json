@@ -1,0 +1,1277 @@
+{
+ "note": "POST HOC re-scoring of P (criteria of 协议_P.md, written 2026-12-08) without the self-recorded cameras. The images had been scored before and the P results with own cameras were known; this is not a new test. MR-NIRP/IMVIA units are frames (>=1 visible eye; M1 within 0.1 x major of either visible eye; diameter ratio against the nearest visible eye).",
+ "v5_public5": {
+  "results": {
+   "all": {
+    "n": 1408,
+    "bins": [
+     {
+      "px": "8-10",
+      "n": 176,
+      "clusters": 12,
+      "devices": {
+       "pupilext": 176
+      },
+      "ellseg": 86.4,
+      "ellseg_ci": [
+       80.1,
+       92.4
+      ],
+      "deepvog": 0.0,
+      "diff": 86.4,
+      "diff_ci": [
+       80.1,
+       92.4
+      ],
+      "diam_ratio_median": 1.033,
+      "diam_within10": 84.1
+     },
+     {
+      "px": "10-13",
+      "n": 54,
+      "clusters": 9,
+      "devices": {
+       "pupilext": 54
+      },
+      "ellseg": 100.0,
+      "ellseg_ci": [
+       100.0,
+       100.0
+      ],
+      "deepvog": 0.0,
+      "diff": 100.0,
+      "diff_ci": [
+       100.0,
+       100.0
+      ],
+      "diam_ratio_median": 1.005,
+      "diam_within10": 100.0
+     },
+     {
+      "px": "16-20",
+      "n": 33,
+      "clusters": 19,
+      "devices": {
+       "aria": 5,
+       "aria2": 8,
+       "pupilext": 9,
+       "spectrosense": 11
+      },
+      "ellseg": 93.9,
+      "ellseg_ci": [
+       83.9,
+       100.0
+      ],
+      "deepvog": 57.6,
+      "diff": 36.4,
+      "diff_ci": [
+       8.0,
+       62.8
+      ],
+      "diam_ratio_median": 0.975,
+      "diam_within10": 81.8
+     },
+     {
+      "px": "20-26",
+      "n": 140,
+      "clusters": 59,
+      "devices": {
+       "apure": 4,
+       "aria": 49,
+       "aria2": 39,
+       "pupilext": 17,
+       "spectrosense": 31
+      },
+      "ellseg": 96.4,
+      "ellseg_ci": [
+       93.5,
+       99.2
+      ],
+      "deepvog": 80.7,
+      "diff": 15.7,
+      "diff_ci": [
+       1.7,
+       33.1
+      ],
+      "diam_ratio_median": 0.956,
+      "diam_within10": 85.0
+     },
+     {
+      "px": "26-34",
+      "n": 254,
+      "clusters": 88,
+      "devices": {
+       "apure": 54,
+       "aria": 65,
+       "aria2": 78,
+       "spectrosense": 57
+      },
+      "ellseg": 98.4,
+      "ellseg_ci": [
+       96.6,
+       99.6
+      ],
+      "deepvog": 94.9,
+      "diff": 3.5,
+      "diff_ci": [
+       0.4,
+       7.2
+      ],
+      "diam_ratio_median": 0.965,
+      "diam_within10": 88.2
+     },
+     {
+      "px": "34-44",
+      "n": 303,
+      "clusters": 94,
+      "devices": {
+       "apure": 131,
+       "aria": 69,
+       "aria2": 43,
+       "spectrosense": 60
+      },
+      "ellseg": 98.3,
+      "ellseg_ci": [
+       96.4,
+       99.7
+      ],
+      "deepvog": 96.4,
+      "diff": 2.0,
+      "diff_ci": [
+       0.0,
+       4.6
+      ],
+      "diam_ratio_median": 1.004,
+      "diam_within10": 94.4
+     },
+     {
+      "px": "44-60",
+      "n": 264,
+      "clusters": 90,
+      "devices": {
+       "apure": 97,
+       "aria": 47,
+       "aria2": 54,
+       "spectrosense": 66
+      },
+      "ellseg": 96.2,
+      "ellseg_ci": [
+       93.4,
+       98.4
+      ],
+      "deepvog": 97.0,
+      "diff": -0.8,
+      "diff_ci": [
+       -2.0,
+       0.0
+      ],
+      "diam_ratio_median": 0.997,
+      "diam_within10": 94.7
+     },
+     {
+      "px": "60-200",
+      "n": 183,
+      "clusters": 59,
+      "devices": {
+       "apure": 74,
+       "aria": 29,
+       "aria2": 21,
+       "spectrosense": 59
+      },
+      "ellseg": 97.8,
+      "ellseg_ci": [
+       95.1,
+       99.5
+      ],
+      "deepvog": 97.8,
+      "diff": 0.0,
+      "diff_ci": [
+       -1.6,
+       1.6
+      ],
+      "diam_ratio_median": 1.007,
+      "diam_within10": 96.2
+     }
+    ],
+    "per_device": {
+     "apure": {
+      "n": 360,
+      "footprint_median": 43.3,
+      "ellseg": 100.0,
+      "deepvog": 100.0
+     },
+     "aria": {
+      "n": 264,
+      "footprint_median": 36.3,
+      "ellseg": 95.5,
+      "deepvog": 90.9
+     },
+     "aria2": {
+      "n": 243,
+      "footprint_median": 32.9,
+      "ellseg": 93.4,
+      "deepvog": 90.9
+     },
+     "pupilext": {
+      "n": 256,
+      "footprint_median": 9.8,
+      "ellseg": 90.6,
+      "deepvog": 0.8
+     },
+     "spectrosense": {
+      "n": 285,
+      "footprint_median": 41.4,
+      "ellseg": 99.3,
+      "deepvog": 97.5
+     }
+    }
+   },
+   "openeds": {
+    "n": 1408,
+    "bins": [
+     {
+      "px": "8-10",
+      "n": 176,
+      "clusters": 12,
+      "devices": {
+       "pupilext": 176
+      },
+      "ellseg": 0.0,
+      "ellseg_ci": [
+       0.0,
+       0.0
+      ],
+      "deepvog": 0.0,
+      "diff": 0.0,
+      "diff_ci": [
+       0.0,
+       0.0
+      ],
+      "diam_ratio_median": 3.482,
+      "diam_within10": 0.0
+     },
+     {
+      "px": "10-13",
+      "n": 54,
+      "clusters": 9,
+      "devices": {
+       "pupilext": 54
+      },
+      "ellseg": 0.0,
+      "ellseg_ci": [
+       0.0,
+       0.0
+      ],
+      "deepvog": 0.0,
+      "diff": 0.0,
+      "diff_ci": [
+       0.0,
+       0.0
+      ],
+      "diam_ratio_median": 3.178,
+      "diam_within10": 0.0
+     },
+     {
+      "px": "16-20",
+      "n": 33,
+      "clusters": 19,
+      "devices": {
+       "aria": 5,
+       "aria2": 8,
+       "pupilext": 9,
+       "spectrosense": 11
+      },
+      "ellseg": 72.7,
+      "ellseg_ci": [
+       56.7,
+       86.2
+      ],
+      "deepvog": 57.6,
+      "diff": 15.2,
+      "diff_ci": [
+       -17.2,
+       44.2
+      ],
+      "diam_ratio_median": 1.049,
+      "diam_within10": 69.7
+     },
+     {
+      "px": "20-26",
+      "n": 140,
+      "clusters": 59,
+      "devices": {
+       "apure": 4,
+       "aria": 49,
+       "aria2": 39,
+       "pupilext": 17,
+       "spectrosense": 31
+      },
+      "ellseg": 81.4,
+      "ellseg_ci": [
+       74.2,
+       87.9
+      ],
+      "deepvog": 80.7,
+      "diff": 0.7,
+      "diff_ci": [
+       -15.0,
+       18.4
+      ],
+      "diam_ratio_median": 0.988,
+      "diam_within10": 82.1
+     },
+     {
+      "px": "26-34",
+      "n": 254,
+      "clusters": 88,
+      "devices": {
+       "apure": 54,
+       "aria": 65,
+       "aria2": 78,
+       "spectrosense": 57
+      },
+      "ellseg": 92.5,
+      "ellseg_ci": [
+       88.9,
+       95.6
+      ],
+      "deepvog": 94.9,
+      "diff": -2.4,
+      "diff_ci": [
+       -6.4,
+       1.8
+      ],
+      "diam_ratio_median": 0.983,
+      "diam_within10": 88.6
+     },
+     {
+      "px": "34-44",
+      "n": 303,
+      "clusters": 94,
+      "devices": {
+       "apure": 131,
+       "aria": 69,
+       "aria2": 43,
+       "spectrosense": 60
+      },
+      "ellseg": 97.4,
+      "ellseg_ci": [
+       95.4,
+       99.0
+      ],
+      "deepvog": 96.4,
+      "diff": 1.0,
+      "diff_ci": [
+       -1.4,
+       3.7
+      ],
+      "diam_ratio_median": 0.992,
+      "diam_within10": 89.4
+     },
+     {
+      "px": "44-60",
+      "n": 264,
+      "clusters": 90,
+      "devices": {
+       "apure": 97,
+       "aria": 47,
+       "aria2": 54,
+       "spectrosense": 66
+      },
+      "ellseg": 95.1,
+      "ellseg_ci": [
+       92.0,
+       97.6
+      ],
+      "deepvog": 97.0,
+      "diff": -1.9,
+      "diff_ci": [
+       -3.8,
+       -0.4
+      ],
+      "diam_ratio_median": 0.989,
+      "diam_within10": 90.9
+     },
+     {
+      "px": "60-200",
+      "n": 183,
+      "clusters": 59,
+      "devices": {
+       "apure": 74,
+       "aria": 29,
+       "aria2": 21,
+       "spectrosense": 59
+      },
+      "ellseg": 96.7,
+      "ellseg_ci": [
+       93.3,
+       99.0
+      ],
+      "deepvog": 97.8,
+      "diff": -1.1,
+      "diff_ci": [
+       -3.4,
+       0.9
+      ],
+      "diam_ratio_median": 1.001,
+      "diam_within10": 89.6
+     }
+    ],
+    "per_device": {
+     "apure": {
+      "n": 360,
+      "footprint_median": 43.3,
+      "ellseg": 100.0,
+      "deepvog": 100.0
+     },
+     "aria": {
+      "n": 264,
+      "footprint_median": 36.3,
+      "ellseg": 88.3,
+      "deepvog": 90.9
+     },
+     "aria2": {
+      "n": 243,
+      "footprint_median": 32.9,
+      "ellseg": 88.1,
+      "deepvog": 90.9
+     },
+     "pupilext": {
+      "n": 256,
+      "footprint_median": 9.8,
+      "ellseg": 8.6,
+      "deepvog": 0.8
+     },
+     "spectrosense": {
+      "n": 285,
+      "footprint_median": 41.4,
+      "ellseg": 94.0,
+      "deepvog": 97.5
+     }
+    }
+   },
+   "riteyes": {
+    "n": 1408,
+    "bins": [
+     {
+      "px": "8-10",
+      "n": 176,
+      "clusters": 12,
+      "devices": {
+       "pupilext": 176
+      },
+      "ellseg": 0.0,
+      "ellseg_ci": [
+       0.0,
+       0.0
+      ],
+      "deepvog": 0.0,
+      "diff": 0.0,
+      "diff_ci": [
+       0.0,
+       0.0
+      ],
+      "diam_ratio_median": 2.741,
+      "diam_within10": 0.0
+     },
+     {
+      "px": "10-13",
+      "n": 54,
+      "clusters": 9,
+      "devices": {
+       "pupilext": 54
+      },
+      "ellseg": 5.6,
+      "ellseg_ci": [
+       0.0,
+       17.6
+      ],
+      "deepvog": 0.0,
+      "diff": 5.6,
+      "diff_ci": [
+       0.0,
+       17.6
+      ],
+      "diam_ratio_median": 2.544,
+      "diam_within10": 5.6
+     },
+     {
+      "px": "16-20",
+      "n": 33,
+      "clusters": 19,
+      "devices": {
+       "aria": 5,
+       "aria2": 8,
+       "pupilext": 9,
+       "spectrosense": 11
+      },
+      "ellseg": 87.9,
+      "ellseg_ci": [
+       76.7,
+       97.1
+      ],
+      "deepvog": 57.6,
+      "diff": 30.3,
+      "diff_ci": [
+       0.0,
+       59.1
+      ],
+      "diam_ratio_median": 1.009,
+      "diam_within10": 81.8
+     },
+     {
+      "px": "20-26",
+      "n": 140,
+      "clusters": 59,
+      "devices": {
+       "apure": 4,
+       "aria": 49,
+       "aria2": 39,
+       "pupilext": 17,
+       "spectrosense": 31
+      },
+      "ellseg": 95.7,
+      "ellseg_ci": [
+       91.6,
+       99.1
+      ],
+      "deepvog": 80.7,
+      "diff": 15.0,
+      "diff_ci": [
+       1.6,
+       31.5
+      ],
+      "diam_ratio_median": 0.981,
+      "diam_within10": 91.4
+     },
+     {
+      "px": "26-34",
+      "n": 254,
+      "clusters": 88,
+      "devices": {
+       "apure": 54,
+       "aria": 65,
+       "aria2": 78,
+       "spectrosense": 57
+      },
+      "ellseg": 97.2,
+      "ellseg_ci": [
+       94.9,
+       99.2
+      ],
+      "deepvog": 94.9,
+      "diff": 2.4,
+      "diff_ci": [
+       -0.8,
+       6.0
+      ],
+      "diam_ratio_median": 1.0,
+      "diam_within10": 94.5
+     },
+     {
+      "px": "34-44",
+      "n": 303,
+      "clusters": 94,
+      "devices": {
+       "apure": 131,
+       "aria": 69,
+       "aria2": 43,
+       "spectrosense": 60
+      },
+      "ellseg": 97.0,
+      "ellseg_ci": [
+       94.4,
+       99.1
+      ],
+      "deepvog": 96.4,
+      "diff": 0.7,
+      "diff_ci": [
+       -1.8,
+       3.4
+      ],
+      "diam_ratio_median": 1.01,
+      "diam_within10": 95.7
+     },
+     {
+      "px": "44-60",
+      "n": 264,
+      "clusters": 90,
+      "devices": {
+       "apure": 97,
+       "aria": 47,
+       "aria2": 54,
+       "spectrosense": 66
+      },
+      "ellseg": 95.8,
+      "ellseg_ci": [
+       92.8,
+       98.3
+      ],
+      "deepvog": 97.0,
+      "diff": -1.1,
+      "diff_ci": [
+       -2.8,
+       0.4
+      ],
+      "diam_ratio_median": 1.005,
+      "diam_within10": 94.7
+     },
+     {
+      "px": "60-200",
+      "n": 183,
+      "clusters": 59,
+      "devices": {
+       "apure": 74,
+       "aria": 29,
+       "aria2": 21,
+       "spectrosense": 59
+      },
+      "ellseg": 97.8,
+      "ellseg_ci": [
+       95.1,
+       99.5
+      ],
+      "deepvog": 97.8,
+      "diff": 0.0,
+      "diff_ci": [
+       -1.5,
+       1.7
+      ],
+      "diam_ratio_median": 1.007,
+      "diam_within10": 97.3
+     }
+    ],
+    "per_device": {
+     "apure": {
+      "n": 360,
+      "footprint_median": 43.3,
+      "ellseg": 100.0,
+      "deepvog": 100.0
+     },
+     "aria": {
+      "n": 264,
+      "footprint_median": 36.3,
+      "ellseg": 92.0,
+      "deepvog": 90.9
+     },
+     "aria2": {
+      "n": 243,
+      "footprint_median": 32.9,
+      "ellseg": 93.8,
+      "deepvog": 90.9
+     },
+     "pupilext": {
+      "n": 256,
+      "footprint_median": 9.8,
+      "ellseg": 11.3,
+      "deepvog": 0.8
+     },
+     "spectrosense": {
+      "n": 285,
+      "footprint_median": 41.4,
+      "ellseg": 98.2,
+      "deepvog": 97.5
+     }
+    }
+   },
+   "criteria": {
+    "P1": {
+     "bin_10_13": 100.0,
+     "met": true
+    },
+    "P2": {
+     "bin_8_10_diff": 86.4,
+     "ci": [
+      80.1,
+      92.4
+     ],
+     "met": true
+    },
+    "P3": {
+     "diffs": {
+      "16-20": 36.4,
+      "20-26": 15.7,
+      "26-34": 3.5,
+      "34-44": 2.0,
+      "44-60": -0.8,
+      "60-200": 0.0
+     },
+     "met": true
+    },
+    "P4": {
+     "ratios": {
+      "20-26": 0.956,
+      "26-34": 0.965,
+      "34-44": 1.004,
+      "44-60": 0.997,
+      "60-200": 1.007
+     },
+     "met": true
+    }
+   }
+  },
+  "extra": {
+   "all": {
+    "below_8px": {
+     "n": 0,
+     "ellseg_correct": 0,
+     "deepvog_correct": 0
+    },
+    "false_reports_no_visible_pupil": {
+     "per_device": {
+      "aria2": {
+       "no_visible_pupil": 57,
+       "reported": 32
+      },
+      "spectrosense": {
+       "no_visible_pupil": 47,
+       "reported": 39
+      },
+      "aria": {
+       "no_visible_pupil": 36,
+       "reported": 29
+      },
+      "pupilext": {
+       "no_visible_pupil": 44,
+       "reported": 16
+      },
+      "apure": {
+       "no_visible_pupil": 0,
+       "reported": 0
+      }
+     },
+     "total_reported": 116,
+     "total_images": 184
+    }
+   },
+   "openeds": {
+    "below_8px": {
+     "n": 0,
+     "ellseg_correct": 0,
+     "deepvog_correct": 0
+    },
+    "false_reports_no_visible_pupil": {
+     "per_device": {
+      "aria2": {
+       "no_visible_pupil": 57,
+       "reported": 54
+      },
+      "spectrosense": {
+       "no_visible_pupil": 47,
+       "reported": 46
+      },
+      "aria": {
+       "no_visible_pupil": 36,
+       "reported": 34
+      },
+      "pupilext": {
+       "no_visible_pupil": 44,
+       "reported": 26
+      },
+      "apure": {
+       "no_visible_pupil": 0,
+       "reported": 0
+      }
+     },
+     "total_reported": 160,
+     "total_images": 184
+    }
+   },
+   "riteyes": {
+    "below_8px": {
+     "n": 0,
+     "ellseg_correct": 0,
+     "deepvog_correct": 0
+    },
+    "false_reports_no_visible_pupil": {
+     "per_device": {
+      "aria2": {
+       "no_visible_pupil": 57,
+       "reported": 36
+      },
+      "spectrosense": {
+       "no_visible_pupil": 47,
+       "reported": 41
+      },
+      "aria": {
+       "no_visible_pupil": 36,
+       "reported": 31
+      },
+      "pupilext": {
+       "no_visible_pupil": 44,
+       "reported": 26
+      },
+      "apure": {
+       "no_visible_pupil": 0,
+       "reported": 0
+      }
+     },
+     "total_reported": 134,
+     "total_images": 184
+    }
+   }
+  }
+ },
+ "v5_public7": {
+  "results": {
+   "all": {
+    "n": 1794,
+    "bins": [
+     {
+      "px": "0-6",
+      "n": 347,
+      "clusters": 23,
+      "devices": {
+       "imvia": 122,
+       "mrnirp": 225
+      },
+      "ellseg": 0.0,
+      "ellseg_ci": [
+       0.0,
+       0.0
+      ],
+      "deepvog": 0.0,
+      "diff": 0.0,
+      "diff_ci": [
+       0.0,
+       0.0
+      ],
+      "diam_ratio_median": 6.349,
+      "diam_within10": 1.7
+     },
+     {
+      "px": "6-8",
+      "n": 39,
+      "clusters": 8,
+      "devices": {
+       "mrnirp": 39
+      },
+      "ellseg": 0.0,
+      "ellseg_ci": [
+       0.0,
+       0.0
+      ],
+      "deepvog": 0.0,
+      "diff": 0.0,
+      "diff_ci": [
+       0.0,
+       0.0
+      ],
+      "diam_ratio_median": 6.098,
+      "diam_within10": 5.1
+     },
+     {
+      "px": "8-10",
+      "n": 176,
+      "clusters": 12,
+      "devices": {
+       "pupilext": 176
+      },
+      "ellseg": 86.4,
+      "ellseg_ci": [
+       80.0,
+       92.3
+      ],
+      "deepvog": 0.0,
+      "diff": 86.4,
+      "diff_ci": [
+       80.0,
+       92.3
+      ],
+      "diam_ratio_median": 1.033,
+      "diam_within10": 84.1
+     },
+     {
+      "px": "10-13",
+      "n": 54,
+      "clusters": 9,
+      "devices": {
+       "pupilext": 54
+      },
+      "ellseg": 100.0,
+      "ellseg_ci": [
+       100.0,
+       100.0
+      ],
+      "deepvog": 0.0,
+      "diff": 100.0,
+      "diff_ci": [
+       100.0,
+       100.0
+      ],
+      "diam_ratio_median": 1.005,
+      "diam_within10": 100.0
+     },
+     {
+      "px": "16-20",
+      "n": 33,
+      "clusters": 19,
+      "devices": {
+       "aria": 5,
+       "aria2": 8,
+       "pupilext": 9,
+       "spectrosense": 11
+      },
+      "ellseg": 93.9,
+      "ellseg_ci": [
+       84.2,
+       100.0
+      ],
+      "deepvog": 57.6,
+      "diff": 36.4,
+      "diff_ci": [
+       8.0,
+       63.4
+      ],
+      "diam_ratio_median": 0.975,
+      "diam_within10": 81.8
+     },
+     {
+      "px": "20-26",
+      "n": 140,
+      "clusters": 59,
+      "devices": {
+       "apure": 4,
+       "aria": 49,
+       "aria2": 39,
+       "pupilext": 17,
+       "spectrosense": 31
+      },
+      "ellseg": 96.4,
+      "ellseg_ci": [
+       93.7,
+       99.2
+      ],
+      "deepvog": 80.7,
+      "diff": 15.7,
+      "diff_ci": [
+       2.2,
+       33.1
+      ],
+      "diam_ratio_median": 0.956,
+      "diam_within10": 85.0
+     },
+     {
+      "px": "26-34",
+      "n": 254,
+      "clusters": 88,
+      "devices": {
+       "apure": 54,
+       "aria": 65,
+       "aria2": 78,
+       "spectrosense": 57
+      },
+      "ellseg": 98.4,
+      "ellseg_ci": [
+       96.7,
+       99.6
+      ],
+      "deepvog": 94.9,
+      "diff": 3.5,
+      "diff_ci": [
+       0.4,
+       7.2
+      ],
+      "diam_ratio_median": 0.965,
+      "diam_within10": 88.2
+     },
+     {
+      "px": "34-44",
+      "n": 303,
+      "clusters": 94,
+      "devices": {
+       "apure": 131,
+       "aria": 69,
+       "aria2": 43,
+       "spectrosense": 60
+      },
+      "ellseg": 98.3,
+      "ellseg_ci": [
+       96.4,
+       99.7
+      ],
+      "deepvog": 96.4,
+      "diff": 2.0,
+      "diff_ci": [
+       0.0,
+       4.5
+      ],
+      "diam_ratio_median": 1.004,
+      "diam_within10": 94.4
+     },
+     {
+      "px": "44-60",
+      "n": 264,
+      "clusters": 90,
+      "devices": {
+       "apure": 97,
+       "aria": 47,
+       "aria2": 54,
+       "spectrosense": 66
+      },
+      "ellseg": 96.2,
+      "ellseg_ci": [
+       93.3,
+       98.3
+      ],
+      "deepvog": 97.0,
+      "diff": -0.8,
+      "diff_ci": [
+       -2.0,
+       0.0
+      ],
+      "diam_ratio_median": 0.997,
+      "diam_within10": 94.7
+     },
+     {
+      "px": "60-200",
+      "n": 183,
+      "clusters": 59,
+      "devices": {
+       "apure": 74,
+       "aria": 29,
+       "aria2": 21,
+       "spectrosense": 59
+      },
+      "ellseg": 97.8,
+      "ellseg_ci": [
+       95.2,
+       99.5
+      ],
+      "deepvog": 97.8,
+      "diff": 0.0,
+      "diff_ci": [
+       -1.6,
+       1.9
+      ],
+      "diam_ratio_median": 1.007,
+      "diam_within10": 96.2
+     }
+    ],
+    "per_device": {
+     "apure": {
+      "n": 360,
+      "footprint_median": 43.3,
+      "ellseg": 100.0,
+      "deepvog": 100.0
+     },
+     "aria": {
+      "n": 264,
+      "footprint_median": 36.3,
+      "ellseg": 95.5,
+      "deepvog": 90.9
+     },
+     "aria2": {
+      "n": 243,
+      "footprint_median": 32.9,
+      "ellseg": 93.4,
+      "deepvog": 90.9
+     },
+     "imvia": {
+      "n": 122,
+      "footprint_median": 3.6,
+      "ellseg": 0.0,
+      "deepvog": 0.0
+     },
+     "mrnirp": {
+      "n": 264,
+      "footprint_median": 5.3,
+      "ellseg": 0.0,
+      "deepvog": 0.0
+     },
+     "pupilext": {
+      "n": 256,
+      "footprint_median": 9.8,
+      "ellseg": 90.6,
+      "deepvog": 0.8
+     },
+     "spectrosense": {
+      "n": 285,
+      "footprint_median": 41.4,
+      "ellseg": 99.3,
+      "deepvog": 97.5
+     }
+    }
+   },
+   "criteria": {
+    "P1": {
+     "bin_10_13": 100.0,
+     "met": true
+    },
+    "P2": {
+     "bin_8_10_diff": 86.4,
+     "ci": [
+      80.0,
+      92.3
+     ],
+     "met": true
+    },
+    "P3": {
+     "diffs": {
+      "16-20": 36.4,
+      "20-26": 15.7,
+      "26-34": 3.5,
+      "34-44": 2.0,
+      "44-60": -0.8,
+      "60-200": 0.0
+     },
+     "met": true
+    },
+    "P4": {
+     "ratios": {
+      "20-26": 0.956,
+      "26-34": 0.965,
+      "34-44": 1.004,
+      "44-60": 0.997,
+      "60-200": 1.007
+     },
+     "met": true
+    }
+   }
+  },
+  "extra": {
+   "all": {
+    "below_8px": {
+     "n": 386,
+     "ellseg_correct": 0,
+     "deepvog_correct": 0
+    },
+    "false_reports_no_visible_pupil": {
+     "per_device": {
+      "aria2": {
+       "no_visible_pupil": 57,
+       "reported": 32
+      },
+      "spectrosense": {
+       "no_visible_pupil": 47,
+       "reported": 39
+      },
+      "aria": {
+       "no_visible_pupil": 36,
+       "reported": 29
+      },
+      "pupilext": {
+       "no_visible_pupil": 44,
+       "reported": 16
+      },
+      "apure": {
+       "no_visible_pupil": 0,
+       "reported": 0
+      },
+      "mrnirp": {
+       "no_visible_pupil": 36,
+       "reported": 13
+      },
+      "imvia": {
+       "no_visible_pupil": 38,
+       "reported": 12
+      }
+     },
+     "total_reported": 141,
+     "total_images": 258
+    }
+   }
+  }
+ },
+ "v4_reproduced_extra": {
+  "all": {
+   "below_8px": {
+    "n": 93,
+    "ellseg_correct": 0,
+    "deepvog_correct": 0
+   },
+   "false_reports_no_visible_pupil": {
+    "per_device": {
+     "aria2": {
+      "no_visible_pupil": 57,
+      "reported": 32
+     },
+     "spectrosense": {
+      "no_visible_pupil": 47,
+      "reported": 39
+     },
+     "aria": {
+      "no_visible_pupil": 36,
+      "reported": 29
+     },
+     "pupilext": {
+      "no_visible_pupil": 44,
+      "reported": 16
+     },
+     "apure": {
+      "no_visible_pupil": 0,
+      "reported": 0
+     }
+    },
+    "total_reported": 141,
+    "total_images": 224
+   }
+  },
+  "openeds": {
+   "below_8px": {
+    "n": 93,
+    "ellseg_correct": 0,
+    "deepvog_correct": 0
+   },
+   "false_reports_no_visible_pupil": {
+    "per_device": {
+     "aria2": {
+      "no_visible_pupil": 57,
+      "reported": 54
+     },
+     "spectrosense": {
+      "no_visible_pupil": 47,
+      "reported": 46
+     },
+     "aria": {
+      "no_visible_pupil": 36,
+      "reported": 34
+     },
+     "pupilext": {
+      "no_visible_pupil": 44,
+      "reported": 26
+     },
+     "apure": {
+      "no_visible_pupil": 0,
+      "reported": 0
+     }
+    },
+    "total_reported": 196,
+    "total_images": 224
+   }
+  },
+  "riteyes": {
+   "below_8px": {
+    "n": 93,
+    "ellseg_correct": 0,
+    "deepvog_correct": 0
+   },
+   "false_reports_no_visible_pupil": {
+    "per_device": {
+     "aria2": {
+      "no_visible_pupil": 57,
+      "reported": 36
+     },
+     "spectrosense": {
+      "no_visible_pupil": 47,
+      "reported": 41
+     },
+     "aria": {
+      "no_visible_pupil": 36,
+      "reported": 31
+     },
+     "pupilext": {
+      "no_visible_pupil": 44,
+      "reported": 26
+     },
+     "apure": {
+      "no_visible_pupil": 0,
+      "reported": 0
+     }
+    },
+    "total_reported": 152,
+    "total_images": 224
+   }
+  }
+ }
+}

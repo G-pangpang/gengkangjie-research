@@ -1,0 +1,309 @@
+{
+ "meta": {
+  "n_items": 300,
+  "visible": {
+   "low": 75,
+   "high": 159,
+   "none": 9
+  },
+  "no_pupil": {
+   "low": 5,
+   "high": 2,
+   "none": 19
+  },
+  "unusable": {
+   "low": 14,
+   "high": 8,
+   "none": 9
+  },
+  "visible_true_s_below_0p6": 55,
+  "s_median_visible": 0.7496984549447093,
+  "population_counts": {
+   "low": 675,
+   "high": 2145,
+   "none": 180
+  }
+ },
+ "hypotheses": {
+  "C1": {
+   "n_recordings": 20,
+   "n_images": 75,
+   "diff": 1.25,
+   "ci95": [
+    0.0,
+    3.75
+   ],
+   "verdict": "fail"
+  },
+  "C2": {
+   "n_recordings": 25,
+   "n_images": 159,
+   "diff": 0.0,
+   "ci95": [
+    0.0,
+    0.0
+   ],
+   "verdict": "pass"
+  },
+  "C3": {
+   "n": 234,
+   "tp": 49,
+   "fn": 4,
+   "fp": 26,
+   "tn": 155,
+   "sensitivity": 92.45,
+   "specificity": 85.64,
+   "within_25pct": 94.44,
+   "ratio_median": 0.955,
+   "weighted_descriptive": {
+    "sensitivity": 91.03,
+    "specificity": 94.37
+   },
+   "verdict": "pass"
+  },
+  "C4": {
+   "ladder": {
+    "n_recordings": 20,
+    "n_images": 75,
+    "diff": 4.0,
+    "ci95": [
+     -1.0,
+     10.5
+    ],
+    "verdict": "fail"
+   },
+   "fixed3": {
+    "n_recordings": 20,
+    "n_images": 75,
+    "diff": 1.25,
+    "ci95": [
+     0.0,
+     3.75
+    ],
+    "verdict": "fail"
+   },
+   "verdict": "fail"
+  },
+  "C5": {
+   "n_recordings": 25,
+   "n_images": 243,
+   "diff": 0.54,
+   "ci95": [
+    -0.76,
+    2.05
+   ],
+   "verdict": "fail"
+  },
+  "C6": {
+   "low": {
+    "n_recordings": 20,
+    "n_images": 75,
+    "diff": 12.83,
+    "ci95": [
+     1.25,
+     25.75
+    ],
+    "verdict": "pass"
+   },
+   "all_weighted": {
+    "n_recordings": 25,
+    "n_images": 243,
+    "diff": 6.6,
+    "ci95": [
+     3.38,
+     10.15
+    ],
+    "verdict": "pass"
+   },
+   "verdict": "pass",
+   "raw_coordinates_descriptive": {
+    "low": {
+     "n_recordings": 20,
+     "n_images": 75,
+     "diff": 12.83,
+     "ci95": [
+      0.83,
+      25.75
+     ]
+    },
+    "all_weighted": {
+     "n_recordings": 25,
+     "n_images": 243,
+     "diff": 6.6,
+     "ci95": [
+      3.43,
+      10.08
+     ]
+    }
+   }
+  },
+  "D1": {
+   "ritnet_v11_minus_H0_low": {
+    "n_recordings": 20,
+    "n_images": 75,
+    "diff": 0.25,
+    "ci95": [
+     -4.75,
+     6.5
+    ]
+   },
+   "ritnet_ladder_minus_H0_low": {
+    "n_recordings": 20,
+    "n_images": 75,
+    "diff": -0.33,
+    "ci95": [
+     -5.5,
+     6.5
+    ]
+   },
+   "v11_minus_H0_low": {
+    "n_recordings": 20,
+    "n_images": 75,
+    "diff": 2.5,
+    "ci95": [
+     0.0,
+     6.25
+    ]
+   },
+   "v11_minus_v10_all": {
+    "n_recordings": 25,
+    "n_images": 243,
+    "diff": 0.37,
+    "ci95": [
+     0.0,
+     1.11
+    ]
+   },
+   "pure_wide_minus_pure_low": {
+    "n_recordings": 20,
+    "n_images": 75,
+    "diff": 12.0,
+    "ci95": [
+     3.25,
+     23.25
+    ]
+   }
+  }
+ },
+ "results": {
+  "original:H0": {
+   "M1_low": 75.83,
+   "M1_high": 97.06,
+   "M1_all_weighted": 92.51,
+   "M1_true_s_below_0p6": 90.91,
+   "detected_none_stratum_visible": 0.0,
+   "detected_no_pupil": 26.92
+  },
+  "original:v10": {
+   "M1_low": 77.08,
+   "M1_high": 97.06,
+   "M1_all_weighted": 92.89,
+   "M1_true_s_below_0p6": 92.73,
+   "detected_none_stratum_visible": 0.0,
+   "detected_no_pupil": 26.92
+  },
+  "original:v11": {
+   "M1_low": 78.33,
+   "M1_high": 97.06,
+   "M1_all_weighted": 93.27,
+   "M1_true_s_below_0p6": 94.55,
+   "detected_none_stratum_visible": 0.0,
+   "detected_no_pupil": 26.92
+  },
+  "original:ms_seed": {
+   "M1_low": 79.83,
+   "M1_high": 96.19,
+   "M1_all_weighted": 92.36,
+   "M1_true_s_below_0p6": 92.73,
+   "detected_none_stratum_visible": 0.0,
+   "detected_no_pupil": 26.92
+  },
+  "original:recrop_z3": {
+   "M1_low": 77.08,
+   "M1_high": 97.06,
+   "M1_all_weighted": 92.89,
+   "M1_true_s_below_0p6": 92.73,
+   "detected_none_stratum_visible": 0.0,
+   "detected_no_pupil": 26.92
+  },
+  "ritnet:H0": {
+   "M1_low": 72.5,
+   "M1_high": 95.85,
+   "M1_all_weighted": 94.66,
+   "M1_true_s_below_0p6": 94.55,
+   "detected_none_stratum_visible": 100.0,
+   "detected_no_pupil": 3.85
+  },
+  "ritnet:v11": {
+   "M1_low": 72.75,
+   "M1_high": 95.06,
+   "M1_all_weighted": 94.56,
+   "M1_true_s_below_0p6": 94.55,
+   "detected_none_stratum_visible": 100.0,
+   "detected_no_pupil": 3.85
+  },
+  "ritnet:ms_seed": {
+   "M1_low": 72.17,
+   "M1_high": 93.49,
+   "M1_all_weighted": 93.52,
+   "M1_true_s_below_0p6": 94.55,
+   "detected_none_stratum_visible": 100.0,
+   "detected_no_pupil": 3.85
+  },
+  "pure:H0@fix": {
+   "M1_low": 51.08,
+   "M1_high": 82.63,
+   "M1_all_weighted": 79.08,
+   "M1_true_s_below_0p6": 63.64,
+   "detected_none_stratum_visible": 100.0,
+   "detected_no_pupil": 100.0
+  },
+  "pure:ladder@fix": {
+   "M1_low": 63.92,
+   "M1_high": 88.06,
+   "M1_all_weighted": 85.68,
+   "M1_true_s_below_0p6": 81.82,
+   "detected_none_stratum_visible": 100.0,
+   "detected_no_pupil": 100.0
+  },
+  "pure:wide@fix": {
+   "M1_low": 63.08,
+   "M1_high": 82.06,
+   "M1_all_weighted": 82.87,
+   "M1_true_s_below_0p6": 81.82,
+   "detected_none_stratum_visible": 100.0,
+   "detected_no_pupil": 100.0
+  },
+  "pure:H0@raw": {
+   "M1_low": 51.08,
+   "M1_high": 82.63,
+   "M1_all_weighted": 79.08,
+   "M1_true_s_below_0p6": 63.64,
+   "detected_none_stratum_visible": 100.0,
+   "detected_no_pupil": 100.0
+  },
+  "pure:ladder@raw": {
+   "M1_low": 63.92,
+   "M1_high": 88.06,
+   "M1_all_weighted": 85.68,
+   "M1_true_s_below_0p6": 81.82,
+   "detected_none_stratum_visible": 100.0,
+   "detected_no_pupil": 100.0
+  },
+  "pure:wide@raw": {
+   "M1_low": 63.08,
+   "M1_high": 82.06,
+   "M1_all_weighted": 82.87,
+   "M1_true_s_below_0p6": 81.82,
+   "detected_none_stratum_visible": 100.0,
+   "detected_no_pupil": 100.0
+  }
+ },
+ "code_sha256": {
+  "aria2_eval.py": "7341ad284c0427e2ba638fd8e2ff88112f688a97f177417ba772b24a0083809f",
+  "aria2_run.py": "ba97c1b17f17797ea6649764c22860a820a14d37fad0515c7bd161c6054896e2",
+  "aria2_step0.py": "1cae041625bfe4eadbeb9943ff74a4803427b7b14262d332861d8eba1625eb6e",
+  "pure_canon_eval.py": "8606f4c703fd791c4ef90c82bdfdd876dbaf1ab2c065738c52b3c279b0e90f30"
+ },
+ "annotation_sha256": "347aba1141cc3eace4111e32b368431bd42f6f7eb4f158ed44c60d5d7d07aba6"
+}

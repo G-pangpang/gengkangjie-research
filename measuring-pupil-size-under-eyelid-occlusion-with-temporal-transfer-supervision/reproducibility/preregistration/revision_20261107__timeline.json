@@ -1,0 +1,331 @@
+{
+ "rows": [
+  {
+   "file": "research/occlusion_audit_20261104/geometry_pilot.json",
+   "modified": "2026-11-04 18:05:12",
+   "sha256": "9d6f82f72c2f78a1e6ad503048044925aa83e380d6cbcd500a59b7fc3c704db6",
+   "event": "Pre-study label audit: diameter bias of state-5 labels vs neighbouring clean labels; arc-fit geometry",
+   "data_seen": "labels of all 20 subjects (incl. TEST); no images, no models"
+  },
+  {
+   "file": "research/occlusion_audit_20261104/scope.json",
+   "modified": "2026-11-04 18:08:03",
+   "sha256": "e62c895c8f3915edf732a7874de1f0b2d8774e387b9225c55a48e9bd31666594",
+   "event": "Pre-study label audit: counts of state-5 and lid-contact frames per subject",
+   "data_seen": "labels of all 20 subjects (incl. TEST); no images, no models"
+  },
+  {
+   "file": "research/occlusion_audit_20261104/pilot_models.json",
+   "modified": "2026-11-04 18:14:43",
+   "sha256": "54c02828a88839dedf1909c056b2ce8977eb430aacffd550f9ed141fb367b7df",
+   "event": "Pre-study model pilot (EllSeg released weights, earlier network) on occluded frames",
+   "data_seen": "non-TEST subjects only (TEST never loaded)"
+  },
+  {
+   "file": "data/cache/amodal_ire/manifest.json",
+   "modified": "2026-11-04 18:19:53",
+   "sha256": "18c97bdb9f9b28bde4a90010467aa8990c1d0150396fc04c69b1a86323475286",
+   "event": "Subject split fixed and frame cache built (TEST 3,6,9,12,16,19; VAL 5,10,18). No model run.",
+   "data_seen": "labels and images of all 18 subjects decoded; no inference"
+  },
+  {
+   "file": "research/amodal_occlusion_20261104/protocol.json",
+   "modified": "2026-11-04 19:47:29",
+   "sha256": "400314010df94c34d5f27ea725421521096c8438bfd983a81b75422b6511e9cf",
+   "event": "Training protocol and VAL gates frozen before training",
+   "data_seen": "none"
+  },
+  {
+   "file": "research/amodal_occlusion_20261104/train_wave1.log",
+   "modified": "2026-11-05 06:56:26",
+   "sha256": "2310f807ca3defe61ba69a57c95123d7837a7d89c773182812348654c12f1d69",
+   "event": "Wave 1 training (5 arms x 3 seeds) on TRAIN, checkpoints chosen on VAL",
+   "data_seen": "TRAIN, VAL"
+  },
+  {
+   "file": "research/amodal_occlusion_20261104/decision_wave1.json",
+   "modified": "2026-11-05 09:47:20",
+   "sha256": "1d6127f5e4037311c459ef23d872b40a75b66d51c2478caa71cc6a999b553c59",
+   "event": "Gate G1 decided on VAL",
+   "data_seen": "VAL"
+  },
+  {
+   "file": "research/amodal_occlusion_20261104/decision_wave2b.json",
+   "modified": "2026-11-05 10:28:01",
+   "sha256": "c3543caca6fbac4e5896b23d496b9f3d34aee57386db0e03b047ad875d359cb2",
+   "event": "Wave 2b arms decided (synthetic occlusion, EllSeg)",
+   "data_seen": "VAL"
+  },
+  {
+   "file": "research/amodal_occlusion_20261104/train_wave2b.log",
+   "modified": "2026-11-05 23:53:49",
+   "sha256": "02da78e0cce91eab365b1a043b29cb37bb375337394968303e61089991ff108f",
+   "event": "Wave 2b training finished",
+   "data_seen": "TRAIN, VAL"
+  },
+  {
+   "file": "research/amodal_occlusion_20261104/deep_eval_val.json",
+   "modified": "2026-11-06 00:16:47",
+   "sha256": "3ebacd80a2b6f469e174ac880cbc3a15e4b5532dc956289f2f3be6ea8b8c1234",
+   "event": "Deep-occlusion analysis on VAL (motivated H7)",
+   "data_seen": "VAL"
+  },
+  {
+   "file": "research/amodal_occlusion_20261104/test_hypotheses.json",
+   "modified": "2026-11-06 00:25:11",
+   "sha256": "8c07e9ab53f93270739295a719427ed8ea99ac10f1a95b7005cf6c084b4734cd",
+   "event": "Main TEST hypotheses H1-H7 written (H7 added after the VAL deep-occlusion analysis)",
+   "data_seen": "no test image passed to a model; test-subject labels audited earlier (first rows)"
+  },
+  {
+   "file": "research/amodal_occlusion_20261104/final_freeze.json",
+   "modified": "2026-11-06 00:25:13",
+   "sha256": "70a68ec60a02c027cd2a3584e59272afc5bcbefe65d2b3cbafc9336864e8397a",
+   "event": "Freeze: 30 runs, checkpoint rule, code and weight hashes",
+   "data_seen": "no test image passed to a model; test-subject labels audited earlier (first rows)"
+  },
+  {
+   "file": "research/amodal_occlusion_20261104/test/test_results.json",
+   "modified": "2026-11-06 01:15:52",
+   "sha256": "044c8acecb64ea4aa154d1bf0543f16799749cad6ca20ebc1b4a6b9209c188c2",
+   "event": "One-shot TEST evaluation (near-occlusion reference)",
+   "data_seen": "TEST"
+  },
+  {
+   "file": "research/amodal_occlusion_20261104/deep_eval_test.json",
+   "modified": "2026-11-06 02:04:00",
+   "sha256": "393f91cb428d3efd55c9e48dc06de21e83de68a02bcd6768f338d6e0eb0b17a3",
+   "event": "Deep-occlusion TEST evaluation",
+   "data_seen": "TEST"
+  },
+  {
+   "file": "research/amodal_occlusion_20261104/test/test_report.md",
+   "modified": "2026-11-06 02:14:54",
+   "sha256": "0a2869bf4312d543a6eb38ac794e76b6690c92ffaf5fc0ab9adbde28f0b6327e",
+   "event": "H1-H7 decisions written",
+   "data_seen": "TEST results"
+  },
+  {
+   "file": "research/amodal_occlusion_20261104/dkocc/dkocc_hypotheses.json",
+   "modified": "2026-11-06 10:03:23",
+   "sha256": "66fdcbe80643e393793e68bbd617dbed25afbb248b292999e3e2c4e3a7a0c8e9",
+   "event": "DK-Occ hypotheses K1-K7 written (after two pilot recordings, before DK-Occ inference)",
+   "data_seen": "two DK pilot recordings"
+  },
+  {
+   "file": "research/amodal_occlusion_20261104/dkocc/dkocc_results.json",
+   "modified": "2026-11-06 16:40:39",
+   "sha256": "d3c67e61a8935ffff9e39a70d714378de966c37a5974ae1e9a41ad8547011aec",
+   "event": "One-shot DK-Occ evaluation (restarted after two power losses without a results file; deterministic)",
+   "data_seen": "DK-Occ"
+  },
+  {
+   "file": "research/amodal_occlusion_20261104/classical_prereg.json",
+   "modified": "2026-11-06 20:16:54",
+   "sha256": "891ccbab167c70f6c2384e355a84d913ae5c01586f403ece48aa8e5eec4ee617",
+   "event": "Classical-detector hypotheses B1-B3 written (after the main TEST results were known)",
+   "data_seen": "TEST results known"
+  },
+  {
+   "file": "research/amodal_occlusion_20261104/classical_val.json",
+   "modified": "2026-11-06 20:18:26",
+   "sha256": "ce3628c5f89c28d3577556650f91b767c88b2202fc392a453bab9fc169e694c4",
+   "event": "Classical detectors: input scale chosen on VAL",
+   "data_seen": "VAL"
+  },
+  {
+   "file": "research/amodal_occlusion_20261104/test/classical_results.json",
+   "modified": "2026-11-06 20:20:45",
+   "sha256": "44485c7999875be65ec4e7873a30debb059489d2f584664f9e13525f6b54842a",
+   "event": "Classical detectors evaluated on TEST once",
+   "data_seen": "TEST"
+  },
+  {
+   "file": "research/amodal_occlusion_20261104/blink_prereg.json",
+   "modified": "2026-11-06 21:46:06",
+   "sha256": "ce0f694fce2c7642786fdd2eb44f635c2a44c37d10a0f28d2d4be5ce55d3c920",
+   "event": "Blink-analysis hypotheses D1-D2 written (after the main TEST results were known; developed on VAL)",
+   "data_seen": "TEST results known"
+  },
+  {
+   "file": "research/amodal_occlusion_20261104/blink/test_results.json",
+   "modified": "2026-11-06 22:42:06",
+   "sha256": "84f100177eb264d774ae91255e04688f7f9453d76f27e437e491803aa612ea7a",
+   "event": "Blink analysis on TEST once",
+   "data_seen": "TEST"
+  },
+  {
+   "file": "research/amodal_occlusion_20261104/uncertainty_test.json",
+   "modified": "2026-11-06 23:50:24",
+   "sha256": "a8be80274523ce8cb7f1d10ff081396ce4bc762928a25e2e2ca2d3171eade76f",
+   "event": "Uncertainty analysis on saved TEST predictions (descriptive)",
+   "data_seen": "TEST predictions"
+  },
+  {
+   "file": "research/amodal_occlusion_20261104/revision_20261107/revision_prereg.json",
+   "modified": "2026-11-08 01:28:56",
+   "sha256": "3cc8ef4dcba0192142ac9e3445840d5dc57b8955fce32e380e6dc2bccb359888",
+   "event": "Revision analyses pre-specified (post hoc relative to all TEST evaluations above); amendments logged inside",
+   "data_seen": "TEST and DK-Occ results known"
+  },
+  {
+   "file": "research/amodal_occlusion_20261104/revision_20261107/tts_synth_descriptive.json",
+   "modified": "2026-11-08 10:18:52",
+   "sha256": "39ef97d381c5a266c52ccd5666e2f7fb5f5ffd28eb66e2ddfbd8a2c66a2398c0",
+   "event": "Summary of the frozen TTS + synthetic arm across references (NOT pre-specified; saved results only, no inference)",
+   "data_seen": "all TEST, composite and DK-Occ results known"
+  },
+  {
+   "file": "research/amodal_occlusion_20261104/revision2_20261108/revision2_plan.md",
+   "modified": "2026-11-08 12:50:38",
+   "sha256": "2bad8508cc945a75793792b31aaee4d61e477fbf18ca78dec2076d114a83abee",
+   "event": "Second revision: analysis plan R2-A to R2-G written before these analyses (no training, no inference on test images)",
+   "data_seen": "all earlier results known"
+  },
+  {
+   "file": "research/amodal_occlusion_20261104/revision2_20261108/motion.json",
+   "modified": "2026-11-08 12:52:35",
+   "sha256": "9f99280394536124c36b1605cf71215cbb1434294fc52cbcaec4df333686b37b",
+   "event": "R2-A: eye-motion compensation of the visibility assumption (validation subjects, labels only)",
+   "data_seen": "VAL labels"
+  },
+  {
+   "file": "research/amodal_occlusion_20261104/revision2_20261108/registered_tests.json",
+   "modified": "2026-11-08 13:04:17",
+   "sha256": "137ff69f06bd625df55729caf1a8dc9dc777218a13114c283d46be0484ecfbed",
+   "event": "R2-B to R2-F: subject-level task rejection, pre-specified-test summary, blink accounting, downstream agreement, DK-Occ identity clusters (saved results only)",
+   "data_seen": "saved TEST and DK-Occ results"
+  },
+  {
+   "file": "research/amodal_occlusion_20261104/revision2_20261108/swifteye_provenance.md",
+   "modified": "2026-11-08 13:30:23",
+   "sha256": "741ceceda7d02ee04c6952102979eeaa7e422087b15cb0f6b8ef972b03c65c6d",
+   "event": "Swift-Eye test data downloaded (user approval); provenance and label-only audit",
+   "data_seen": "labels of all 48 users; 8 annotated images; no model"
+  },
+  {
+   "file": "research/amodal_occlusion_20261104/swifteye/swifteye_hypotheses.json",
+   "modified": "2026-11-08 13:38:38",
+   "sha256": "ec72425c709b6e4d5d81eb330c7d4b86b4a421f13f2fd7995c1487fb5e445b2d",
+   "event": "SE-Occ hypotheses E0-E9 and fixed preprocessing written (third device)",
+   "data_seen": "labels only; no model run on these data"
+  },
+  {
+   "file": "data/cache/swifteye/manifest.json",
+   "modified": "2026-11-08 13:39:09",
+   "sha256": "ffcc62943a9a11416c7ba78cc4d245ecca9c667b5c123f7dc0b0ee5d861388df",
+   "event": "SE-Occ frame cache built (labels and images; no model)",
+   "data_seen": "labels and images"
+  },
+  {
+   "file": "research/amodal_occlusion_20261104/swifteye/se_results.json",
+   "modified": "2026-11-08 13:43:21",
+   "sha256": "8c5978cea305318c0d96373265efbdc2f70d64d6d63db857caa0d375352a94ca",
+   "event": "One-shot SE-Occ evaluation of all frozen models, paste arm, EllSeg released and classical detectors",
+   "data_seen": "SE-Occ"
+  },
+  {
+   "file": "research/amodal_occlusion_20261104/swifteye/se_report.json",
+   "modified": "2026-11-08 13:43:36",
+   "sha256": "355212bad7ca26a8830053c094c2e3f1978f3449f29476f467a627eee6a3ed1b",
+   "event": "SE-Occ decisions E0-E9 and pre-specified subsets",
+   "data_seen": "SE-Occ results"
+  },
+  {
+   "file": "research/amodal_occlusion_20261104/swifteye/se_posthoc.json",
+   "modified": "2026-11-08 13:44:27",
+   "sha256": "f5a5a912487401cc8e453405e3fc463b710bb4feed29d34e379f78765b367054",
+   "event": "SE-Occ post hoc: open vs heavy by pupil size, centre offsets, EllSeg + TTS vs EllSeg clean (NOT pre-specified; saved predictions only)",
+   "data_seen": "SE-Occ results"
+  },
+  {
+   "file": "research/amodal_occlusion_20261104/revision3_20261108/revision3_plan.md",
+   "modified": "2026-11-08 19:37:02",
+   "sha256": "ba6ea76e4f449a601b07268416033c68aa7a7472a398af0883b8716b0aca23c8",
+   "event": "Third revision: plan R3-A to R3-H with decision rules, written before these analyses (time shown: file creation; amendments 1-5 appended 19:51-21:45 with their times inside; SHA-256 of the final file)",
+   "data_seen": "all earlier results known; label-only depth of TTS targets; one exploratory regression on saved SE-Occ predictions"
+  },
+  {
+   "file": "research/amodal_occlusion_20261104/revision3_20261108/audit.json",
+   "modified": "2026-11-08 19:48:33",
+   "sha256": "520b6e5c158514e9d805d2ef53efdcbf26b23033541e7bac7b50af421b63f50a",
+   "event": "R3-F: count audits (SE-Occ identical axes, sample flow, frames outside task blocks)",
+   "data_seen": "labels and saved results"
+  },
+  {
+   "file": "research/amodal_occlusion_20261104/revision3_20261108/friedman_exact.json",
+   "modified": "2026-11-08 19:48:36",
+   "sha256": "a4b2e989c2ae8890a6f4a5c9918f084ce21ff5dd8df08f6327306e8a0df6d87f",
+   "event": "R3-E: exact permutation Friedman test of task-type rejection",
+   "data_seen": "saved results"
+  },
+  {
+   "file": "research/amodal_occlusion_20261104/revision3_20261108/se_iou.json",
+   "modified": "2026-11-08 19:50:12",
+   "sha256": "88be2421458d84e3ea1ca8803bab2bf538c27dfd06312e5bb5c824a249b34b50",
+   "event": "R3-D: region overlap on SE-Occ for comparison with published Swift-Eye values (saved predictions only)",
+   "data_seen": "SE-Occ results"
+  },
+  {
+   "file": "research/amodal_occlusion_20261104/revision3_20261108/centre_diag.json",
+   "modified": "2026-11-08 20:59:37",
+   "sha256": "c678352396b1304ac88376bfbbece02509a410e5d721564a21054c498a8d370b",
+   "event": "R3-B: centre-offset diagnostics, frozen U-Nets re-run on SE-Occ inputs (no outcome re-scored)",
+   "data_seen": "SE-Occ results"
+  },
+  {
+   "file": "research/amodal_occlusion_20261104/revision3_20261108/centre_window_readout.json",
+   "modified": "2026-11-08 21:09:24",
+   "sha256": "b6a3ebf400b29cad29c2f079ce4aad1bc24894ee562551d648c1db3d9e6a84d4",
+   "event": "R3-B (amendment 2): windowed centre and size readout on SE-Occ (diagnostic)",
+   "data_seen": "SE-Occ results"
+  },
+  {
+   "file": "research/amodal_occlusion_20261104/revision3_20261108/depth_coverage.json",
+   "modified": "2026-11-08 21:13:44",
+   "sha256": "a649f749f58b3d937459a9e33bfe7df15f57d1aebc0c1f65c53d219351cebbad",
+   "event": "R3-C: occlusion depth covered by TTS targets and synthetic arms (TRAIN labels only)",
+   "data_seen": "TRAIN labels"
+  },
+  {
+   "file": "research/amodal_occlusion_20261104/runs/synth_deep_s0/complete.json",
+   "modified": "2026-11-08 21:27:56",
+   "sha256": "364335c5091c5081b2b83e0b9e66481036e1c32c236fc0aa92bc1709da8ee2f7",
+   "event": "R3-C: synth_deep seed 0 trained on TRAIN, checkpoint on VAL (amendment 3: one seed)",
+   "data_seen": "TRAIN, VAL"
+  },
+  {
+   "file": "research/amodal_occlusion_20261104/revision3_20261108/synth_deep.json",
+   "modified": "2026-11-08 21:32:38",
+   "sha256": "74f414883315d375ec0c4fec6e308775c7c7cb6395400a9f499ff5d6f314c3f4",
+   "event": "R3-C: synth_deep evaluated post hoc on every reference; decision rule applied",
+   "data_seen": "all earlier results known"
+  },
+  {
+   "file": "research/amodal_occlusion_20261104/revision3_20261108/downstream/downstream3.json",
+   "modified": "2026-11-08 22:38:49",
+   "sha256": "a054fad1495e7139d5f1338398b61951fbdee219238edb2b1f8a00aabde6e74a",
+   "event": "R3-A: downstream analysis with amodal baselines on the TEST recordings (amendment 1)",
+   "data_seen": "TEST recordings"
+  },
+  {
+   "file": "research/amodal_occlusion_20261104/revision4_20261111/revision4_plan.md",
+   "modified": "2026-11-11 10:20:10",
+   "sha256": "7dc3a0bcb8f9181640748264f546396e3b136456add34975fcf7b2eb6763a0eb",
+   "event": "Fourth revision: plan R4-A (blink edge among amodal estimators), written before the analysis",
+   "data_seen": "all earlier results known"
+  },
+  {
+   "file": "research/amodal_occlusion_20261104/revision4_20261111/blink_edge.json",
+   "modified": "2026-11-11 10:20:27",
+   "sha256": "398be99e56b5e79c255327477c7d6515bbc61fb1fc137567f9e995e86f03bf3b",
+   "event": "R4-A: blink edge, subject-level comparison among amodal estimators (saved TEST blink predictions; no inference)",
+   "data_seen": "saved TEST predictions"
+  }
+ ],
+ "notes": {
+  "freeze_written": null,
+  "hypotheses_sha256_in_freeze": "8c07e9ab53f93270739295a719427ed8ea99ac10f1a95b7005cf6c084b4734cd",
+  "prior_use": "Before this study, earlier experiments in the same project used unoccluded (state-0) IREye4Task frames of all subjects, including the six test subjects. The present networks are initialised from ImageNet weights only (no weights from that work); the backbone family (ResNet-34 U-Net, 320x240 input) and the optimiser settings were carried over from that work. A label-only audit before the study (occlusion_audit_20261104) computed occlusion counts and the diameter bias of state-5 labels over all 20 subjects, including the test subjects; it motivated the study. No image of an occluded test frame was passed to any model, and no model, threshold or hyperparameter was chosen using test-subject data, before the one-shot TEST evaluation."
+ }
+}

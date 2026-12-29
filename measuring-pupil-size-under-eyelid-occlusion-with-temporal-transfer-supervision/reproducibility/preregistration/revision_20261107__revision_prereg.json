@@ -1,0 +1,97 @@
+{
+ "title": "Revision analyses for draft_v1",
+ "written": "2026-11-07, before any of the analyses below touched TEST or DK-Occ data",
+ "status_relative_to_main_test": "All analyses below come after the one-shot main TEST evaluation (2026-11-06 02:04) and the DK-Occ evaluation (2026-11-06 16:41). They are reported as post hoc with respect to those evaluations and as pre-specified with respect to their own execution. No model, threshold or hyperparameter is selected on TEST or DK-Occ.",
+ "amendment_rule": "Construction parameters of LTB and of the scaling test may be changed only on VAL subjects (5, 10, 18) and only before the first TEST run of that analysis. Every amendment is appended to amendments[] with a timestamp and reason.",
+ "common": {
+  "test_subjects": [3, 6, 9, 12, 16, 19],
+  "val_subjects": [5, 10, 18],
+  "frozen_runs": "final_freeze.json (30 runs, checkpoint = best)",
+  "diameter": "d = 2*sqrt(a*b) at 640x480 scale; relative error d_hat/d - 1; |error| median per subject, then mean over subjects (macro), then mean over seeds",
+  "centre": "Euclidean error in 640x480 px; C5 = % frames with error <= 5 px",
+  "subject_rule": "A better than B if the macro value is better, at least ceil(2/3 * n) subjects agree (4 of 6), and, where seeds apply, at least 2 of 3 seeds agree",
+  "inference_statistics": "Reported for every comparison: per-subject paired differences (seed mean); mean difference with 95% CI from the t distribution over subjects (df = n - 1) and from a percentile bootstrap over subjects (10,000 resamples, seed 2026); exact one-sided sign test and Wilcoxon signed-rank test over subjects; hierarchical bootstrap (subjects, then occlusion episodes within subject, 2,000 resamples) for the macro difference. Holm correction within each family. The subject rule above remains the pre-registered decision rule; p-values are reported alongside it."
+ },
+ "R1_reanalysis_main_test": {
+  "what": "Inference statistics (common.inference_statistics) for H1-H4, B1-B2 and the descriptive paired comparisons, from the saved per-frame predictions in test/*_pred.npz. Families for Holm: {H1, H2, H3, H4} and {B1, B2}.",
+  "episodes": "An occlusion episode is a maximal run of consecutive label rows that are not clean (state != 0 or margin < 8 px) in the full label file of the subject.",
+  "major_axis": "All main comparisons repeated with the major-axis diameter 2a instead of 2*sqrt(ab).",
+  "decision": "None; these statistics accompany the existing pre-registered decisions and do not change them."
+ },
+ "LTB_lid_transplant_benchmark": {
+  "purpose": "Independent amodal reference without the temporal-stability assumption.",
+  "construction": {
+   "pairs": "Every state-5 row t of a subject with a clean row t' (state 0, margin >= 8 px) at offset 1, -1, 2 or -2 (first found in this order), as in amodal_prepare.py.",
+   "images": "Frames t and t' decoded from the original video at 640x480, oriented as in amodal_prepare.py, converted to grey.",
+   "lid_mask": "Region above the upper-lid chain of the 12-point eyelid polygon of t, extended horizontally to the image borders at the eye-corner heights, minus the filled visible-pupil polygon of t (landmarks 20-27) dilated by 2 px.",
+   "composite": "C = alpha * I_t + (1 - alpha) * I_t', alpha = lid_mask blurred with a Gaussian of sigma 1.0 px; then resized to 320x240 with INTER_AREA.",
+   "truth": "Ellipse fitted to the pupil landmarks of t' (exact for C apart from the 1 px feathering).",
+   "occlusion_fraction": "f = |truth ellipse AND lid_mask| / |truth ellipse| on the 640x480 grid.",
+   "bins": {"heavy": "f >= 0.5", "partial": "0.25 <= f < 0.5"},
+   "excluded": "f < 0.25"
+  },
+  "development": "Built and inspected on VAL first (QA image grid, counts, sanity of the truth overlay). TEST is built and evaluated once.",
+  "methods": "All 30 frozen runs, EllSeg released weights, PuRe (frozen x1 setting from classical_val.json), perfect-modal fit (ellipse fitted to the visible part of the truth ellipse), ideal arc fit (circle fitted to the truth-ellipse boundary outside the lid mask), size priors of R3, and the new arms of N1/N2 when available.",
+  "hypotheses": {
+   "L1_primary": "LTB-heavy: TTS has lower median |diameter error| than the CondSeg-style model (subject rule, 3 seeds).",
+   "L2": "LTB-heavy: TTS has lower median |diameter error| than the perfect-modal fit (subject rule).",
+   "L3": "LTB-heavy: TTS macro signed diameter bias lies within [-5%, +5%].",
+   "L4": "LTB-heavy: TTS has lower median |diameter error| than the subject-median size prior (subject rule).",
+   "L5": "LTB-heavy: TTS has lower median |diameter error| than the band-remap synthetic-occlusion arm (subject rule, 3 seeds)."
+  },
+  "family_for_holm": ["L1", "L2", "L4", "L5"]
+ },
+ "R3_size_prior_baselines": {
+  "baselines": {
+   "constant": "median label diameter of clean TRAIN cache frames",
+   "subject_median": "median label diameter of all clean rows (state 0, margin >= 8) of the same subject's full label file (offline, uses the whole recording)",
+   "iris_ratio_label": "k * d_iris(label fit of the frame's iris landmarks), k = median d_pupil/d_iris over clean TRAIN cache frames",
+   "iris_ratio_net": "k * d_iris(TTS iris head of the same seed)",
+   "arc_fit": "circle fitted (algebraic least squares) to the frame's pupil landmarks that lie more than 2 px below the upper-lid chain; requires >= 3 points"
+  },
+  "hypothesis_P1": "Real TEST heavily occluded frames, near-occlusion reference: TTS has lower median |diameter error| than each of constant, subject_median and arc_fit (subject rule; Holm over the three).",
+  "note": "Size-only baselines are scored on diameter only."
+ },
+ "S1_scaling_test": {
+  "purpose": "Causal test of the pupil-size explanation for the DK-Occ failures, free of recording-group confounds.",
+  "construction": "Cached 320x240 TEST images (clean frames with gap 0 and heavily occluded frames with a reference) resized by s in {1.0, 0.8, 0.65, 0.5} (INTER_AREA) about the image centre and padded to 320x240 with BORDER_REFLECT101 (the border mode of training augmentation). References transformed identically (centre about the image centre, axes times s).",
+  "development": "VAL first; TEST once.",
+  "methods": "TTS, CondSeg-style, synthetic occlusion (3 seeds each), EllSeg released weights.",
+  "hypothesis": "TTS macro signed diameter bias on heavily occluded frames increases monotonically as s decreases and exceeds +10% at s = 0.5, while its clean-frame signed bias stays within [-5%, +5%] at every s."
+ },
+ "N1_paste_arm": {
+  "arm": "paste = cond_clean + real-lid paste augmentation on clean TRAIN frames (probability 0.5). Donor: a random heavily occluded TRAIN cache frame of the same subject whose eye corners lie within 8 px RMS of the clean frame's corners; the donor lid region (lid_mask definition of LTB, built from the donor's landmarks) is pasted after translating by the mean corner offset. Target: the clean frame's own label (exact). Upper-lid chain of the training landmarks lowered to max(own, donor) for the visibility masks.",
+  "training": "3 seeds, 30k steps, same CFG, sampler and checkpoint rule as the frozen arms. One setting, no search.",
+  "hypothesis_H2b": "Real TEST heavily occluded frames: TTS has lower median |diameter error| than paste (subject rule, 3 seeds). Also scored on LTB (where paste is favoured by construction; reported descriptively)."
+ },
+ "N2_ellseg_lr_check": {
+  "runs": "ellseg_clean and ellseg_tts, seed 0, lr in {3e-5, 3e-4}, 6k steps, VAL every 1.5k (frozen runs used lr 1e-4).",
+  "rule": "If a learning rate improves the VAL score by >= 1.0 over the frozen 1e-4 run of the same variant, train seeds 1 and 2 at that rate and evaluate the three seeds on TEST post hoc (H4 recomputed as H4b). Otherwise the frozen setting is reported as adequate."
+ },
+ "K_sensitivity": {
+  "what": "K1-K7 recomputed without the subject units whose pilot recordings were excluded (DikablisSA_10 and dikablisR_1), since their remaining recordings are probably the same persons.",
+  "also": "Within-group (SA only, T only) Spearman correlation between subject pupil size and TTS signed error; absolute px error by size quartile; size measured on clean frames that are not references of any occluded frame; size-matched comparison of SA and T units.",
+  "decision": "Descriptive. The registered K outcomes stay as reported."
+ },
+ "DS1_downstream": {
+  "subjects": "TEST subjects 3, 6, 9, 12, 16, 19; full recordings at 60 Hz.",
+  "pipelines": {
+   "LABEL": "official landmark ellipse diameter on state-0 rows; states 1-5 missing; padding 100 ms; linear interpolation",
+   "TTS17": "TTS prediction on every row; states 1-4 missing; padding 17 ms (1 frame); linear interpolation",
+   "TTS100": "as TTS17 with padding 100 ms",
+   "PURE100": "PuRe on every row; missing if undetected or state 1-4; padding 100 ms; linear interpolation"
+  },
+  "blink_source": "Eye state from the labels for every pipeline, so that pipelines differ only in pupil measurement and padding.",
+  "interpolation": "Gaps up to 1 s are linearly interpolated; longer gaps stay missing.",
+  "blocks": "Task blocks from tasks_subN.csv (cogL, cogH, perL, perH, phyL, phyH, comL, comH); response = mean diameter over the block minus the mean of its first 0.5 s, in % of the subject's median clean diameter.",
+  "outcomes": ["fraction of block samples removed before interpolation", "Pearson r and mean absolute difference of block responses vs LABEL", "load effect (high minus low) per task type and subject", "split-half reliability across the two repetitions of each condition"],
+  "predictions": ["TTS17 removes fewer block samples than LABEL in every subject", "block responses of TTS17 correlate with LABEL at r >= 0.95 (pooled over subjects)", "load-effect signs of TTS17 agree with LABEL in at least 3 of 4 task types (subject mean)"],
+  "tts_seeds": "Each of the 3 seeds analysed separately; seed mean reported."
+ },
+ "amendments": [
+  {"id": 1, "time": "2026-11-07 23:49:02 (file write time; the paste training was launched at 23:49:03; this time field was corrected afterwards because an estimated time had been typed first)", "item": "N1_paste_arm", "change": "Paste is attempted on every clean TRAIN frame (instead of probability 0.5), with up to 10 donors per frame and the covered fraction f restricted to [0.2, 0.95].", "reason": "QA on TRAIN frames only (research/.../revision_20261107/qa/paste_train_qa.jpg): with p = 0.5 and 5 tries only 43% of attempts succeeded, giving about 6% synthetic samples versus 15% in the band-remap arm, and some composites covered the whole pupil (f = 1.0), unlike state-5 frames. With the change, 50% of clean frames are pasted (synthetic fraction about 0.15, matching the band-remap arm). Made before any training of this arm; no VAL or TEST data involved."},
+  {"id": 2, "time": "2026-11-08 00:03:37", "item": "LTB_lid_transplant_benchmark", "change": "Composites with covered fraction f > 0.95 are excluded (kept: 0.25 <= f <= 0.95).", "reason": "VAL QA (qa/ltb_val_qa.jpg) showed composites in which the pasted lid hides the whole pupil; such images contain no visible pupil, unlike state-5 frames, and can only be answered from priors. Decided on VAL only, before any TEST composite was built."},
+  {"id": 3, "time": "2026-11-08 01:27:16", "item": "LTB_lid_transplant_benchmark", "change": "No change to the registered construction (A). TEST is built and evaluated with construction A. Added (descriptive): for every heavily occluded TEST composite whose real occluded frame t is in the TEST cache, the shift of each model's output between the real frame t and the composite (centre shift in px, diameter ratio).", "reason": "VAL results (ltb/val_report.json): TTS 8.8% diameter error and 10.8% C5 on heavy composites, versus 5.3% and 68.4% for released EllSeg weights. VAL diagnosis (ltb_shift_val.json): model outputs changed by 3.5-8.7 px (median) between the real frame t and its composite although the eye moved only 1-3 px between t and t' (iris landmarks); methods that measure the visible region saw 15-19% larger pupils on composites. Two alternative constructions explored on VAL only (B: paste boundary at the top of t's visible-pupil outline, with 2 px or 0 px exclusion margin; ltb/val_B*, ltb_shift_val_B*.json) did not change these results, so the registered construction is kept for TEST rather than choosing among variants."},
+  {"id": 4, "time": "2026-11-08 01:28:56", "item": "LTB_lid_transplant_benchmark", "change": "No change to construction or hypotheses. Added a descriptive sensitivity analysis of L1-L5 without TEST subject 9.", "reason": "At build time (before any TEST evaluation) subject 9 kept only 49 of 333 pairs (other subjects 63-96%). Subject 9's state-5 landmarks follow the full-pupil convention (Section 3), so the exclusion of t's labelled pupil from the lid mask removes most of the occluder and most composites fall below f = 0.25. The kept composites look like ordinary occlusions (qa/ltb_test_sub9_vs_sub3.jpg) but are a selected subset."}
+ ]
+}

@@ -1,0 +1,245 @@
+{
+ "spec": {
+  "date": "2026-11-11",
+  "status": "frozen before any APURE frame is decoded or viewed; no detector has touched APURE",
+  "f_px": 561.471804,
+  "k_lb": 0.6,
+  "d_src": 43.925716400146484,
+  "Z_mm": [
+   25.0,
+   30.0,
+   35.0
+  ],
+  "pupil_model": "de Groot & Gebhard 1952, L = E/pi, SD 0.9 mm",
+  "code_sha256": {
+   "apure_c3_prediction.py": "48817a9e4b48a6b23454b723f14f60d28ca92aec73110519dce3d16bbea2c098",
+   "acommon.py": "2bc3018335d992020adf55d321d99f76159f58a2206783d1438943693498288d"
+  }
+ },
+ "groups": {
+  "low_light_IDs_1-5": {
+   "illuminance_lux": [
+    8.0,
+    12.0
+   ],
+   "D_mean_mm": 3.9950155754474226,
+   "D_p5_p95_mm": [
+    2.5190155754474226,
+    5.471015575447423
+   ],
+   "by_Z": {
+    "Z=25mm": {
+     "px_per_mm": 22.458872160000002,
+     "pupil_px_median": 89.7235440861825,
+     "s_median": 1.225571962476404,
+     "s_p5_p95": [
+      0.7727716711001735,
+      1.6783722538526347
+     ],
+     "in_H0_I90_share": 29.5,
+     "predicted_M1": {
+      "3DV H0": {
+       "p_at_median": 85.7,
+       "p_mean_over_group": 82.5,
+       "share_s_above_support": 47.1
+      },
+      "3DV H1": {
+       "p_at_median": 94.0,
+       "p_mean_over_group": 92.3,
+       "share_s_above_support": 47.1
+      },
+      "3DV MH": {
+       "p_at_median": 98.6,
+       "p_mean_over_group": 98.4,
+       "share_s_above_support": 47.1
+      },
+      "PuRe any": {
+       "p_at_median": 87.1,
+       "p_mean_over_group": 83.1,
+       "share_s_above_support": 47.1
+      }
+     }
+    },
+    "Z=30mm": {
+     "px_per_mm": 18.715726800000002,
+     "pupil_px_median": 74.76962007181875,
+     "s_median": 1.0213099687303366,
+     "s_p5_p95": [
+      0.6439763925834779,
+      1.3986435448771954
+     ],
+     "in_H0_I90_share": 58.8,
+     "predicted_M1": {
+      "3DV H0": {
+       "p_at_median": 91.1,
+       "p_mean_over_group": 89.3,
+       "share_s_above_support": 16.6
+      },
+      "3DV H1": {
+       "p_at_median": 95.9,
+       "p_mean_over_group": 94.9,
+       "share_s_above_support": 16.6
+      },
+      "3DV MH": {
+       "p_at_median": 98.9,
+       "p_mean_over_group": 98.7,
+       "share_s_above_support": 16.6
+      },
+      "PuRe any": {
+       "p_at_median": 92.5,
+       "p_mean_over_group": 90.4,
+       "share_s_above_support": 16.6
+      }
+     }
+    },
+    "Z=35mm": {
+     "px_per_mm": 16.042051542857145,
+     "pupil_px_median": 64.08824577584464,
+     "s_median": 0.8754085446260029,
+     "s_p5_p95": [
+      0.5519797650715526,
+      1.1988373241804533
+     ],
+     "in_H0_I90_share": 84.0,
+     "predicted_M1": {
+      "3DV H0": {
+       "p_at_median": 93.3,
+       "p_mean_over_group": 92.1,
+       "share_s_above_support": 2.9
+      },
+      "3DV H1": {
+       "p_at_median": 96.4,
+       "p_mean_over_group": 95.5,
+       "share_s_above_support": 2.9
+      },
+      "3DV MH": {
+       "p_at_median": 99.0,
+       "p_mean_over_group": 98.9,
+       "share_s_above_support": 2.9
+      },
+      "PuRe any": {
+       "p_at_median": 94.5,
+       "p_mean_over_group": 93.0,
+       "share_s_above_support": 2.9
+      }
+     }
+    }
+   }
+  },
+  "high_light_IDs_6-10": {
+   "illuminance_lux": [
+    95.0,
+    115.0
+   ],
+   "D_mean_mm": 3.1542046624233393,
+   "D_p5_p95_mm": [
+    1.6782046624233393,
+    4.630204662423339
+   ],
+   "by_Z": {
+    "Z=25mm": {
+     "px_per_mm": 22.458872160000002,
+     "pupil_px_median": 70.83987927984174,
+     "s_median": 0.9676319716839791,
+     "s_p5_p95": [
+      0.5148316803077485,
+      1.4204322630602098
+     ],
+     "in_H0_I90_share": 65.3,
+     "predicted_M1": {
+      "3DV H0": {
+       "p_at_median": 92.0,
+       "p_mean_over_group": 89.7,
+       "share_s_above_support": 15.7
+      },
+      "3DV H1": {
+       "p_at_median": 96.1,
+       "p_mean_over_group": 94.7,
+       "share_s_above_support": 15.7
+      },
+      "3DV MH": {
+       "p_at_median": 98.9,
+       "p_mean_over_group": 98.7,
+       "share_s_above_support": 15.7
+      },
+      "PuRe any": {
+       "p_at_median": 93.4,
+       "p_mean_over_group": 90.6,
+       "share_s_above_support": 15.7
+      }
+     }
+    },
+    "Z=30mm": {
+     "px_per_mm": 18.715726800000002,
+     "pupil_px_median": 59.033232733201444,
+     "s_median": 0.8063599764033158,
+     "s_p5_p95": [
+      0.42902640025645705,
+      1.1836935525501746
+     ],
+     "in_H0_I90_share": 84.2,
+     "predicted_M1": {
+      "3DV H0": {
+       "p_at_median": 94.0,
+       "p_mean_over_group": 92.3,
+       "share_s_above_support": 2.7
+      },
+      "3DV H1": {
+       "p_at_median": 96.5,
+       "p_mean_over_group": 94.9,
+       "share_s_above_support": 2.7
+      },
+      "3DV MH": {
+       "p_at_median": 99.0,
+       "p_mean_over_group": 98.8,
+       "share_s_above_support": 2.7
+      },
+      "PuRe any": {
+       "p_at_median": 95.0,
+       "p_mean_over_group": 92.9,
+       "share_s_above_support": 2.7
+      }
+     }
+    },
+    "Z=35mm": {
+     "px_per_mm": 16.042051542857145,
+     "pupil_px_median": 50.59991377131553,
+     "s_median": 0.6911656940599851,
+     "s_p5_p95": [
+      0.36773691450553464,
+      1.0145944736144354
+     ],
+     "in_H0_I90_share": 90.0,
+     "predicted_M1": {
+      "3DV H0": {
+       "p_at_median": 94.5,
+       "p_mean_over_group": 92.9,
+       "share_s_above_support": 0.2
+      },
+      "3DV H1": {
+       "p_at_median": 96.2,
+       "p_mean_over_group": 93.5,
+       "share_s_above_support": 0.2
+      },
+      "3DV MH": {
+       "p_at_median": 99.0,
+       "p_mean_over_group": 98.8,
+       "share_s_above_support": 0.2
+      },
+      "PuRe any": {
+       "p_at_median": 95.2,
+       "p_mean_over_group": 92.6,
+       "share_s_above_support": 0.2
+      }
+     }
+    }
+   }
+  }
+ },
+ "predictions": {
+  "P1_scale_range": "Pooled annotated s (major axis) lies mainly in 0.4-1.7; group medians 0.7-1.25 (Z 25-35 mm). Fewer than 3 IDs are expected to have a median s < 0.6, so the draft's mismatch stratum is expected to be (near) empty and Y1 \"not testable\".",
+  "P2_illumination": "Median annotated s is larger in the low-light IDs (1-5) than in the high-light IDs (6-10); predicted ratio 1.27 at equal Z.",
+  "P3_within_ID_range": "Within an ID the physiological range is narrow (evoked dilation ~0.1-0.5 mm on a ~3-4 mm pupil): p5-p95 span of s expected 1.1-1.4x, so the within-recording C2 test (Z1 with ID fixed effects) is expected to be weak.",
+  "P4_reliability": "Because most s fall inside or just above the 3DeepVOG H0 >=90% interval [0.41, 1.07], H0 M1 on APURE is predicted to be roughly 82-93% (group means over Z 25-35 mm) and any size dependence to come from the large-pupil end (low-light IDs, s > 1.07); MH-Canon v1.0 only enlarges, so it is not expected to remove a large-end dependence. These are model extrapolations; s > 1.25 is outside the sweep support."
+ }
+}

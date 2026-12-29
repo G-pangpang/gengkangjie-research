@@ -1,0 +1,131 @@
+{
+ "frozen_at": "2026-11-04 19:47:29",
+ "question": "Under real eyelid occlusion (IREye4Task), does temporal-transfer amodal supervision (TTS) and pupil-iris coupling improve amodal pupil center/size over a CondSeg-style visibility-conditioned baseline, without hurting clean frames?",
+ "split": {
+  "test": [
+   3,
+   6,
+   9,
+   12,
+   16,
+   19
+  ],
+  "val": [
+   5,
+   10,
+   18
+  ],
+  "train": [
+   1,
+   2,
+   4,
+   7,
+   8,
+   11,
+   13,
+   14,
+   17
+  ]
+ },
+ "test_rule": "TEST subjects are not loaded by any training/eval code until the method and checkpoint rule are frozen after G1; then evaluated once.",
+ "arms": {
+  "modal": {
+   "modal": 1,
+   "cond": 0,
+   "clean": 0,
+   "tts": 0,
+   "couple": 0
+  },
+  "cond": {
+   "modal": 0,
+   "cond": 1,
+   "clean": 0,
+   "tts": 0,
+   "couple": 0
+  },
+  "cond_clean": {
+   "modal": 0,
+   "cond": 1,
+   "clean": 1,
+   "tts": 0,
+   "couple": 0
+  },
+  "tts": {
+   "modal": 0,
+   "cond": 1,
+   "clean": 1,
+   "tts": 1,
+   "couple": 0
+  },
+  "tts_couple": {
+   "modal": 0,
+   "cond": 1,
+   "clean": 1,
+   "tts": 1,
+   "couple": 1
+  },
+  "cond_couple": {
+   "modal": 0,
+   "cond": 1,
+   "clean": 1,
+   "tts": 0,
+   "couple": 1
+  },
+  "tts_only": {
+   "modal": 0,
+   "cond": 0,
+   "clean": 1,
+   "tts": 1,
+   "couple": 0
+  }
+ },
+ "wave1": [
+  "cond",
+  "tts_couple",
+  "tts",
+  "cond_clean",
+  "modal"
+ ],
+ "wave2": [
+  "cond_couple",
+  "tts_only"
+ ],
+ "seeds": [
+  0,
+  1,
+  2
+ ],
+ "cfg": {
+  "steps": 30000,
+  "batch": 16,
+  "lr": 0.0002,
+  "wd": 0.0001,
+  "warmup": 1000,
+  "eval_every": 3000,
+  "tau": 2.0,
+  "workers": 6
+ },
+ "sample_p": [
+  0.3,
+  0.1,
+  0.3,
+  0.25,
+  0.05
+ ],
+ "reference": "Amodal reference = official pupil-landmark ellipse of the nearest CLEAN frame (state0, all pupil landmarks >=8px inside eyelid polygon) within +-2 rows (60Hz). Pilot noise floor: clean-vs-clean gap1 center median 0.87px, p90 3.4px.",
+ "categories": "clean: state0 & margin>=8 (target=own label); mid: 4<=margin<8; touch: state0 & margin<4; state5; nopupil: states1-4",
+ "selection": "VAL every 3000 steps on fixed subset (<=400 frames/category/subject); score = mean of subject-macro C5 over clean,touch,state5; keep best and last; both reported.",
+ "G1": "Before TEST: tts_couple (or tts if G2 drops coupling) vs cond on VAL state5 subject-macro C5 >= +5pp AND lower median |diameter error|, same direction in >=2/3 seeds and >=2/3 VAL subjects; clean C5 drop <=1pp. Else: no further modules; paper becomes benchmark/analysis.",
+ "G2": "If tts_couple - tts on state5 C5 < +1pp or not >=2/3 seeds positive, coupling is not claimed; method narrows to TTS (+uncertainty).",
+ "baselines_outside_training": "EllSeg zero-shot (all/openeds), official modal label, offline temporal interpolation; evaluated with the same reference.",
+ "code_sha256": "1d7c98fd918790e060959d93c817cfc71f639a1ad2a7460449f677917cddfec9",
+ "prepare_sha256": "2dba29f002b4b57874d97d0558c4fe072964b3ab45adba5a64770df0484e2988",
+ "data_sha256": {
+  "test_images_sha256": "4bb527feed37325b932665b78ba4d6be861591f299ba1a2b76095de8583c2231",
+  "val_images_sha256": "e4acb0db2fa16ae3093b4b563ac28c84ac4b2f52b99c1d2939d058ac59e28aec",
+  "train_images_sha256": "80a083915ceef2f3fba6042a2cfe7c169573b4aae3dc8e10a5736ce96426cd02"
+ },
+ "smoke": "600-step smoke runs tts_couple_s0_smoke, cond_s0_smoke (runs/*_smoke) only verified pipeline; not used for any decision except speed.",
+ "literature": "CondSeg (Jia et al., ECCVW 2024, arXiv 2408.17231); EllSeg (arXiv 2007.09600); EllSeg-Gen (2205.01947); concentric-circle geometry (Wang, arXiv 1902.04541); Swift-Eye (event camera, anti-blink). No prior work found using temporal transfer of clean-frame labels as amodal supervision (web search 2026-11-04).",
+ "compute_note": "GPU shared with other users' processes (phase0_predict.py etc.) at launch; wall time not comparable across runs."
+}

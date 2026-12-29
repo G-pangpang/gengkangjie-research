@@ -1,0 +1,34 @@
+{
+ "date": "2026-11-05",
+ "status": "pre-registered before any full baseline prediction. Development data only (all sets were seen in Phase 0/1). Before registration a smoke test printed raw outputs for the first 3 frames of openeds/neepu_halves/mrl/closed/popeye/excuse; no label was scored.",
+ "implementation": {
+  "package": "PyPupilEXT 0.0.1 (openPupil, release v0.0.1-beta, Windows cp39 wheel)",
+  "wheel": "envs\\_downloads\\pypupilext_v0.0.1-beta\\PyPupilEXT-0.0.1-cp39-cp39-win_amd64.whl",
+  "wheel_sha256": "0a04a9c6511ac65f0c3bc26d152f6fefaf430bb1125bbf23860186c6865a8d50",
+  "pyd_sha256": "8e4c5d9975daca52a42a6a778ca22bc8676d6c2bbfb8df6129e28941ea9fd008",
+  "licence": "PuRe/PuReST/ElSe/ExCuSe code (EyeRecToo, Santini/Fuhl et al.): non-commercial academic use; cite the original papers"
+ },
+ "detectors": {
+  "pure": "PuRe, author defaults (baseSize 320x240; meanCanthiDistanceMM 27.6; pupil 2-8 mm). PRIMARY baseline.",
+  "pure_wide": "PuRe, minPupilDiameterMM 1.0 / maxPupilDiameterMM 10.0, all else default; fixed a priori, label-free sensitivity of the size prior.",
+  "else": "ElSe defaults (secondary)",
+  "excuse": "ExCuSe defaults (secondary)",
+  "purest": "not run: cohorts are sparse frame samples (e.g. ExCuSe ~128 frames per video, gaps 50-250 frames) or still images; tracking assumptions do not hold"
+ },
+ "input": "native uint8 grayscale image exactly as given to MH-Canon (phase0_predict.frames); single image; no ROI; no per-dataset tuning",
+ "coordinates": "primary: half-pixel convention fix c + 0.5/s - 0.5, s = detector internal downscale ratio (PuRe min(320/W,240/H,1); ElSe min(640/max side,1); ExCuSe min(680/max side,1)); secondary: raw output",
+ "acceptance": {
+  "any": "outline returned: width>0, height>0, finite centre inside the image (PuRe: Pupil::valid(-1))",
+  "t066": "PuRe only: any AND confidence > 0.66 (operating threshold used by the same authors in PuReST.cpp greedyPupil.valid(0.66f))"
+ },
+ "metrics": "identical to mh_eval.score (Phase 1): OpenEDS C2/C5/missing over valid GT; neepu person-macro C2/C5/missing; ExCuSe/ElSe/MEYE/ITMO/PupilNet/MEYELens canonical C5, native C2, missing (person-macro), NIR5 mean; MRL per sensor native C2; PopEYE closed FA / open missing; MRL closed-eye FA per sensor (person-macro). The generic scorer must reproduce mh_results.json (model original) to 1e-12 before any baseline is scored.",
+ "comparators": "MH-Canon v1.0 rows from mh_results.json (original; replay3) and ablation_h0flag.json (MH centre + legacy flag); not re-run",
+ "hypotheses": {
+  "B1": "Localisation: MH-Canon (original weights, MH row) >= both PuRe rules (any, t066) on >=5 of 7 groups [openeds C5, neepu C2, nir5 C5, meyelens C5, mrl01/mrl02/mrl03 native C2].",
+  "B2": "Closed eyes (descriptive, no pass/fail): PuRe t066 closed-eye FA vs MH and MH+H0flag on PopEYE and MRL closed sensors.",
+  "B3": "Mechanism (sweep, pure with acceptance any; t066 reported alongside; both datasets): C5_orig drops by >=20pp from fov1.0 to fov0.5, while res0.5 is within 10pp of fov1.0 (classical detector with an explicit image-relative size prior is also view-scale sensitive).",
+  "B4": "Prior as cause (sweep, acceptance any): pure_wide loses less than half of pure's fov1.0->fov0.5 drop on both datasets."
+ },
+ "sweep": "scale_sweep.py frame set, conditions and transforms unchanged; errors in original pixels (error/k)",
+ "latency": "per-image wall time of each detector call (CPU, single thread, shared machine; indicative)"
+}

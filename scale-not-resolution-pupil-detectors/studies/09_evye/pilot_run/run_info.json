@@ -1,0 +1,28 @@
+{
+ "created": "2026-12-11 11:21:36",
+ "mode": "pilot",
+ "users": [
+  1,
+  2
+ ],
+ "n": 442,
+ "methods": [
+  "base:whole:H0",
+  "base:whole:ms_seed",
+  "base:whole:recrop_z3",
+  "base:whole:v10",
+  "base:whole:v11",
+  "ellseg_all:whole:H0",
+  "pure:whole:H0",
+  "pure:whole:L",
+  "ritnet:whole:H0",
+  "ritnet:whole:ms_seed",
+  "ritnet:whole:v11"
+ ],
+ "seconds": 491,
+ "torch": "2.8.0+cu128",
+ "cv2": "4.10.0",
+ "gpu": "NVIDIA GeForce RTX 5070",
+ "manifest_sha256": "9af43406dd85e320076410743d81f2ec28acd7feb7037302b405a96a5e8a258c",
+ "script_sha256": "24838f41b4b5f40fca717549b308923158d56138399fbb8c1f1889999903b54b"
+}

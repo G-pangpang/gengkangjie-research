@@ -1,0 +1,43 @@
+{
+ "step": "s3",
+ "note": "POST HOC on frozen data; written by posthoc_v5_20261211",
+ "utc": "2026-12-11 03:46:24",
+ "python": "3.9.23",
+ "numpy": "1.26.4",
+ "inputs": {
+  "elevation_20261207/A1_real_curve/pooled_apure.npz": "156d73558de766955f2c6d679b8f91cab8c856cd7ad81f44645f13a59f014683",
+  "elevation_20261207/A1_real_curve/pooled_aria.npz": "ceeac470fb5e8b805a0b4c3f30b5204917e067db030f18f9d1856d24c7a7eecc",
+  "elevation_20261207/A1_real_curve/pooled_aria2.npz": "7c46aefeda17a236d847f9ff6da6f096027aa729577d40a4732336a1491c2d96",
+  "elevation_20261207/A1_real_curve/pooled_own.npz": "f2654bd4e89071e6e3f247bd311a21466df51b62cc025ce4ff2f75205ab4893e",
+  "elevation_20261207/A1_real_curve/pooled_pupilext.npz": "480e692272c19cfafbd85a27328d2b6b7d97012fb861ed00f9b9bc15d19955ee",
+  "elevation_20261207/A1_real_curve/pooled_spectrosense.npz": "47057153e5e29b2ca5a75f975b6c28e664c1f0551bd7376727e0ab05a4afadce",
+  "elevation_20261207/P_ellseg/apure_all.npz": "0a2209678f7add44285950947ff0c2e00a260d4acad2c50d46b6b4e1bb6bbec9",
+  "elevation_20261207/P_ellseg/apure_openeds.npz": "56cf0f68963fd946459ef0a6f89e425381e425be74c3a0571e3248430e0130a0",
+  "elevation_20261207/P_ellseg/apure_riteyes.npz": "987fd83567412d865782f5ffed9d4b63161e803712a37280b73ce6005c66fa3d",
+  "elevation_20261207/P_ellseg/aria2_all.npz": "2ba3ba6c8d2936db0a2ad48774e614c4744f26b1ae1db2976e43a917c46b43df",
+  "elevation_20261207/P_ellseg/aria2_openeds.npz": "12209502254f171b274774a9bf15e473fcf149d2f2cb39c41dfd821c36176287",
+  "elevation_20261207/P_ellseg/aria2_riteyes.npz": "89af01db1bb7165c9af3c51ccd3f52c19aa8765a4b4779ea5b2c2803bb4e6337",
+  "elevation_20261207/P_ellseg/aria_all.npz": "32115581b90fda0dd512c3a70636156fcc99e8dfdeda55e627bf36dfae34a8c4",
+  "elevation_20261207/P_ellseg/aria_openeds.npz": "d4a8db4cb40e3c6733ca47816af2f1f1acf601bdd50a584bb8e49cd7a59561ce",
+  "elevation_20261207/P_ellseg/aria_riteyes.npz": "063bb186b04e3150e190c137ab71545d2fa802ac48d5c4d2556d5cc8a016c751",
+  "elevation_20261207/P_ellseg/own_all.npz": "4753d4c801edf5e1f3a7e35d1e97e2a3f803fb5d6be38d03b36d2d5826cb7b43",
+  "elevation_20261207/P_ellseg/own_openeds.npz": "79f31a863eb808c65b59f9a190efb7a3e3cf1031f6fcbf426f3b374cc8f86336",
+  "elevation_20261207/P_ellseg/own_riteyes.npz": "af780ce0434c2d23d11c81e4938351056089b34bf039ff3cca55224954210afb",
+  "elevation_20261207/P_ellseg/pupilext_all.npz": "f96fd71365542ccee2dd786dccadfbbb2e3f562bc2d9959c6b56abc40095c065",
+  "elevation_20261207/P_ellseg/pupilext_openeds.npz": "c12b01fb98c1107cd4257d5ae5711db25eb884fcbd7403fcca502cda4b5dbb8d",
+  "elevation_20261207/P_ellseg/pupilext_riteyes.npz": "4a0cd2a63c1835b264102e1c81d6d57af766e58f7722fd9a27b3e38902521e97",
+  "elevation_20261207/P_ellseg/results_P.json": "e5e475f5a91f5ef967c4d31f00a1af7a02aa7c8fbbd2cf57129871a3f22a6c1d",
+  "elevation_20261207/P_ellseg/spectrosense_all.npz": "a24e586609d00d45d4a56e5e539b771024a21c64b4bc48bb7c752ee35b22c7fe",
+  "elevation_20261207/P_ellseg/spectrosense_openeds.npz": "4619d1d06b4aa81046ca55f6abb2242b40f9d226e8307879de6e3396c209cdef",
+  "elevation_20261207/P_ellseg/spectrosense_riteyes.npz": "dfb97e80676ae43aa180ad6b373fdbc6b54734678762a53a3f8cb0de96b7c191",
+  "posthoc_v5_20261211/out/P_imvia_all.npz": "df2813707a7571ff3fa85c9350c450d37a5e89c8d35fbb1728727cee0aa2406c",
+  "posthoc_v5_20261211/out/P_mrnirp_all.npz": "6f8ee8f331aa38d3f6a5e6eff770b27cb9ff871ee4ecff39e609ed5ed9c072d0",
+  "posthoc_v5_20261211/out/pooled_imvia.npz": "5734def5a2460a431d592d9d0042e00fa01fdc627f018c2509f1b3b975581c0f",
+  "posthoc_v5_20261211/out/pooled_mrnirp.npz": "d60b2b7a431eb7c13f73c0effc909af1444cba21988a5370fe4988d26bd5729b",
+  "posthoc_v5_20261211/scripts/s3_p_v5.py": "b8f1091f692dddc530b0ad42c6f5b760052642f6e118384ea6d46114b6e6554d"
+ },
+ "outputs": {
+  "posthoc_v5_20261211/out/check_results_P_v4_reproduced.json": "8739e0e3eea6a7a478db46cb266e23baaf997d9c7f2f65a06bd399a809a6bd8f",
+  "posthoc_v5_20261211/out/results_P_v5.json": "32d31be6679fe3f7df8e315bfaaf6c06ae396ad44d2af6823fe2681d0de42f87"
+ }
+}
